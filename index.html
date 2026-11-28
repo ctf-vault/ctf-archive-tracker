@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Public CTF Tracker</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { font-family: Inter, ui-sans-serif, system-ui, sans-serif; }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-200 min-h-screen">
+  <header class="border-b border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 py-6 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+      <div>
+        <h1 class="text-3xl font-bold text-white tracking-tight">
+          Public CTF Tracker
+          <a href="https://hunterground.io" class="ml-2 align-middle text-base font-semibold text-amber-400 hover:text-amber-300" target="_blank" rel="noopener noreferrer">by HunterGround</a>
+        </h1>
+        <p class="mt-1 text-slate-400">Historical data and metrics of public CTF competitions.</p>
+      </div>
+      <div class="flex items-end gap-3">
+        <label class="text-sm text-slate-400 flex flex-col gap-1">
+          Source
+          <select id="source-select" class="bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-slate-100"></select>
+        </label>
+        <div id="share-control" class="relative">
+          <button id="share-button" type="button" class="rounded-lg border border-slate-700 bg-slate-900 px-3 py-2 text-sm text-slate-100 hover:border-slate-500" aria-expanded="false" aria-haspopup="menu" aria-controls="share-menu">Share</button>
+          <div id="share-menu" hidden role="menu" aria-label="Share this page" class="absolute right-0 z-30 mt-2 w-40 rounded-lg border border-slate-700 bg-slate-900 py-1 shadow-lg">
+            <button id="share-copy" type="button" role="menuitem" class="block w-full px-3 py-2 text-left text-sm text-slate-100 hover:bg-slate-800">Copy link</button>
+            <a id="share-x" role="menuitem" class="block px-3 py-2 text-sm text-slate-100 hover:bg-slate-800" target="_blank" rel="noopener noreferrer">X</a>
+            <a id="share-facebook" role="menuitem" class="block px-3 py-2 text-sm text-slate-100 hover:bg-slate-800" target="_blank" rel="noopener noreferrer">Facebook</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 py-6 space-y-6">
+    <p id="load-error" class="hidden rounded-lg border border-red-900 bg-red-950 px-4 py-3 text-red-200"></p>
+
+    <section class="grid grid-cols-2 gap-3">
+      <div class="rounded-xl border border-slate-800 bg-slate-900 px-4 py-3">
+        <p class="text-sm text-slate-400">Competitions</p>
+        <p id="competition-count" class="text-2xl font-semibold text-amber-400">0</p>
+      </div>
+      <div class="rounded-xl border border-slate-800 bg-slate-900 px-4 py-3">
+        <p class="text-sm text-slate-400">Editions</p>
+        <p id="edition-count" class="text-2xl font-semibold text-amber-400">0</p>
+      </div>
+    </section>
+
+    <section class="rounded-xl border border-slate-800 bg-slate-900 p-4">
+      <div class="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+        <div>
+          <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+            <h2 class="text-xl font-semibold text-white">Edition matrix</h2>
+            <p id="matrix-source" class="text-slate-300"></p>
+          </div>
+          <p id="matrix-hint" class="mt-1 text-sm text-slate-400">Click a colored cell to view more details about the edition.</p>
+        </div>
+        <label class="text-sm text-slate-400 flex flex-col gap-1 sm:w-64">
+          Search
+          <input id="competition-search" type="search" placeholder="Competition name" class="bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-slate-100">
+        </label>
+      </div>
+      <p id="matrix-empty" class="hidden mt-3 text-slate-400">No competitions in this feed.</p>
+      <div class="mt-4 overflow-x-auto">
+        <table class="min-w-full text-sm border-separate border-spacing-1">
+          <thead id="matrix-head"></thead>
+          <tbody id="matrix-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <aside class="rounded-xl border border-amber-500/40 bg-amber-500/10 px-4 py-3 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+      <p class="text-white">Play CTF challenges on HunterGround.</p>
+      <a href="https://hunterground.io" class="inline-flex justify-center rounded-lg bg-amber-500 px-4 py-2 text-sm font-semibold text-slate-950 hover:bg-amber-400" target="_blank" rel="noopener noreferrer">Open HunterGround</a>
+    </aside>
+
+    <section class="rounded-xl border border-slate-800 bg-slate-900 p-4">
+      <h2 class="text-xl font-semibold text-white">Monthly cadence</h2>
+      <p class="mt-1 text-sm text-slate-400">Counted from each edition start date. Editions without a start date stay in the matrix only. Click a month to list the editions that start in it.</p>
+      <div id="month-grid" class="mt-4 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3"></div>
+      <div class="mt-4 flex justify-end">
+        <div class="flex items-center gap-2 text-xs text-slate-400" role="img" aria-label="Color scale from low to high edition counts">
+          <span>Low</span>
+          <span class="h-2 w-24 rounded-full border border-slate-800" style="background: linear-gradient(to right, rgba(245, 158, 11, 0.08), rgba(245, 158, 11, 0.53));"></span>
+          <span>High</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="writeups-section" class="hidden rounded-xl border border-slate-800 bg-slate-900 p-4">
+      <h2 class="text-xl font-semibold text-white">Writeups</h2>
+      <ul id="writeups-list" class="mt-4 space-y-3"></ul>
+    </section>
+
+    <section id="winners-section" class="hidden rounded-xl border border-slate-800 bg-slate-900 p-4">
+      <h2 class="text-xl font-semibold text-white">Winners</h2>
+      <ul id="winners-list" class="mt-4 space-y-2"></ul>
+    </section>
+  </main>
+
+  <div id="modal" class="hidden fixed inset-0 z-50 bg-black/70 items-center justify-center p-4">
+    <div class="max-w-lg w-full max-h-[85vh] overflow-y-auto rounded-xl border border-slate-700 bg-slate-900 p-5" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="flex items-start justify-between gap-4">
+        <h2 id="modal-title" class="text-2xl font-bold text-white"></h2>
+        <button id="modal-close" type="button" class="text-slate-400 hover:text-white" aria-label="Close">Close</button>
+      </div>
+      <div id="modal-body" class="mt-4 space-y-3 text-sm"></div>
+    </div>
+  </div>
+
+  <script>
+    const SOURCES = [{ id: "id", name: "Indonesia" }];
+    const MATRIX_COLORS = [
+      "#f59e0b", "#38bdf8", "#34d399", "#f472b6", "#a78bfa",
+      "#fb7185", "#22d3ee", "#a3e635", "#818cf8", "#2dd4bf",
+      "#e879f9", "#fbbf24",
+    ];
+    const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+    let currentFeed = { events: [] };
+
+    function selectedSourceId() {
+      const requested = new URLSearchParams(location.search).get("source");
+      if (requested && SOURCES.some((source) => source.id === requested)) return requested;
+      return "id";
+    }
+
+    function safeUrl(value) {
+      if (typeof value !== "string" || value === "") return null;
+      try {
+        const url = new URL(value);
+        if (url.protocol === "http:" || url.protocol === "https:") return url.href;
+      } catch (error) {
+        return null;
+      }
+      return null;
+    }
+
+    function formatDate(iso) {
+      if (typeof iso !== "string") return "";
+      const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso);
+      if (!match) return iso;
+      const month = MONTHS[Number(match[2]) - 1];
+      if (!month) return iso;
+      return `${Number(match[3])} ${month} ${match[1]}`;
+    }
+
+    function formatRange(start, end) {
+      const startText = formatDate(start);
+      const endText = formatDate(end);
+      if (startText && endText && start !== end) return `${startText} – ${endText}`;
+      return startText || endText;
+    }
+
+    function clear(node) {
+      while (node.firstChild) node.removeChild(node.firstChild);
+    }
+
+    function el(tag, className, text) {
+      const node = document.createElement(tag);
+      if (className) node.className = className;
+      if (text != null) node.textContent = text;
+      return node;
+    }
+
+    function link(href, text, className) {
+      const anchor = el("a", className, text);
+      anchor.href = href;
+      anchor.target = "_blank";
+      anchor.rel = "noopener noreferrer";
+      return anchor;
+    }
+
+    function editionsOf(feed) {
+      const rows = [];
+      for (const event of feed.events || []) {
+        const years = event.years && typeof event.years === "object" ? event.years : {};
+        for (const year of Object.keys(years).sort()) {
+          rows.push({ event, year, edition: years[year] || {} });
+        }
+      }
+      return rows;
+    }
+
+    function fillSelect(activeId) {
+      const select = document.getElementById("source-select");
+      clear(select);
+      for (const source of SOURCES) {
+        const option = el("option", "", source.name);
+        option.value = source.id;
+        if (source.id === activeId) option.selected = true;
+        select.appendChild(option);
+      }
+    }
+
+    function renderCounts(feed, rows) {
+      const events = Array.isArray(feed.events) ? feed.events : [];
+      document.getElementById("competition-count").textContent = String(events.length);
+      document.getElementById("edition-count").textContent = String(rows.length);
+    }
+
+    function flagEmoji(country) {
+      if (typeof country !== "string" || !/^[A-Z]{2}$/.test(country)) return "";
+      return String.fromCodePoint(...[...country].map((character) => 0x1F1E6 + character.charCodeAt(0) - 65));
+    }
+
+    function renderSourceLabel(feed) {
+      const name = feed.name || selectedSourceId();
+      const flag = flagEmoji(feed.country);
+      const code = typeof feed.country === "string" && feed.country !== "" ? ` (${feed.country})` : "";
+      document.getElementById("matrix-source").textContent = `${flag ? flag + " " : ""}${name}${code}`;
+    }
+
+    function competitionLabel(event) {
+      return String(event.name || event.id || "");
+    }
+
+    function renderMatrix(feed) {
+      const head = document.getElementById("matrix-head");
+      const body = document.getElementById("matrix-body");
+      const empty = document.getElementById("matrix-empty");
+      const hint = document.getElementById("matrix-hint");
+      clear(head);
+      clear(body);
+      const events = Array.isArray(feed.events) ? feed.events.slice() : [];
+      events.sort((a, b) => competitionLabel(a).localeCompare(competitionLabel(b)));
+      const query = document.getElementById("competition-search").value.trim().toLowerCase();
+      const visible = query
+        ? events.filter((event) => competitionLabel(event).toLowerCase().includes(query))
+        : events;
+      const years = [...new Set(visible.flatMap((event) => Object.keys(event.years || {})))].sort();
+      const feedHasEvents = events.length > 0;
+      empty.textContent = feedHasEvents ? "No competitions match this search." : "No competitions in this feed.";
+      empty.classList.toggle("hidden", visible.length > 0);
+      hint.classList.toggle("hidden", visible.length === 0);
+      if (visible.length === 0) return;
+
+      const headRow = el("tr");
+      headRow.appendChild(el("th", "text-left text-slate-400 font-medium px-2 py-1", "Competition"));
+      for (const year of years) {
+        headRow.appendChild(el("th", "text-slate-400 font-medium px-2 py-1", year));
+      }
+      head.appendChild(headRow);
+
+      visible.forEach((event) => {
+        const color = MATRIX_COLORS[events.indexOf(event) % MATRIX_COLORS.length];
+        const row = el("tr");
+        const nameCell = el("th", "text-left font-medium px-2 py-1 whitespace-nowrap");
+        nameCell.style.color = color;
+        const href = safeUrl(event.url);
+        const label = competitionLabel(event);
+        nameCell.appendChild(href ? link(href, label, "hover:underline") : el("span", "", label));
+        if (href) nameCell.firstChild.style.color = color;
+        row.appendChild(nameCell);
+        for (const year of years) {
+          const cell = el("td", "p-0");
+          const edition = event.years && event.years[year];
+          if (edition) {
+            const button = el("button", "w-full min-w-10 h-8 rounded opacity-80 hover:opacity-100", "");
+            button.type = "button";
+            button.style.backgroundColor = color;
+            button.setAttribute("aria-label", `${label || "Competition"} ${year}`);
+            button.addEventListener("click", () => openModal(event, year, edition));
+            cell.appendChild(button);
+          }
+          row.appendChild(cell);
+        }
+        body.appendChild(row);
+      });
+    }
+
+    function monthIndex(edition) {
+      const start = edition && edition.date_start;
+      const match = typeof start === "string" ? /^(\d{4})-(\d{2})-(\d{2})$/.exec(start) : null;
+      if (!match) return null;
+      const index = Number(match[2]) - 1;
+      if (index < 0 || index > 11) return null;
+      return index;
+    }
+
+    function renderMonths(rows) {
+      const grid = document.getElementById("month-grid");
+      clear(grid);
+      const groups = Array.from({ length: 12 }, () => []);
+      for (const row of rows) {
+        const index = monthIndex(row.edition);
+        if (index === null) continue;
+        groups[index].push(row);
+      }
+      const peak = groups.reduce((max, group) => Math.max(max, group.length), 0);
+      groups.forEach((group, index) => {
+        const count = group.length;
+        const card = el(count > 0 ? "button" : "div", "rounded-lg border border-slate-800 px-3 py-2 text-left");
+        if (count > 0) {
+          card.type = "button";
+          card.classList.add("hover:border-amber-400");
+          card.setAttribute("aria-label", `${MONTHS[index]}, ${count} ${count === 1 ? "edition" : "editions"}`);
+          card.addEventListener("click", () => openMonth(index, group));
+        }
+        const strength = peak === 0 ? 0 : count / peak;
+        card.style.background = `rgba(245, 158, 11, ${0.08 + strength * 0.45})`;
+        card.appendChild(el("p", "text-xs text-slate-300", MONTHS[index]));
+        card.appendChild(el("p", "text-lg font-semibold text-white", String(count)));
+        grid.appendChild(card);
+      });
+    }
+
+    function renderWriteups(rows) {
+      const section = document.getElementById("writeups-section");
+      const list = document.getElementById("writeups-list");
+      clear(list);
+      const items = [];
+      for (const row of rows) {
+        const writeups = Array.isArray(row.edition.writeups) ? row.edition.writeups : [];
+        for (const writeup of writeups) {
+          const href = safeUrl(writeup && writeup.url);
+          if (!href) continue;
+          items.push({ href, title: writeup.title || href, event: row.event.name || row.event.id, year: row.year });
+        }
+      }
+      if (items.length === 0) {
+        section.classList.add("hidden");
+        return;
+      }
+      section.classList.remove("hidden");
+      for (const item of items) {
+        const entry = el("li", "rounded-lg border border-slate-800 px-3 py-2");
+        entry.appendChild(link(item.href, item.title, "text-amber-300 hover:text-amber-200"));
+        entry.appendChild(el("p", "text-slate-400 mt-1", `${item.event} ${item.year}`));
+        list.appendChild(entry);
+      }
+    }
+
+    function renderWinners(rows) {
+      const section = document.getElementById("winners-section");
+      const list = document.getElementById("winners-list");
+      clear(list);
+      const items = [];
+      for (const row of rows) {
+        const winners = Array.isArray(row.edition.winners) ? row.edition.winners : [];
+        for (const winner of winners) {
+          if (typeof winner !== "string" || winner === "") continue;
+          items.push({ winner, event: row.event.name || row.event.id, year: row.year, edition: row.edition.name || row.year });
+        }
+      }
+      if (items.length === 0) {
+        section.classList.add("hidden");
+        return;
+      }
+      section.classList.remove("hidden");
+      for (const item of items) {
+        const entry = el("li", "flex flex-wrap justify-between gap-2 rounded-lg border border-slate-800 px-3 py-2");
+        entry.appendChild(el("span", "text-white", item.winner));
+        entry.appendChild(el("span", "text-slate-400", `${item.edition} (${item.year})`));
+        list.appendChild(entry);
+      }
+    }
+
+    function detailRow(label, value) {
+      const row = el("div", "flex gap-3 border-b border-slate-800 pb-2");
+      row.appendChild(el("span", "text-slate-400 w-28 shrink-0", label));
+      row.appendChild(el("span", "text-slate-100", value));
+      return row;
+    }
+
+    function showModal() {
+      const modal = document.getElementById("modal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+
+    function openMonth(index, rows) {
+      const body = document.getElementById("modal-body");
+      document.getElementById("modal-title").textContent = MONTHS[index];
+      clear(body);
+      const sorted = rows.slice().sort((a, b) => {
+        const byDate = String(a.edition.date_start).localeCompare(String(b.edition.date_start));
+        if (byDate !== 0) return byDate;
+        return competitionLabel(a.event).localeCompare(competitionLabel(b.event));
+      });
+      const list = el("ul", "space-y-2");
+      for (const row of sorted) {
+        const name = competitionLabel(row.event);
+        const button = el("button", "w-full text-left rounded-lg border border-slate-800 px-3 py-2 hover:border-amber-400", "");
+        button.type = "button";
+        button.appendChild(el("span", "block text-white", row.edition.name || name));
+        button.appendChild(el("span", "block text-sm text-slate-400", `${name} · ${formatDate(row.edition.date_start)}`));
+        button.addEventListener("click", () => openModal(row.event, row.year, row.edition));
+        const item = el("li");
+        item.appendChild(button);
+        list.appendChild(item);
+      }
+      body.appendChild(list);
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+
+    function openModal(event, year, edition) {
+      const modal = document.getElementById("modal");
+      const body = document.getElementById("modal-body");
+      document.getElementById("modal-title").textContent = edition.name || event.name || year;
+      clear(body);
+      body.appendChild(detailRow("Competition", event.name || event.id || ""));
+      body.appendChild(detailRow("Year", year));
+      if (edition.status) body.appendChild(detailRow("Status", edition.status));
+      const when = formatRange(edition.date_start, edition.date_end);
+      if (when) body.appendChild(detailRow("Dates", when));
+      if (typeof event.organizer === "string" && event.organizer !== "") {
+        body.appendChild(detailRow("Organizer", event.organizer));
+      }
+      if (Number.isInteger(edition.participant_count)) {
+        body.appendChild(detailRow("Participants", String(edition.participant_count)));
+      }
+      if (Number.isInteger(edition.challenge_count)) {
+        body.appendChild(detailRow("Challenges", String(edition.challenge_count)));
+      }
+      const href = safeUrl(event.url);
+      if (href) {
+        const row = el("div", "flex gap-3 border-b border-slate-800 pb-2");
+        row.appendChild(el("span", "text-slate-400 w-28 shrink-0", "Website"));
+        row.appendChild(link(href, href, "text-amber-300 break-all"));
+        body.appendChild(row);
+      }
+      appendLinkList(body, "References", edition.refs, (item) => item.title || item.url || item.type);
+      appendLinkList(body, "Writeups", edition.writeups, (item) => item.title || item.url);
+      if (Array.isArray(edition.winners) && edition.winners.length > 0) {
+        const block = el("div");
+        block.appendChild(el("h3", "text-white font-semibold mb-1", "Winners"));
+        const list = el("ol", "list-decimal list-inside space-y-1");
+        for (const winner of edition.winners) {
+          if (typeof winner === "string" && winner !== "") list.appendChild(el("li", "", winner));
+        }
+        if (list.childNodes.length > 0) {
+          block.appendChild(list);
+          body.appendChild(block);
+        }
+      }
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+
+    function appendLinkList(body, heading, items, labelFor) {
+      if (!Array.isArray(items) || items.length === 0) return;
+      const block = el("div");
+      const list = el("ul", "space-y-1");
+      for (const item of items) {
+        if (!item || typeof item !== "object") continue;
+        const href = safeUrl(item.url);
+        const label = labelFor(item);
+        if (!label && !href) continue;
+        const entry = el("li");
+        entry.appendChild(href ? link(href, label || href, "text-amber-300 break-all") : el("span", "", label));
+        list.appendChild(entry);
+      }
+      if (list.childNodes.length === 0) return;
+      block.appendChild(el("h3", "text-white font-semibold mb-1", heading));
+      block.appendChild(list);
+      body.appendChild(block);
+    }
+
+    function closeModal() {
+      const modal = document.getElementById("modal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    function renderFeed(feed) {
+      currentFeed = feed;
+      renderSourceLabel(feed);
+      const rows = editionsOf(feed);
+      renderCounts(feed, rows);
+      renderMatrix(feed);
+      renderMonths(rows);
+      renderWriteups(rows);
+      renderWinners(rows);
+    }
+
+    function shareTargets() {
+      const url = location.href;
+      const text = "Public CTF Tracker";
+      return {
+        url,
+        x: `https://twitter.com/intent/tweet?text=${encodeURIComponent(text)}&url=${encodeURIComponent(url)}`,
+        facebook: `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}`,
+      };
+    }
+
+    function fillShareLinks() {
+      const targets = shareTargets();
+      document.getElementById("share-x").href = targets.x;
+      document.getElementById("share-facebook").href = targets.facebook;
+    }
+
+    function closeShareMenu() {
+      document.getElementById("share-menu").hidden = true;
+      document.getElementById("share-button").setAttribute("aria-expanded", "false");
+    }
+
+    function openShareMenu() {
+      fillShareLinks();
+      document.getElementById("share-menu").hidden = false;
+      document.getElementById("share-button").setAttribute("aria-expanded", "true");
+    }
+
+    let shareCopyTimer = 0;
+
+    function copyWithSelection(url) {
+      const field = document.createElement("textarea");
+      field.value = url;
+      field.setAttribute("readonly", "");
+      field.style.position = "fixed";
+      field.style.left = "-9999px";
+      document.body.appendChild(field);
+      field.select();
+      let copied = false;
+      try {
+        copied = document.execCommand("copy");
+      } catch (error) {
+        copied = false;
+      }
+      field.remove();
+      return copied;
+    }
+
+    async function copyShareLink() {
+      const item = document.getElementById("share-copy");
+      const url = shareTargets().url;
+      let copied = false;
+      try {
+        await navigator.clipboard.writeText(url);
+        copied = true;
+      } catch (error) {
+        copied = copyWithSelection(url);
+      }
+      item.textContent = copied ? "Copied" : "Could not copy";
+      window.clearTimeout(shareCopyTimer);
+      shareCopyTimer = window.setTimeout(() => {
+        item.textContent = "Copy link";
+      }, 1600);
+    }
+
+    async function onShareClick() {
+      const menu = document.getElementById("share-menu");
+      if (!menu.hidden) {
+        closeShareMenu();
+        return;
+      }
+      const useSystemShare = typeof navigator.share === "function" && window.matchMedia("(pointer: coarse)").matches;
+      if (useSystemShare) {
+        try {
+          await navigator.share({ title: "Public CTF Tracker", text: "Public CTF Tracker", url: shareTargets().url });
+          return;
+        } catch (error) {
+          if (error && error.name === "AbortError") return;
+        }
+      }
+      openShareMenu();
+    }
+
+    function showError(message) {
+      const node = document.getElementById("load-error");
+      node.textContent = message;
+      node.classList.remove("hidden");
+    }
+
+    async function init() {
+      const sourceId = selectedSourceId();
+      fillSelect(sourceId);
+      document.getElementById("source-select").addEventListener("change", (event) => {
+        const url = new URL(location.href);
+        if (event.target.value === "id") url.searchParams.delete("source");
+        else url.searchParams.set("source", event.target.value);
+        location.href = url;
+      });
+      document.getElementById("competition-search").addEventListener("input", () => renderMatrix(currentFeed));
+      fillShareLinks();
+      document.getElementById("share-button").addEventListener("click", onShareClick);
+      document.getElementById("share-copy").addEventListener("click", copyShareLink);
+      document.addEventListener("click", (event) => {
+        if (!document.getElementById("share-control").contains(event.target)) closeShareMenu();
+      });
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") closeShareMenu();
+      });
+      document.getElementById("modal-close").addEventListener("click", closeModal);
+      document.getElementById("modal").addEventListener("click", (event) => {
+        if (event.target.id === "modal") closeModal();
+      });
+      try {
+        const response = await fetch(`./sources/${sourceId}.json`);
+        if (!response.ok) throw new Error(`Could not load sources/${sourceId}.json`);
+        renderFeed(await response.json());
+      } catch (error) {
+        showError(error.message || "Could not load this source.");
+      }
+    }
+
+    init();
+  </script>
+</body>
+</html>
