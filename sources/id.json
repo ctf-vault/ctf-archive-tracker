@@ -8,6 +8,7 @@
       "url": "https://zerobyte.id/",
       "years": {
         "2023": {
+          "archived": true,
           "date_end": "2023-08-20",
           "date_start": "2023-08-19",
           "name": "0byteCTF 2023",
@@ -28,9 +29,11 @@
               "url": "https://zerobyte.id/events/0byteCTF-2023/"
             }
           ],
+          "slug": "competitions/0bytectf/2023",
           "status": "completed"
         },
         "2024": {
+          "archived": true,
           "date_end": "2024-08-18",
           "date_start": "2024-08-18",
           "name": "0byteCTF 2024",
@@ -47,6 +50,7 @@
               "url": "https://zerobyte.id/events/0byteCTF-2024/"
             }
           ],
+          "slug": "competitions/0bytectf/2024",
           "status": "completed"
         }
       }
@@ -57,6 +61,7 @@
       "organizer": "Cyber Security IPB (CSI), Himpunan Mahasiswa Ilmu Komputer (Himalkom) IPB University",
       "years": {
         "2023": {
+          "archived": true,
           "challenge_count": 104,
           "name": "Agrihack 0x08",
           "refs": [
@@ -71,9 +76,11 @@
               "url": "https://github.com/naufalardhani/Agrihack-0x08-chall"
             }
           ],
+          "slug": "competitions/agrihack-ctf/2023",
           "status": "completed"
         },
         "2024": {
+          "archived": true,
           "challenge_count": 14,
           "name": "Agrihack 0x09",
           "refs": [
@@ -83,6 +90,7 @@
               "url": "https://github.com/cybersecurityipb/Agrihack0x09"
             }
           ],
+          "slug": "competitions/agrihack-ctf/2024",
           "status": "completed"
         }
       }
@@ -94,6 +102,7 @@
       "url": "https://ara-its.id/",
       "years": {
         "2021": {
+          "archived": true,
           "challenge_count": 35,
           "date_end": "2021-03-21",
           "date_start": "2021-03-06",
@@ -105,9 +114,11 @@
               "url": "https://github.com/ARenewalAgent-ITS/ARACTF2021"
             }
           ],
+          "slug": "competitions/ara-ctf/2021",
           "status": "completed"
         },
         "2022": {
+          "archived": true,
           "challenge_count": 32,
           "name": "CTF ARA 2022",
           "refs": [
@@ -127,6 +138,7 @@
               "url": "https://github.com/CTFARA2022/SOAL-CTF-ARA-2022"
             }
           ],
+          "slug": "competitions/ara-ctf/2022",
           "status": "completed",
           "writeups": [
             {
@@ -136,11 +148,14 @@
           ]
         },
         "2023": {
+          "archived": false,
           "name": "ARA CTF 2023",
           "refs": [],
+          "slug": "competitions/ara-ctf/2023",
           "status": "unknown"
         },
         "2024": {
+          "archived": true,
           "challenge_count": 30,
           "date_end": "2024-02-25",
           "name": "CTF ARA 5.0",
@@ -156,9 +171,11 @@
               "url": "https://github.com/ARenewalAgent-ITS/CTF5.0-Quals"
             }
           ],
+          "slug": "competitions/ara-ctf/2024",
           "status": "completed"
         },
         "2026": {
+          "archived": true,
           "challenge_count": 16,
           "date_end": "2026-02-28",
           "date_start": "2026-02-28",
@@ -175,6 +192,7 @@
               "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/ARA/2026"
             }
           ],
+          "slug": "competitions/ara-ctf/2026",
           "status": "completed"
         }
       }
@@ -186,6 +204,7 @@
       "url": "https://arkavidia.com/",
       "years": {
         "2020": {
+          "archived": true,
           "challenge_count": 17,
           "date_end": "2020-02-09",
           "date_start": "2020-01-05",
@@ -207,9 +226,11 @@
               "url": "https://pdfcoffee.com/arkavidia-guidebook-ctf-pdf-free.html"
             }
           ],
+          "slug": "competitions/arkavidia-ctf/2020",
           "status": "completed"
         },
         "2021": {
+          "archived": true,
           "challenge_count": 20,
           "date_end": "2021-02-28",
           "date_start": "2021-02-26",
@@ -226,9 +247,11 @@
               "url": "https://stei.itb.ac.id/event/arkavidia-7-0/"
             }
           ],
+          "slug": "competitions/arkavidia-ctf/2021",
           "status": "completed"
         },
         "2025": {
+          "archived": true,
           "challenge_count": 42,
           "date_end": "2025-03-23",
           "date_start": "2025-02-23",
@@ -240,9 +263,11 @@
               "url": "https://github.com/ctf-itb/ProbsetCTFArkav9"
             }
           ],
+          "slug": "competitions/arkavidia-ctf/2025",
           "status": "completed"
         },
         "2026": {
+          "archived": true,
           "challenge_count": 59,
           "date_end": "2026-03-01",
           "name": "Arkavidia 10.0 Capture The Flag",
@@ -258,9 +283,11 @@
               "url": "https://socs.binus.ac.id/2026/03/15/tim-jollybee-binus-raih-prestasi-di-arkavidia-10-0-pada-cabang-competitive-programming/"
             }
           ],
+          "slug": "competitions/arkavidia-ctf/2026",
           "status": "completed"
         },
         "2027": {
+          "archived": false,
           "date_end": "2027-01-31",
           "name": "Arkavidia 11.0 Capture The Flag",
           "refs": [
@@ -270,6 +297,7 @@
               "url": "https://arkavidia.com/competitions"
             }
           ],
+          "slug": "competitions/arkavidia-ctf/2027",
           "status": "unknown"
         }
       }
@@ -281,6 +309,7 @@
       "url": "https://socs.binus.ac.id/beefest/",
       "years": {
         "2022": {
+          "archived": false,
           "date_start": "2022-11-06",
           "name": "BeeFest 2022",
           "refs": [
@@ -290,6 +319,7 @@
               "url": "https://ctfpal.com/writeups/ctf/security-fest-2022-1669"
             }
           ],
+          "slug": "competitions/beectf/2022",
           "status": "completed",
           "writeups": [
             {
@@ -299,6 +329,7 @@
           ]
         },
         "2025": {
+          "archived": true,
           "challenge_count": 22,
           "name": "BeeFest 2025",
           "refs": [
@@ -318,9 +349,11 @@
               "url": "https://socs.binus.ac.id/category/beefest/"
             }
           ],
+          "slug": "competitions/beectf/2025",
           "status": "completed"
         },
         "2026": {
+          "archived": true,
           "challenge_count": 25,
           "name": "BeeFest 2026",
           "refs": [
@@ -340,6 +373,7 @@
               "url": "https://socs.binus.ac.id/category/beefest/"
             }
           ],
+          "slug": "competitions/beectf/2026",
           "status": "unknown"
         }
       }
@@ -350,6 +384,7 @@
       "organizer": "Cyber Security IPB",
       "years": {
         "2019": {
+          "archived": true,
           "challenge_count": 31,
           "name": "codepwnda 2019",
           "refs": [
@@ -364,6 +399,7 @@
               "url": "https://www.linkedin.com/posts/usmanahalim_codepwnda-activity-6585335428298170368-xi7n"
             }
           ],
+          "slug": "competitions/codepwnda/2019",
           "status": "completed"
         }
       }
@@ -375,11 +411,14 @@
       "url": "https://compfest.id/",
       "years": {
         "2019": {
+          "archived": false,
           "name": "COMPFEST CTF 2019",
           "refs": [],
+          "slug": "competitions/compfest-ctf/2019",
           "status": "unknown"
         },
         "2020": {
+          "archived": true,
           "challenge_count": 38,
           "name": "COMPFEST CTF 2020",
           "refs": [
@@ -399,9 +438,11 @@
               "url": "https://github.com/ctfcompfest/compfest12-qualification"
             }
           ],
+          "slug": "competitions/compfest-ctf/2020",
           "status": "completed"
         },
         "2021": {
+          "archived": true,
           "challenge_count": 41,
           "name": "COMPFEST CTF 2021",
           "refs": [
@@ -421,9 +462,11 @@
               "url": "https://github.com/ctfcompfest/compfest13-qualification"
             }
           ],
+          "slug": "competitions/compfest-ctf/2021",
           "status": "completed"
         },
         "2022": {
+          "archived": true,
           "challenge_count": 43,
           "name": "COMPFEST CTF 2022",
           "refs": [
@@ -443,9 +486,11 @@
               "url": "https://github.com/ctfcompfest/compfest14-qualification"
             }
           ],
+          "slug": "competitions/compfest-ctf/2022",
           "status": "completed"
         },
         "2023": {
+          "archived": true,
           "challenge_count": 33,
           "name": "COMPFEST CTF 2023",
           "refs": [
@@ -465,9 +510,11 @@
               "url": "https://github.com/ctfcompfest/compfest15-qualification"
             }
           ],
+          "slug": "competitions/compfest-ctf/2023",
           "status": "completed"
         },
         "2024": {
+          "archived": false,
           "name": "COMPFEST CTF 2024",
           "refs": [
             {
@@ -476,9 +523,11 @@
               "url": "https://ctftime.org/event/2463"
             }
           ],
+          "slug": "competitions/compfest-ctf/2024",
           "status": "completed"
         },
         "2025": {
+          "archived": false,
           "name": "COMPFEST CTF 2025",
           "refs": [
             {
@@ -487,9 +536,11 @@
               "url": "https://ctftime.org/event/2900"
             }
           ],
+          "slug": "competitions/compfest-ctf/2025",
           "status": "completed"
         },
         "2026": {
+          "archived": false,
           "name": "COMPFEST CTF 2026",
           "refs": [
             {
@@ -498,6 +549,7 @@
               "url": "https://ctftime.org/event/3290"
             }
           ],
+          "slug": "competitions/compfest-ctf/2026",
           "status": "completed"
         }
       }
@@ -509,6 +561,7 @@
       "url": "https://csc.tf/",
       "years": {
         "2024": {
+          "archived": true,
           "challenge_count": 23,
           "date_end": "2024-06-23",
           "date_start": "2024-06-23",
@@ -526,9 +579,11 @@
               "url": "https://student-activity.binus.ac.id/csc/2024/08/ctf-contest-cybersecurity-skills-in-the-digital-age/"
             }
           ],
+          "slug": "competitions/csc-ctf-contest/2024",
           "status": "completed"
         },
         "2026": {
+          "archived": true,
           "challenge_count": 30,
           "date_end": "2026-05-09",
           "date_start": "2026-05-09",
@@ -545,6 +600,7 @@
               "url": "https://student-activity.binus.ac.id/csc/2026/05/csc-ctf-contest-2026/"
             }
           ],
+          "slug": "competitions/csc-ctf-contest/2026",
           "status": "completed"
         }
       }
@@ -556,6 +612,7 @@
       "url": "https://cyberjawara.id/",
       "years": {
         "2015": {
+          "archived": true,
           "challenge_count": 3,
           "date_end": "2015-11-10",
           "name": "Cyber Jawara 2015",
@@ -572,6 +629,7 @@
               "url": "https://github.com/aliansi/soal-cyber-jawara-2015"
             }
           ],
+          "slug": "competitions/cyber-jawara/2015",
           "status": "completed",
           "writeups": [
             {
@@ -581,6 +639,7 @@
           ]
         },
         "2017": {
+          "archived": true,
           "challenge_count": 23,
           "name": "Cyber Jawara 2017",
           "refs": [
@@ -590,9 +649,11 @@
               "url": "https://github.com/akanura/cyber-jawara-2017"
             }
           ],
+          "slug": "competitions/cyber-jawara/2017",
           "status": "completed"
         },
         "2018": {
+          "archived": true,
           "challenge_count": 12,
           "date_end": "2018-10-11",
           "date_start": "2018-10-09",
@@ -604,9 +665,11 @@
               "url": "https://github.com/farisv/CJ2018-Final-CTF"
             }
           ],
+          "slug": "competitions/cyber-jawara/2018",
           "status": "completed"
         },
         "2019": {
+          "archived": true,
           "challenge_count": 17,
           "name": "Cyber Jawara 2019",
           "refs": [
@@ -616,6 +679,7 @@
               "url": "https://github.com/ArkAngels/CTF-Source-Codes"
             }
           ],
+          "slug": "competitions/cyber-jawara/2019",
           "status": "completed",
           "writeups": [
             {
@@ -625,6 +689,7 @@
           ]
         },
         "2020": {
+          "archived": true,
           "challenge_count": 42,
           "name": "Cyber Jawara 2020",
           "refs": [
@@ -639,6 +704,7 @@
               "url": "https://github.com/farisv/CJ2020-Final-CTF"
             }
           ],
+          "slug": "competitions/cyber-jawara/2020",
           "status": "completed",
           "writeups": [
             {
@@ -648,6 +714,7 @@
           ]
         },
         "2023": {
+          "archived": true,
           "challenge_count": 22,
           "date_end": "2023-12-16",
           "name": "Cyber Jawara 2023",
@@ -663,9 +730,11 @@
               "url": "https://github.com/Danieldd28/CyberJawara23-Finalist"
             }
           ],
+          "slug": "competitions/cyber-jawara/2023",
           "status": "completed"
         },
         "2024": {
+          "archived": false,
           "date_end": "2024-10-27",
           "date_start": "2024-10-26",
           "name": "Cyber Jawara 2024",
@@ -686,9 +755,11 @@
               "url": "https://cyberjawara.id/2024/high-school"
             }
           ],
+          "slug": "competitions/cyber-jawara/2024",
           "status": "completed"
         },
         "2025": {
+          "archived": true,
           "challenge_count": 35,
           "date_end": "2025-02-08",
           "name": "Cyber Jawara 2025",
@@ -704,6 +775,7 @@
               "url": "https://github.com/sksd-id/CJ2025-public"
             }
           ],
+          "slug": "competitions/cyber-jawara/2025",
           "status": "completed"
         }
       }
@@ -714,6 +786,7 @@
       "organizer": "CSIRT.ID",
       "years": {
         "2024": {
+          "archived": true,
           "challenge_count": 27,
           "date_end": "2024-10-28",
           "date_start": "2024-10-27",
@@ -731,6 +804,7 @@
               "url": "https://github.com/farisv/The-Cyber-Jawara-International-2024-CTF"
             }
           ],
+          "slug": "competitions/cyber-jawara-international/2024",
           "status": "completed"
         }
       }
@@ -741,6 +815,7 @@
       "organizer": "Meta4sec dan CYBER SPECTERS",
       "years": {
         "2024": {
+          "archived": true,
           "challenge_count": 4,
           "date_end": "2024-08-22",
           "date_start": "2024-08-18",
@@ -752,6 +827,7 @@
               "url": "https://www.linkedin.com/feed/update/urn:li:activity:7222554339498680320"
             }
           ],
+          "slug": "competitions/cyber-ops-clash-ctf/2024",
           "status": "completed",
           "writeups": [
             {
@@ -761,8 +837,10 @@
           ]
         },
         "2025": {
+          "archived": false,
           "name": "Cyber Ops Clash 2025",
           "refs": [],
+          "slug": "competitions/cyber-ops-clash-ctf/2025",
           "status": "unknown"
         }
       }
@@ -774,6 +852,7 @@
       "url": "https://find-it.id/",
       "years": {
         "2023": {
+          "archived": true,
           "challenge_count": 40,
           "date_end": "2023-06-03",
           "date_start": "2023-05-14",
@@ -790,9 +869,11 @@
               "url": "https://taalenta.id/blog/taalenta-dipercaya-sebagai-problem-setter-pada-ajang-capture-the-flag-ctf-findit-ugm-2023/"
             }
           ],
+          "slug": "competitions/find-it-ctf/2023",
           "status": "completed"
         },
         "2024": {
+          "archived": true,
           "challenge_count": 16,
           "name": "Find IT! 2024 CTF",
           "refs": [
@@ -812,6 +893,7 @@
               "url": "https://github.com/jonscafe/ctfs-write-ups"
             }
           ],
+          "slug": "competitions/find-it-ctf/2024",
           "status": "completed",
           "writeups": [
             {
@@ -825,6 +907,7 @@
           ]
         },
         "2025": {
+          "archived": false,
           "name": "Find IT! 2025 CTF",
           "refs": [
             {
@@ -843,9 +926,11 @@
               "url": "https://id.linkedin.com/company/findit-ugm"
             }
           ],
+          "slug": "competitions/find-it-ctf/2025",
           "status": "completed"
         },
         "2026": {
+          "archived": true,
           "challenge_count": 10,
           "name": "Find IT! CTF 2026",
           "refs": [
@@ -875,6 +960,7 @@
               "url": "https://www.linkedin.com/posts/findit-ugm_findit-findit2026-itcompetition-activity-7430181540564996097-lwvs"
             }
           ],
+          "slug": "competitions/find-it-ctf/2026",
           "status": "completed"
         }
       }
@@ -886,6 +972,7 @@
       "url": "https://gemastik.kemdikbud.go.id/",
       "years": {
         "2023": {
+          "archived": true,
           "challenge_count": 23,
           "date_end": "2023-09-16",
           "date_start": "2023-07-16",
@@ -912,6 +999,7 @@
               "url": "https://news.ums.ac.id/id/berita/tim-mahasiswa-ums-sabet-juara-iii-pada-ajang-gemastik-xvi-2023-cabang-keamanan-siber/"
             }
           ],
+          "slug": "competitions/gemastik-ctf/2023",
           "status": "completed",
           "writeups": [
             {
@@ -921,6 +1009,7 @@
           ]
         },
         "2024": {
+          "archived": true,
           "challenge_count": 27,
           "date_end": "2024-09-24",
           "date_start": "2024-07-12",
@@ -952,6 +1041,7 @@
               "url": "https://pusatprestasinasional.kemendikdasmen.go.id/uploads/lampiran/Buku%20Saku%20Gemastik%20XVII%20Tahun%202024-Universitas%20Negeri%20Semarang.pdf"
             }
           ],
+          "slug": "competitions/gemastik-ctf/2024",
           "status": "completed",
           "writeups": [
             {
@@ -969,6 +1059,7 @@
           ]
         },
         "2025": {
+          "archived": true,
           "challenge_count": 10,
           "date_end": "2025-10-30",
           "date_start": "2025-08-24",
@@ -990,6 +1081,7 @@
               "url": "https://static-gemastik18.telkomuniversity.ac.id/Panduan%20GEMASTIK%202025.pdf"
             }
           ],
+          "slug": "competitions/gemastik-ctf/2025",
           "status": "completed"
         }
       }
@@ -1001,6 +1093,7 @@
       "url": "https://ittoday.web.id/competition/hack-today",
       "years": {
         "2023": {
+          "archived": true,
           "challenge_count": 62,
           "name": "HackToday 2023",
           "refs": [
@@ -1015,9 +1108,11 @@
               "url": "https://olimpiade-update.com/it-today-2023-competition/"
             }
           ],
+          "slug": "competitions/hacktoday-ctf/2023",
           "status": "completed"
         },
         "2024": {
+          "archived": true,
           "challenge_count": 22,
           "date_end": "2024-09-21",
           "date_start": "2024-08-17",
@@ -1044,6 +1139,7 @@
               "url": "https://github.com/wondping0/Hacktoday2024_Quals"
             }
           ],
+          "slug": "competitions/hacktoday-ctf/2024",
           "status": "completed",
           "writeups": [
             {
@@ -1069,6 +1165,7 @@
           ]
         },
         "2025": {
+          "archived": true,
           "challenge_count": 29,
           "date_end": "2025-09-27",
           "date_start": "2025-08-02",
@@ -1080,9 +1177,11 @@
               "url": "https://github.com/cybersecurityipb/hacktoday2025"
             }
           ],
+          "slug": "competitions/hacktoday-ctf/2025",
           "status": "completed"
         },
         "2026": {
+          "archived": false,
           "date_end": "2026-10-03",
           "date_start": "2026-09-11",
           "name": "HackToday 2026",
@@ -1098,6 +1197,7 @@
               "url": "https://ittoday.web.id/competition/hack-today"
             }
           ],
+          "slug": "competitions/hacktoday-ctf/2026",
           "status": "completed"
         }
       }
@@ -1108,9 +1208,11 @@
       "organizer": "BPJS Kesehatan",
       "years": {
         "2022": {
+          "archived": false,
           "date_start": "2022-09-17",
           "name": "Healthkathon 2022",
           "refs": [],
+          "slug": "competitions/healthkathon/2022",
           "status": "completed",
           "writeups": [
             {
@@ -1120,9 +1222,11 @@
           ]
         },
         "2023": {
+          "archived": false,
           "date_end": "2023-09-23",
           "name": "Healthkathon 2.0",
           "refs": [],
+          "slug": "competitions/healthkathon/2023",
           "status": "completed",
           "writeups": [
             {
@@ -1132,6 +1236,7 @@
           ]
         },
         "2024": {
+          "archived": false,
           "name": "Healthkathon 2024",
           "refs": [
             {
@@ -1140,6 +1245,7 @@
               "url": "https://poliban.ac.id/kalahkan-408-tim-tim-urang-banua-itech-poliban-juara-1-kategori-security-healthkathon-bpjs-kesehatan-2024/"
             }
           ],
+          "slug": "competitions/healthkathon/2024",
           "status": "completed"
         }
       }
@@ -1151,6 +1257,7 @@
       "url": "https://hology.ub.ac.id/",
       "years": {
         "2020": {
+          "archived": true,
           "challenge_count": 17,
           "name": "HOLOGY 3.0 CTF",
           "refs": [
@@ -1165,9 +1272,11 @@
               "url": "https://github.com/porosub/infra-ctf/tree/b6b983276062c03778ab0efd08595ec3ad5db406/Hology%203.0"
             }
           ],
+          "slug": "competitions/hology-ctf/2020",
           "status": "completed"
         },
         "2021": {
+          "archived": true,
           "challenge_count": 31,
           "name": "HOLOGY 4.0 CTF",
           "refs": [
@@ -1182,9 +1291,11 @@
               "url": "https://github.com/porosub/infra-ctf/tree/b6b983276062c03778ab0efd08595ec3ad5db406/Hology%204.0"
             }
           ],
+          "slug": "competitions/hology-ctf/2021",
           "status": "completed"
         },
         "2023": {
+          "archived": true,
           "challenge_count": 6,
           "name": "HOLOGY 6.0 CTF",
           "refs": [
@@ -1194,6 +1305,7 @@
               "url": "https://github.com/dimasma0305/My-CTF-Challenges/tree/4873f89cbd243cf7edc324ad56e919dadfa33ecd"
             }
           ],
+          "slug": "competitions/hology-ctf/2023",
           "status": "completed",
           "writeups": [
             {
@@ -1203,6 +1315,7 @@
           ]
         },
         "2024": {
+          "archived": true,
           "challenge_count": 5,
           "name": "HOLOGY 7.0 CTF",
           "refs": [
@@ -1212,6 +1325,7 @@
               "url": "https://www.its.ac.id/it/mahasiswa-its-raih-juara-2-dalam-ctf-hology-2025-bukti-keunggulan-di-bidang-keamanan-siber/"
             }
           ],
+          "slug": "competitions/hology-ctf/2024",
           "status": "completed",
           "writeups": [
             {
@@ -1233,6 +1347,7 @@
           ]
         },
         "2025": {
+          "archived": false,
           "name": "HOLOGY CTF 2025",
           "refs": [
             {
@@ -1241,9 +1356,11 @@
               "url": "https://www.its.ac.id/it/mahasiswa-its-raih-juara-2-dalam-ctf-hology-2025-bukti-keunggulan-di-bidang-keamanan-siber/"
             }
           ],
+          "slug": "competitions/hology-ctf/2025",
           "status": "completed"
         },
         "2026": {
+          "archived": false,
           "date_end": "2026-10-03",
           "date_start": "2026-09-19",
           "name": "HOLOGY 9.0 HoloHack",
@@ -1254,6 +1371,7 @@
               "url": "https://hology.ub.ac.id/competitions/holohack"
             }
           ],
+          "slug": "competitions/hology-ctf/2026",
           "status": "completed"
         }
       }
@@ -1265,16 +1383,21 @@
       "url": "https://ifestunpad.com/",
       "years": {
         "2022": {
+          "archived": false,
           "name": "IFEST CTF 2022",
           "refs": [],
+          "slug": "competitions/ifest-ctf/2022",
           "status": "unknown"
         },
         "2023": {
+          "archived": false,
           "name": "IFEST CTF 2023",
           "refs": [],
+          "slug": "competitions/ifest-ctf/2023",
           "status": "unknown"
         },
         "2024": {
+          "archived": true,
           "challenge_count": 18,
           "name": "IFEST CTF 2024",
           "refs": [
@@ -1284,14 +1407,18 @@
               "url": "https://github.com/PETIRsec/ctf-archive/tree/056ebe3bda4644fcd3d148dc16c34baa92457ffd/ifest-2024"
             }
           ],
+          "slug": "competitions/ifest-ctf/2024",
           "status": "unknown"
         },
         "2025": {
+          "archived": false,
           "name": "IFEST CTF 2025",
           "refs": [],
+          "slug": "competitions/ifest-ctf/2025",
           "status": "unknown"
         },
         "2026": {
+          "archived": false,
           "date_end": "2026-09-26",
           "date_start": "2026-09-12",
           "name": "IFEST 2026 CTF",
@@ -1307,6 +1434,7 @@
               "url": "https://www.darmajaya.ac.id/mahasiswa-teknik-informatika-kampus-unggul-iib-darmajaya-raih-juara-1-nasional-kompetisi-cyber-security-ifest-2026/"
             }
           ],
+          "slug": "competitions/ifest-ctf/2026",
           "status": "completed"
         }
       }
@@ -1318,11 +1446,14 @@
       "url": "https://www.computerclubpnb.com/programkerja/intechfest",
       "years": {
         "2022": {
+          "archived": false,
           "name": "IntechFest CTF 2022",
           "refs": [],
+          "slug": "competitions/intechfest-ctf/2022",
           "status": "unknown"
         },
         "2023": {
+          "archived": true,
           "challenge_count": 9,
           "name": "IntechFest 2023 PNBCTF",
           "refs": [
@@ -1332,9 +1463,11 @@
               "url": "https://github.com/TCP1P/INTECHFEST-CTF-2023-Challenges"
             }
           ],
+          "slug": "competitions/intechfest-ctf/2023",
           "status": "completed"
         },
         "2024": {
+          "archived": true,
           "challenge_count": 31,
           "date_end": "2024-09-08",
           "date_start": "2024-09-07",
@@ -1346,9 +1479,11 @@
               "url": "https://github.com/ctf-itb/intechfest-ctf-2024-challenges-public/blob/main/conf.yaml"
             }
           ],
+          "slug": "competitions/intechfest-ctf/2024",
           "status": "completed"
         },
         "2025": {
+          "archived": true,
           "challenge_count": 19,
           "date_end": "2025-09-07",
           "date_start": "2025-09-06",
@@ -1365,6 +1500,7 @@
               "url": "https://himaiftelkom.com/informasi-lomba-agustus-september-2025/"
             }
           ],
+          "slug": "competitions/intechfest-ctf/2025",
           "status": "completed"
         }
       }
@@ -1375,6 +1511,7 @@
       "organizer": "Telkom University",
       "years": {
         "2024": {
+          "archived": true,
           "challenge_count": 20,
           "date_end": "2024-12-08",
           "date_start": "2024-11-23",
@@ -1391,6 +1528,7 @@
               "url": "https://www.ajanglomba.com/2024/10/interfest-2024-kompetisi-workshop_5.html"
             }
           ],
+          "slug": "competitions/interfest-ctf/2024",
           "status": "completed",
           "writeups": [
             {
@@ -1411,6 +1549,7 @@
       "organizer": "Institut Teknologi Del",
       "years": {
         "2024": {
+          "archived": true,
           "challenge_count": 28,
           "name": "IT Del CTF 2024",
           "refs": [
@@ -1420,6 +1559,7 @@
               "url": "https://github.com/jonscafe/itdel-ctf"
             }
           ],
+          "slug": "competitions/itdel-ctf/2024",
           "status": "completed"
         }
       }
@@ -1431,6 +1571,7 @@
       "url": "https://itfestmicroipb.com/",
       "years": {
         "2025": {
+          "archived": true,
           "challenge_count": 28,
           "date_end": "2025-08-23",
           "date_start": "2025-07-24",
@@ -1452,6 +1593,7 @@
               "url": "https://www.infolombait.com/2025/06/it-fest-2025.html"
             }
           ],
+          "slug": "competitions/itfest-micro-ipb/2025",
           "status": "completed"
         }
       }
@@ -1463,6 +1605,7 @@
       "url": "https://itsec.asia/",
       "years": {
         "2025": {
+          "archived": true,
           "challenge_count": 42,
           "date_end": "2025-08-10",
           "date_start": "2025-08-01",
@@ -1479,6 +1622,7 @@
               "url": "https://itsec.asia/blog/7-things-youll-only-find-at-itsec-cybersecurity-summit-2025"
             }
           ],
+          "slug": "competitions/itsec-ctf/2025",
           "status": "completed"
         }
       }
@@ -1490,6 +1634,7 @@
       "url": "https://ctf.ittsec.net/",
       "years": {
         "2025": {
+          "archived": false,
           "date_end": "2025-09-21",
           "date_start": "2025-09-21",
           "name": "ITTSEC CTF 2025",
@@ -1506,6 +1651,7 @@
               "url": "https://www.linkedin.com/posts/institut-teknologi-tangerang-selatan_kami-ucapkan-selamat-kepada-pemenang-lomba-activity-7376407484057649152-lsQ0"
             }
           ],
+          "slug": "competitions/ittsec-ctf/2025",
           "status": "completed"
         }
       }
@@ -1517,6 +1663,7 @@
       "url": "https://jointsxinspire.com/ctf",
       "years": {
         "2021": {
+          "archived": true,
           "challenge_count": 34,
           "name": "JOINTS CTF 2021",
           "refs": [
@@ -1526,9 +1673,11 @@
               "url": "https://github.com/OmahTI-UGM/JOINTS2021-CTF-Probset"
             }
           ],
+          "slug": "competitions/joints-ctf/2021",
           "status": "completed"
         },
         "2023": {
+          "archived": false,
           "date_end": "2023-05-20",
           "date_start": "2023-04-09",
           "name": "JOINTS CTF 2023",
@@ -1539,6 +1688,7 @@
               "url": "https://ctfpal.com/writeups/ctf/joints-ctf-2023-2023-community"
             }
           ],
+          "slug": "competitions/joints-ctf/2023",
           "status": "completed",
           "writeups": [
             {
@@ -1560,6 +1710,7 @@
           ]
         },
         "2026": {
+          "archived": false,
           "date_start": "2026-09-28",
           "name": "JOINTS CTF 2026",
           "refs": [
@@ -1569,6 +1720,7 @@
               "url": "https://tcp.1pc.tf/games/44"
             }
           ],
+          "slug": "competitions/joints-ctf/2026",
           "status": "completed"
         }
       }
@@ -1580,6 +1732,7 @@
       "url": "https://ncw.cscbinus.org/",
       "years": {
         "2022": {
+          "archived": true,
           "date_end": "2022-11-12",
           "date_start": "2022-11-05",
           "name": "National Cyber Week CTF 2022",
@@ -1596,9 +1749,11 @@
               "url": "https://student-activity.binus.ac.id/csc/2022/11/national-cyber-week-2022/"
             }
           ],
+          "slug": "competitions/national-cyber-week-ctf/2022",
           "status": "completed"
         },
         "2023": {
+          "archived": true,
           "date_end": "2023-12-03",
           "date_start": "2023-11-19",
           "name": "National Cyber Week CTF 2023",
@@ -1610,9 +1765,11 @@
               "url": "https://student-activity.binus.ac.id/csc/2023/12/recap-national-cyber-week-2023/"
             }
           ],
+          "slug": "competitions/national-cyber-week-ctf/2023",
           "status": "completed"
         },
         "2024": {
+          "archived": true,
           "challenge_count": 27,
           "date_end": "2024-11-16",
           "date_start": "2024-10-06",
@@ -1635,9 +1792,11 @@
               "url": "https://web.archive.org/web/20241215230447/https://ncw.cscbinus.com/"
             }
           ],
+          "slug": "competitions/national-cyber-week-ctf/2024",
           "status": "completed"
         },
         "2025": {
+          "archived": true,
           "challenge_count": 18,
           "date_end": "2025-12-06",
           "date_start": "2025-11-23",
@@ -1654,6 +1813,7 @@
               "url": "https://student-activity.binus.ac.id/csc/2025/12/national-cyber-week-2025/"
             }
           ],
+          "slug": "competitions/national-cyber-week-ctf/2025",
           "status": "completed",
           "writeups": [
             {
@@ -1663,6 +1823,7 @@
           ]
         },
         "2026": {
+          "archived": false,
           "name": "National Cyber Week 2026",
           "refs": [
             {
@@ -1671,6 +1832,7 @@
               "url": "https://ncw.cscbinus.org/login"
             }
           ],
+          "slug": "competitions/national-cyber-week-ctf/2026",
           "status": "planned"
         }
       }
@@ -1682,6 +1844,7 @@
       "url": "https://tri.sv.ugm.ac.id/netcompugm/",
       "years": {
         "2024": {
+          "archived": true,
           "challenge_count": 23,
           "date_end": "2024-02-04",
           "name": "NETCOMP 2.0",
@@ -1702,6 +1865,7 @@
               "url": "https://tri.sv.ugm.ac.id/netcomp2/"
             }
           ],
+          "slug": "competitions/netcomp-ctf/2024",
           "status": "completed",
           "writeups": [
             {
@@ -1711,6 +1875,7 @@
           ]
         },
         "2025": {
+          "archived": false,
           "date_end": "2025-02-02",
           "name": "NETCOMP 3.0",
           "refs": [
@@ -1730,6 +1895,7 @@
               "url": "https://www.linkedin.com/posts/netcompugm_yogyakarta-februari-2025-national-networking-activity-7302496374330114048-i0u5"
             }
           ],
+          "slug": "competitions/netcomp-ctf/2025",
           "status": "completed",
           "writeups": [
             {
@@ -1767,6 +1933,7 @@
       "url": "https://www.recursion.id/",
       "years": {
         "2025": {
+          "archived": true,
           "challenge_count": 5,
           "date_end": "2025-04-13",
           "name": "RECURSION 1.0 CTF",
@@ -1782,6 +1949,7 @@
               "url": "https://recursionuh.my.id/"
             }
           ],
+          "slug": "competitions/recursion-ctf/2025",
           "status": "completed",
           "writeups": [
             {
@@ -1791,6 +1959,7 @@
           ]
         },
         "2026": {
+          "archived": false,
           "date_end": "2026-10-31",
           "date_start": "2026-10-30",
           "name": "RECURSION 2.0 CTF",
@@ -1806,6 +1975,7 @@
               "url": "https://www.recursion.id/"
             }
           ],
+          "slug": "competitions/recursion-ctf/2026",
           "status": "completed"
         }
       }
@@ -1816,6 +1986,7 @@
       "organizer": "TCP1P",
       "years": {
         "2023": {
+          "archived": true,
           "challenge_count": 16,
           "name": "SecureTheSystem 2023",
           "refs": [
@@ -1825,6 +1996,7 @@
               "url": "https://github.com/TCP1P/SecureTheSystem2023"
             }
           ],
+          "slug": "competitions/securethesystem-ctf/2023",
           "status": "completed"
         }
       }
@@ -1836,6 +2008,7 @@
       "url": "https://www.slashrootctf.id/",
       "years": {
         "2022": {
+          "archived": false,
           "date_end": "2022-10-16",
           "name": "SlashRoot CTF 6.0",
           "refs": [
@@ -1845,9 +2018,11 @@
               "url": "https://www.stikom-bali.ac.id/id/kelompok-studi-linux-gelar-lomba-slahsroot-ctf-6-0/"
             }
           ],
+          "slug": "competitions/slashroot-ctf/2022",
           "status": "completed"
         },
         "2023": {
+          "archived": true,
           "challenge_count": 46,
           "date_end": "2023-11-04",
           "date_start": "2023-09-30",
@@ -1859,9 +2034,11 @@
               "url": "https://github.com/Kelompok-Studi-Linux-Stikom-Bali/soal-slashroot-7"
             }
           ],
+          "slug": "competitions/slashroot-ctf/2023",
           "status": "completed"
         },
         "2024": {
+          "archived": true,
           "challenge_count": 26,
           "date_end": "2024-11-08",
           "date_start": "2024-09-28",
@@ -1873,6 +2050,7 @@
               "url": "https://github.com/Kelompok-Studi-Linux-Stikom-Bali/slashroot-8-challs"
             }
           ],
+          "slug": "competitions/slashroot-ctf/2024",
           "status": "completed"
         }
       }
@@ -1883,6 +2061,7 @@
       "organizer": "Serikat Newbie Indonesia (SNI Cybersecurity Team)",
       "years": {
         "2024": {
+          "archived": true,
           "challenge_count": 36,
           "date_end": "2024-11-24",
           "date_start": "2024-11-23",
@@ -1904,6 +2083,7 @@
               "url": "https://www.linkedin.com/posts/serikatnewbie-id_cybersecurity-capturetheflag-activity-7266629122141896704-fMCa"
             }
           ],
+          "slug": "competitions/sni-ctf/2024",
           "status": "completed",
           "writeups": [
             {
@@ -1913,6 +2093,7 @@
           ]
         },
         "2025": {
+          "archived": true,
           "date_end": "2025-11-23",
           "date_start": "2025-11-22",
           "name": "SNI CTF 2025",
@@ -1928,6 +2109,7 @@
               "url": "https://himaiftelkom.com/informasi-lomba-november-desember-2025-2/"
             }
           ],
+          "slug": "competitions/sni-ctf/2025",
           "status": "completed",
           "writeups": [
             {
@@ -1949,6 +2131,7 @@
       "url": "https://ctf.tcp1p.com/",
       "years": {
         "2023": {
+          "archived": true,
           "challenge_count": 61,
           "date_end": "2023-10-15",
           "date_start": "2023-10-13",
@@ -1965,9 +2148,11 @@
               "url": "https://github.com/TCP1P/TCP1P-CTF-2023-Challenges"
             }
           ],
+          "slug": "competitions/tcp1p-ctf/2023",
           "status": "completed"
         },
         "2024": {
+          "archived": true,
           "challenge_count": 65,
           "date_end": "2024-10-13",
           "date_start": "2024-10-11",
@@ -1984,6 +2169,7 @@
               "url": "https://github.com/TCP1P/TCP1P-CTF-2024-Challenges-Public"
             }
           ],
+          "slug": "competitions/tcp1p-ctf/2024",
           "status": "completed"
         }
       }
@@ -1994,6 +2180,7 @@
       "organizer": "TCP1P",
       "years": {
         "2024": {
+          "archived": true,
           "challenge_count": 36,
           "name": "TCP1P CTF Special Ramadhan 2024",
           "refs": [
@@ -2003,9 +2190,11 @@
               "url": "https://github.com/TCP1P/TCP1P-CTF-Special-Ramadhan-2024"
             }
           ],
+          "slug": "competitions/tcp1p-ctf-special-ramadhan/2024",
           "status": "completed"
         },
         "2025": {
+          "archived": true,
           "challenge_count": 35,
           "date_start": "2025-03-04",
           "name": "TCP1P CTF Special Ramadhan 2025",
@@ -2016,6 +2205,7 @@
               "url": "https://github.com/TCP1P/TCP1P-CTF-Special-Ramadhan-2025"
             }
           ],
+          "slug": "competitions/tcp1p-ctf-special-ramadhan/2025",
           "status": "completed"
         }
       }
@@ -2027,6 +2217,7 @@
       "url": "https://www.techcomfest.com/",
       "years": {
         "2023": {
+          "archived": true,
           "challenge_count": 3,
           "date_end": "2023-01-21",
           "name": "Techcomfest 2023 CTF",
@@ -2038,9 +2229,11 @@
               "url": "https://ab.polines.ac.id/en/techcomfest-2023/"
             }
           ],
+          "slug": "competitions/techcomfest-ctf/2023",
           "status": "completed"
         },
         "2024": {
+          "archived": true,
           "challenge_count": 10,
           "date_end": "2024-01-20",
           "date_start": "2023-12-21",
@@ -2062,9 +2255,11 @@
               "url": "https://github.com/dimasma0305/My-CTF-Challenges/tree/4873f89cbd243cf7edc324ad56e919dadfa33ecd/My-CTF-Challenges/TECHCOMFEST-2024"
             }
           ],
+          "slug": "competitions/techcomfest-ctf/2024",
           "status": "completed"
         },
         "2025": {
+          "archived": true,
           "challenge_count": 25,
           "date_end": "2025-01-20",
           "date_start": "2024-12-21",
@@ -2086,9 +2281,11 @@
               "url": "https://techcomfest.ukmpcc.org/"
             }
           ],
+          "slug": "competitions/techcomfest-ctf/2025",
           "status": "completed"
         },
         "2026": {
+          "archived": true,
           "challenge_count": 21,
           "date_end": "2026-01-20",
           "date_start": "2025-12-21",
@@ -2115,6 +2312,7 @@
               "url": "https://www.techcomfest.com/competition/ctf"
             }
           ],
+          "slug": "competitions/techcomfest-ctf/2026",
           "status": "completed"
         }
       }
@@ -2126,11 +2324,14 @@
       "url": "https://bemfikti-gunadarma.web.id/technofair/details/competitions/capture-the-flag",
       "years": {
         "2023": {
+          "archived": false,
           "name": "TechnoFair CTF 2023",
           "refs": [],
+          "slug": "competitions/technofair-ctf/2023",
           "status": "unknown"
         },
         "2024": {
+          "archived": true,
           "challenge_count": 31,
           "name": "TechnoFair 11.0 Capture The Flag",
           "refs": [
@@ -2140,6 +2341,7 @@
               "url": "https://github.com/endraanugrah12/TechnoFair11-CTF"
             }
           ],
+          "slug": "competitions/technofair-ctf/2024",
           "status": "completed",
           "writeups": [
             {
@@ -2153,6 +2355,7 @@
           ]
         },
         "2025": {
+          "archived": false,
           "name": "TechnoFair 12.0 Capture The Flag",
           "refs": [
             {
@@ -2161,6 +2364,7 @@
               "url": "https://bemfikti-gunadarma.web.id/technofair/details/competitions/capture-the-flag"
             }
           ],
+          "slug": "competitions/technofair-ctf/2025",
           "status": "completed"
         }
       }
@@ -2171,6 +2375,7 @@
       "organizer": "Talent Scouting Academy (Digital Talent Scholarship, Kementerian Komunikasi dan Digital)",
       "years": {
         "2024": {
+          "archived": true,
           "challenge_count": 20,
           "date_end": "2024-11-10",
           "date_start": "2024-11-09",
@@ -2203,6 +2408,7 @@
               "url": "https://sainsdata.pens.ac.id/kompetisi-cyber-security-2024/"
             }
           ],
+          "slug": "competitions/tsa-cyber-champion/2024",
           "status": "completed"
         }
       }
@@ -2213,6 +2419,7 @@
       "organizer": "InfraDigital Foundation",
       "years": {
         "2023": {
+          "archived": true,
           "challenge_count": 10,
           "date_end": "2023-05-23",
           "name": "U-Connect 2023 (Cybersecurity Hackathon)",
@@ -2228,6 +2435,7 @@
               "url": "https://www.youtube.com/watch?v=yvwg-oOTJnw"
             }
           ],
+          "slug": "competitions/uconnect-ctf/2023",
           "status": "completed"
         }
       }
@@ -2238,6 +2446,7 @@
       "organizer": "UKM Cyber Security ITS (UCS)",
       "years": {
         "2025": {
+          "archived": true,
           "challenge_count": 12,
           "name": "UKM EXPO 2025 Micro CTF",
           "refs": [
@@ -2252,6 +2461,7 @@
               "url": "https://www.its.ac.id/news/gerigi-x-ukm-expo-its-2025-ukir-semangat-berkarya-mahasiswa-baru/"
             }
           ],
+          "slug": "competitions/ukex-micro-ctf/2025",
           "status": "completed"
         }
       }
@@ -2262,8 +2472,10 @@
       "organizer": "Universitas Negeri Yogyakarta",
       "years": {
         "2023": {
+          "archived": false,
           "name": "Unity CTF 2023",
           "refs": [],
+          "slug": "competitions/unity-ctf/2023",
           "status": "completed",
           "writeups": [
             {
@@ -2281,6 +2493,7 @@
       "url": "https://wreckit.id/",
       "years": {
         "2022": {
+          "archived": false,
           "name": "Wreck-IT 3.0",
           "refs": [
             {
@@ -2289,9 +2502,11 @@
               "url": "https://www.banksinarmas.com/id/informasi/wreck-it-2023"
             }
           ],
+          "slug": "competitions/wreck-it/2022",
           "status": "completed"
         },
         "2023": {
+          "archived": true,
           "challenge_count": 28,
           "date_end": "2023-05-20",
           "date_start": "2023-05-20",
@@ -2319,9 +2534,11 @@
               "url": "https://www.banksinarmas.com/id/informasi/wreck-it-2023"
             }
           ],
+          "slug": "competitions/wreck-it/2023",
           "status": "completed"
         },
         "2024": {
+          "archived": true,
           "challenge_count": 8,
           "date_end": "2024-08-21",
           "date_start": "2024-08-21",
@@ -2338,9 +2555,11 @@
               "url": "https://poltekssn.ac.id/berita/korps-taruna-poltek-ssn-selenggarakan-event-wreck-it-5-0/"
             }
           ],
+          "slug": "competitions/wreck-it/2024",
           "status": "completed"
         },
         "2025": {
+          "archived": true,
           "challenge_count": 4,
           "date_end": "2025-10-23",
           "date_start": "2025-10-04",
@@ -2362,6 +2581,7 @@
               "url": "https://poltekssn.ac.id/berita/poltek-ssn-sukses-gelar-icocics-dan-final-wreck-it-competition-2025-kolaborasi-global-untuk-ketahanan-siber-nasional/"
             }
           ],
+          "slug": "competitions/wreck-it/2025",
           "status": "completed",
           "writeups": [
             {
@@ -2371,6 +2591,7 @@
           ]
         },
         "2026": {
+          "archived": true,
           "challenge_count": 28,
           "date_start": "2026-08-07",
           "name": "Wreck-IT 7.0",
@@ -2391,6 +2612,7 @@
               "url": "https://wreckit.id/terms"
             }
           ],
+          "slug": "competitions/wreck-it/2026",
           "status": "completed"
         }
       }

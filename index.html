@@ -7,6 +7,35 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     body { font-family: Inter, ui-sans-serif, system-ui, sans-serif; }
+    .matrix-sticky {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background-color: rgb(15 23 42);
+      pointer-events: none;
+    }
+    .matrix-sticky > :not(#matrix-year-bar) { pointer-events: auto; }
+    .matrix-year-bar {
+      position: relative;
+      overflow: hidden;
+      box-sizing: border-box;
+      background-color: rgb(15 23 42);
+      pointer-events: none;
+    }
+    .matrix-year-track { position: relative; height: 100%; }
+    #matrix-head th {
+      color: transparent;
+      vertical-align: top;
+      padding-bottom: 1rem;
+    }
+    .matrix-year-track span {
+      position: absolute;
+      box-sizing: border-box;
+      display: flex;
+      align-items: flex-start;
+      color: rgb(148 163 184);
+      font-weight: 500;
+    }
   </style>
 </head>
 <body class="bg-slate-950 text-slate-200 min-h-screen">
@@ -50,22 +79,27 @@
       </div>
     </section>
 
-    <section class="rounded-xl border border-slate-800 bg-slate-900 p-4">
-      <div class="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
-        <div>
-          <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-            <h2 class="text-xl font-semibold text-white">Edition matrix</h2>
-            <p id="matrix-source" class="text-slate-300"></p>
+    <section class="rounded-xl border border-slate-800 bg-slate-900 px-4 pb-4">
+      <div class="matrix-sticky pt-4">
+        <div class="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+          <div>
+            <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+              <h2 class="text-xl font-semibold text-white">Edition matrix</h2>
+              <p id="matrix-source" class="text-slate-300"></p>
+            </div>
+            <p id="matrix-hint" class="mt-1 text-sm text-slate-400">Click a colored cell to view more details about the edition.</p>
           </div>
-          <p id="matrix-hint" class="mt-1 text-sm text-slate-400">Click a colored cell to view more details about the edition.</p>
+          <label class="text-sm text-slate-400 flex flex-col gap-1 sm:w-64">
+            Search
+            <input id="competition-search" type="search" placeholder="Competition name" class="bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-slate-100">
+          </label>
         </div>
-        <label class="text-sm text-slate-400 flex flex-col gap-1 sm:w-64">
-          Search
-          <input id="competition-search" type="search" placeholder="Competition name" class="bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-slate-100">
-        </label>
+        <p id="matrix-empty" class="hidden mt-3 text-slate-400">No competitions in this feed.</p>
+        <div id="matrix-year-bar" class="matrix-year-bar mt-4" aria-hidden="true" hidden>
+          <div id="matrix-year-track" class="matrix-year-track"></div>
+        </div>
       </div>
-      <p id="matrix-empty" class="hidden mt-3 text-slate-400">No competitions in this feed.</p>
-      <div class="mt-4 overflow-x-auto">
+      <div id="matrix-x" class="overflow-x-auto">
         <table class="min-w-full text-sm border-separate border-spacing-1">
           <thead id="matrix-head"></thead>
           <tbody id="matrix-body"></tbody>
@@ -166,6 +200,69 @@
       return node;
     }
 
+    function svgIcon(path) {
+      const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+      svg.setAttribute("viewBox", "0 0 16 16");
+      svg.setAttribute("aria-hidden", "true");
+      svg.setAttribute("class", "h-5 w-5");
+      svg.setAttribute("fill", "currentColor");
+      const shape = document.createElementNS("http://www.w3.org/2000/svg", "path");
+      shape.setAttribute("d", path);
+      svg.appendChild(shape);
+      return svg;
+    }
+
+    function iconLink(href, label, graphic) {
+      const anchor = document.createElement("a");
+      anchor.href = href;
+      anchor.target = "_blank";
+      anchor.rel = "noopener noreferrer";
+      anchor.title = label;
+      anchor.setAttribute("aria-label", label);
+      anchor.className = "inline-flex h-9 w-9 items-center justify-center rounded-lg border border-slate-700 text-slate-200 hover:border-amber-400 hover:text-white";
+      anchor.appendChild(graphic);
+      return anchor;
+    }
+
+    function archiveUrl(edition) {
+      const sourceId = typeof currentFeed.id === "string" && currentFeed.id !== "" ? currentFeed.id : selectedSourceId();
+      const slug = edition && edition.slug;
+      if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(sourceId)) return null;
+      if (typeof slug !== "string" || !/^competitions\/[a-z0-9]+(?:-[a-z0-9]+)*\/[0-9]{4}$/.test(slug)) return null;
+      return `https://github.com/hunterground/ctf-archive-${sourceId}/tree/master/${slug}`;
+    }
+
+    function iconPlaceholder(label, graphic) {
+      const node = el("span", "inline-flex h-9 w-9 items-center justify-center rounded-lg border border-slate-800 text-slate-600");
+      node.title = label;
+      node.setAttribute("aria-label", label);
+      node.appendChild(graphic);
+      return node;
+    }
+
+    function appendOutboundRow(body, edition) {
+      const block = el("div", "space-y-2 border-b border-slate-800 pb-2");
+      const row = el("div", "flex gap-2");
+      const github = svgIcon("M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z");
+      const mark = svgIcon("M8 1.5 14.5 14H1.5Z");
+      const pending = edition && edition.archived === false;
+      if (pending) {
+        row.appendChild(iconPlaceholder("Challenges are not in the archive yet", github));
+        row.appendChild(iconPlaceholder("Challenges are not in the archive yet", mark));
+      } else {
+        const archive = archiveUrl(edition);
+        if (archive) {
+          row.appendChild(iconLink(archive, "Go to the archive", github));
+        }
+        row.appendChild(iconLink("https://hunterground.io", "Play the challenge on HunterGround", mark));
+      }
+      block.appendChild(row);
+      if (pending) {
+        block.appendChild(el("p", "text-slate-500", "No challenge files archived."));
+      }
+      body.appendChild(block);
+    }
+
     function link(href, text, className) {
       const anchor = el("a", className, text);
       anchor.href = href;
@@ -236,7 +333,10 @@
       empty.textContent = feedHasEvents ? "No competitions match this search." : "No competitions in this feed.";
       empty.classList.toggle("hidden", visible.length > 0);
       hint.classList.toggle("hidden", visible.length === 0);
-      if (visible.length === 0) return;
+      if (visible.length === 0) {
+        scheduleMatrixHeader();
+        return;
+      }
 
       const headRow = el("tr");
       headRow.appendChild(el("th", "text-left text-slate-400 font-medium px-2 py-1", "Competition"));
@@ -270,6 +370,57 @@
         }
         body.appendChild(row);
       });
+      scheduleMatrixHeader();
+    }
+
+    let matrixHeaderFrame = 0;
+
+    function scheduleMatrixHeader() {
+      cancelAnimationFrame(matrixHeaderFrame);
+      matrixHeaderFrame = requestAnimationFrame(syncMatrixHeader);
+    }
+
+    function syncMatrixHeader() {
+      const bar = document.getElementById("matrix-year-bar");
+      const track = document.getElementById("matrix-year-track");
+      const scroller = document.getElementById("matrix-x");
+      const head = document.getElementById("matrix-head");
+      const cells = [...head.querySelectorAll("th")];
+      clear(track);
+      if (cells.length === 0) {
+        bar.hidden = true;
+        bar.style.height = "";
+        scroller.style.marginTop = "";
+        return;
+      }
+      const table = head.closest("table");
+      bar.hidden = false;
+      bar.style.height = "";
+      scroller.style.marginTop = "0px";
+      const tableBox = table.getBoundingClientRect();
+      const headBox = head.getBoundingClientRect();
+      const gap = cells[0].getBoundingClientRect().top - tableBox.top;
+      const coverHeight = headBox.bottom - tableBox.top + gap;
+      bar.style.height = `${coverHeight}px`;
+      const barTop = bar.getBoundingClientRect().top;
+      const scrollerTop = scroller.getBoundingClientRect().top;
+      scroller.style.marginTop = `${barTop - scrollerTop}px`;
+      const barBox = bar.getBoundingClientRect();
+      const origin = table.getBoundingClientRect();
+      track.style.width = `${table.scrollWidth}px`;
+      track.style.transform = `translateX(${-scroller.scrollLeft}px)`;
+      for (const cell of cells) {
+        const box = cell.getBoundingClientRect();
+        const style = getComputedStyle(cell);
+        const label = el("span", "", cell.textContent);
+        label.style.left = `${box.left - origin.left}px`;
+        label.style.top = `${box.top - barBox.top}px`;
+        label.style.width = `${box.width}px`;
+        label.style.height = `${box.height}px`;
+        label.style.padding = style.padding;
+        label.style.justifyContent = style.textAlign === "center" ? "center" : style.textAlign === "right" ? "flex-end" : "flex-start";
+        track.appendChild(label);
+      }
     }
 
     function monthIndex(edition) {
@@ -403,6 +554,7 @@
       const body = document.getElementById("modal-body");
       document.getElementById("modal-title").textContent = edition.name || event.name || year;
       clear(body);
+      appendOutboundRow(body, edition);
       body.appendChild(detailRow("Competition", event.name || event.id || ""));
       body.appendChild(detailRow("Year", year));
       if (edition.status) body.appendChild(detailRow("Status", edition.status));
@@ -576,6 +728,11 @@
         location.href = url;
       });
       document.getElementById("competition-search").addEventListener("input", () => renderMatrix(currentFeed));
+      const matrixX = document.getElementById("matrix-x");
+      matrixX.addEventListener("scroll", () => {
+        document.getElementById("matrix-year-track").style.transform = `translateX(${-matrixX.scrollLeft}px)`;
+      }, { passive: true });
+      window.addEventListener("resize", scheduleMatrixHeader);
       fillShareLinks();
       document.getElementById("share-button").addEventListener("click", onShareClick);
       document.getElementById("share-copy").addEventListener("click", copyShareLink);
