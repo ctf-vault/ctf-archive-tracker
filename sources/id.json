@@ -9,6 +9,10 @@
       "years": {
         "2023": {
           "archived": true,
+          "category_counts": {
+            "pwn": 2
+          },
+          "challenge_count": 2,
           "date_end": "2023-08-20",
           "date_start": "2023-08-19",
           "name": "0byteCTF 2023",
@@ -29,11 +33,23 @@
               "url": "https://zerobyte.id/events/0byteCTF-2023/"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 2,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
           "slug": "competitions/0bytectf/2023",
           "status": "completed"
         },
         "2024": {
           "archived": true,
+          "category_counts": {
+            "pwn": 2
+          },
+          "challenge_count": 2,
           "date_end": "2024-08-18",
           "date_start": "2024-08-18",
           "name": "0byteCTF 2024",
@@ -50,6 +66,14 @@
               "url": "https://zerobyte.id/events/0byteCTF-2024/"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 2,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
           "slug": "competitions/0bytectf/2024",
           "status": "completed"
         }
@@ -62,7 +86,17 @@
       "years": {
         "2023": {
           "archived": true,
+          "category_counts": {
+            "crypto": 24,
+            "forensics": 19,
+            "misc": 12,
+            "pwn": 13,
+            "rev": 20,
+            "web": 16
+          },
           "challenge_count": 104,
+          "date_end": "2023-10-01",
+          "date_start": "2023-10-01",
           "name": "Agrihack 0x08",
           "refs": [
             {
@@ -76,11 +110,30 @@
               "url": "https://github.com/naufalardhani/Agrihack-0x08-chall"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 84,
+              "id": "qualification",
+              "name": "qualification"
+            },
+            {
+              "challenge_count": 20,
+              "id": "final",
+              "name": "final"
+            }
+          ],
           "slug": "competitions/agrihack-ctf/2023",
           "status": "completed"
         },
         "2024": {
           "archived": true,
+          "category_counts": {
+            "crypto": 5,
+            "forensics": 6,
+            "misc": 1,
+            "rev": 1,
+            "web": 1
+          },
           "challenge_count": 14,
           "name": "Agrihack 0x09",
           "refs": [
@@ -88,6 +141,18 @@
               "title": "Agrihack 0x09 challenge repository (Cyber Security IPB)",
               "type": "official_repository",
               "url": "https://github.com/cybersecurityipb/Agrihack0x09"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 6,
+              "id": "qualification",
+              "name": "qualification"
+            },
+            {
+              "challenge_count": 8,
+              "id": "final",
+              "name": "final"
             }
           ],
           "slug": "competitions/agrihack-ctf/2024",
@@ -103,6 +168,14 @@
       "years": {
         "2021": {
           "archived": true,
+          "category_counts": {
+            "crypto": 7,
+            "forensics": 9,
+            "misc": 3,
+            "pwn": 5,
+            "rev": 5,
+            "web": 6
+          },
           "challenge_count": 35,
           "date_end": "2021-03-21",
           "date_start": "2021-03-06",
@@ -114,11 +187,39 @@
               "url": "https://github.com/ARenewalAgent-ITS/ARACTF2021"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 4,
+              "id": "warmup",
+              "name": "Pemanasan",
+              "type": "warmup"
+            },
+            {
+              "challenge_count": 20,
+              "id": "qualification",
+              "name": "Penyisihan",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 11,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
           "slug": "competitions/ara-ctf/2021",
           "status": "completed"
         },
         "2022": {
           "archived": true,
+          "category_counts": {
+            "crypto": 6,
+            "forensics": 6,
+            "misc": 4,
+            "pwn": 5,
+            "rev": 6,
+            "web": 5
+          },
           "challenge_count": 32,
           "name": "CTF ARA 2022",
           "refs": [
@@ -138,6 +239,20 @@
               "url": "https://github.com/CTFARA2022/SOAL-CTF-ARA-2022"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 21,
+              "id": "qualification",
+              "name": "Penyisihan",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 11,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
           "slug": "competitions/ara-ctf/2022",
           "status": "completed",
           "writeups": [
@@ -149,13 +264,29 @@
         },
         "2023": {
           "archived": false,
+          "date_end": "2023-02-26",
+          "date_start": "2023-02-25",
           "name": "ARA CTF 2023",
-          "refs": [],
+          "refs": [
+            {
+              "title": "ARA 4.0 official competition timeline (BABAK KOMPETISI 25-26 Feb 2023)",
+              "type": "official_website",
+              "url": "https://www.glunis.com/ID/Surabaya/108444962047003/ARA-4.0"
+            }
+          ],
           "slug": "competitions/ara-ctf/2023",
           "status": "unknown"
         },
         "2024": {
           "archived": true,
+          "category_counts": {
+            "crypto": 5,
+            "forensics": 6,
+            "misc": 1,
+            "pwn": 6,
+            "rev": 6,
+            "web": 6
+          },
           "challenge_count": 30,
           "date_end": "2024-02-25",
           "name": "CTF ARA 5.0",
@@ -171,11 +302,33 @@
               "url": "https://github.com/ARenewalAgent-ITS/CTF5.0-Quals"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 20,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 10,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
           "slug": "competitions/ara-ctf/2024",
           "status": "completed"
         },
         "2026": {
           "archived": true,
+          "category_counts": {
+            "crypto": 2,
+            "forensics": 2,
+            "misc": 3,
+            "pwn": 3,
+            "rev": 3,
+            "web": 3
+          },
           "challenge_count": 16,
           "date_end": "2026-02-28",
           "date_start": "2026-02-28",
@@ -192,6 +345,14 @@
               "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/ARA/2026"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 16,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
           "slug": "competitions/ara-ctf/2026",
           "status": "completed"
         }
@@ -205,6 +366,13 @@
       "years": {
         "2020": {
           "archived": true,
+          "category_counts": {
+            "crypto": 3,
+            "forensics": 4,
+            "pwn": 6,
+            "rev": 3,
+            "web": 1
+          },
           "challenge_count": 17,
           "date_end": "2020-02-09",
           "date_start": "2020-01-05",
@@ -226,11 +394,33 @@
               "url": "https://pdfcoffee.com/arkavidia-guidebook-ctf-pdf-free.html"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 13,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 4,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
           "slug": "competitions/arkavidia-ctf/2020",
           "status": "completed"
         },
         "2021": {
           "archived": true,
+          "category_counts": {
+            "crypto": 4,
+            "forensics": 3,
+            "misc": 3,
+            "pwn": 4,
+            "rev": 3,
+            "web": 3
+          },
           "challenge_count": 20,
           "date_end": "2021-02-28",
           "date_start": "2021-02-26",
@@ -247,11 +437,27 @@
               "url": "https://stei.itb.ac.id/event/arkavidia-7-0/"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 20,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            }
+          ],
           "slug": "competitions/arkavidia-ctf/2021",
           "status": "completed"
         },
         "2025": {
           "archived": true,
+          "category_counts": {
+            "crypto": 8,
+            "forensics": 7,
+            "misc": 8,
+            "pwn": 6,
+            "rev": 6,
+            "web": 7
+          },
           "challenge_count": 42,
           "date_end": "2025-03-23",
           "date_start": "2025-02-23",
@@ -263,11 +469,39 @@
               "url": "https://github.com/ctf-itb/ProbsetCTFArkav9"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 4,
+              "id": "warmup",
+              "name": "Warmup",
+              "type": "warmup"
+            },
+            {
+              "challenge_count": 26,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 12,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
           "slug": "competitions/arkavidia-ctf/2025",
           "status": "completed"
         },
         "2026": {
           "archived": true,
+          "category_counts": {
+            "crypto": 10,
+            "forensics": 9,
+            "misc": 9,
+            "pwn": 10,
+            "rev": 11,
+            "web": 10
+          },
           "challenge_count": 59,
           "date_end": "2026-03-01",
           "name": "Arkavidia 10.0 Capture The Flag",
@@ -281,6 +515,26 @@
               "title": "Tim Jollybee BINUS at Arkavidia 10.0",
               "type": "other",
               "url": "https://socs.binus.ac.id/2026/03/15/tim-jollybee-binus-raih-prestasi-di-arkavidia-10-0-pada-cabang-competitive-programming/"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 24,
+              "id": "warmup",
+              "name": "Warmup",
+              "type": "warmup"
+            },
+            {
+              "challenge_count": 23,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 12,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
             }
           ],
           "slug": "competitions/arkavidia-ctf/2026",
@@ -330,7 +584,17 @@
         },
         "2025": {
           "archived": true,
+          "category_counts": {
+            "crypto": 4,
+            "forensics": 4,
+            "misc": 2,
+            "pwn": 4,
+            "rev": 4,
+            "web": 4
+          },
           "challenge_count": 22,
+          "date_end": "2025-09-01",
+          "date_start": "2025-09-01",
           "name": "BeeFest 2025",
           "refs": [
             {
@@ -349,12 +613,35 @@
               "url": "https://socs.binus.ac.id/category/beefest/"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 12,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 10,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
           "slug": "competitions/beectf/2025",
           "status": "completed"
         },
         "2026": {
           "archived": true,
+          "category_counts": {
+            "crypto": 5,
+            "forensics": 5,
+            "pwn": 5,
+            "rev": 5,
+            "web": 5
+          },
           "challenge_count": 25,
+          "date_end": "2026-09-06",
+          "date_start": "2026-08-22",
           "name": "BeeFest 2026",
           "refs": [
             {
@@ -373,6 +660,20 @@
               "url": "https://socs.binus.ac.id/category/beefest/"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 15,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 10,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
           "slug": "competitions/beectf/2026",
           "status": "unknown"
         }
@@ -385,7 +686,16 @@
       "years": {
         "2019": {
           "archived": true,
+          "category_counts": {
+            "crypto": 8,
+            "forensics": 2,
+            "pwn": 6,
+            "rev": 8,
+            "web": 7
+          },
           "challenge_count": 31,
+          "date_end": "2019-10-01",
+          "date_start": "2019-10-01",
           "name": "codepwnda 2019",
           "refs": [
             {
@@ -397,6 +707,14 @@
               "title": "Cyber Security IPB announcement of the codepwnda release (Usman Abdul Halim)",
               "type": "organizer_announcement",
               "url": "https://www.linkedin.com/posts/usmanahalim_codepwnda-activity-6585335428298170368-xi7n"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 31,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
             }
           ],
           "slug": "competitions/codepwnda/2019",
@@ -412,6 +730,8 @@
       "years": {
         "2019": {
           "archived": false,
+          "date_end": "2019-09-08",
+          "date_start": "2019-08-03",
           "name": "COMPFEST CTF 2019",
           "refs": [],
           "slug": "competitions/compfest-ctf/2019",
@@ -419,7 +739,17 @@
         },
         "2020": {
           "archived": true,
+          "category_counts": {
+            "crypto": 8,
+            "forensics": 5,
+            "misc": 3,
+            "pwn": 10,
+            "rev": 4,
+            "web": 8
+          },
           "challenge_count": 38,
+          "date_end": "2020-09-07",
+          "date_start": "2020-09-06",
           "name": "COMPFEST CTF 2020",
           "refs": [
             {
@@ -438,12 +768,36 @@
               "url": "https://github.com/ctfcompfest/compfest12-qualification"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 28,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 10,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
           "slug": "competitions/compfest-ctf/2020",
           "status": "completed"
         },
         "2021": {
           "archived": true,
+          "category_counts": {
+            "crypto": 7,
+            "forensics": 7,
+            "misc": 5,
+            "pwn": 8,
+            "rev": 7,
+            "web": 7
+          },
           "challenge_count": 41,
+          "date_end": "2021-09-13",
+          "date_start": "2021-09-12",
           "name": "COMPFEST CTF 2021",
           "refs": [
             {
@@ -462,12 +816,37 @@
               "url": "https://github.com/ctfcompfest/compfest13-qualification"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 25,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 16,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
           "slug": "competitions/compfest-ctf/2021",
           "status": "completed"
         },
         "2022": {
           "archived": true,
+          "category_counts": {
+            "crypto": 7,
+            "forensics": 9,
+            "misc": 7,
+            "osint": 3,
+            "pwn": 6,
+            "rev": 6,
+            "web": 5
+          },
           "challenge_count": 43,
+          "date_end": "2022-11-13",
+          "date_start": "2022-11-12",
           "name": "COMPFEST CTF 2022",
           "refs": [
             {
@@ -486,12 +865,38 @@
               "url": "https://github.com/ctfcompfest/compfest14-qualification"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 30,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 13,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
           "slug": "competitions/compfest-ctf/2022",
           "status": "completed"
         },
         "2023": {
           "archived": true,
+          "category_counts": {
+            "crypto": 4,
+            "forensics": 4,
+            "misc": 5,
+            "osint": 2,
+            "pwn": 4,
+            "rev": 4,
+            "uncategorized": 6,
+            "web": 4
+          },
           "challenge_count": 33,
+          "date_end": "2023-09-11",
+          "date_start": "2023-09-10",
           "name": "COMPFEST CTF 2023",
           "refs": [
             {
@@ -510,11 +915,27 @@
               "url": "https://github.com/ctfcompfest/compfest15-qualification"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 27,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 6,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
           "slug": "competitions/compfest-ctf/2023",
           "status": "completed"
         },
         "2024": {
           "archived": false,
+          "date_end": "2024-09-09",
+          "date_start": "2024-09-08",
           "name": "COMPFEST CTF 2024",
           "refs": [
             {
@@ -527,26 +948,98 @@
           "status": "completed"
         },
         "2025": {
-          "archived": false,
+          "archived": true,
+          "category_counts": {
+            "blockchain": 4,
+            "crypto": 5,
+            "forensics": 4,
+            "misc": 3,
+            "pwn": 4,
+            "rev": 4,
+            "web": 4
+          },
+          "challenge_count": 28,
+          "date_end": "2025-10-05",
+          "date_start": "2025-10-04",
           "name": "COMPFEST CTF 2025",
           "refs": [
             {
               "title": "CTFtime / COMPFEST CTF 2025",
               "type": "third_party_archive",
               "url": "https://ctftime.org/event/2900"
+            },
+            {
+              "title": "quals-challenges",
+              "type": "official_repository",
+              "url": "https://github.com/ctf-compfest-17/quals-challenges"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 28,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
             }
           ],
           "slug": "competitions/compfest-ctf/2025",
           "status": "completed"
         },
         "2026": {
-          "archived": false,
+          "archived": true,
+          "category_counts": {
+            "blockchain": 6,
+            "crypto": 16,
+            "forensics": 15,
+            "misc": 1,
+            "pwn": 16,
+            "rev": 15,
+            "web": 15
+          },
+          "challenge_count": 84,
+          "date_end": "2026-08-31",
+          "date_start": "2026-08-29",
           "name": "COMPFEST CTF 2026",
           "refs": [
             {
               "title": "CTFtime / COMPFEST CTF 2026",
               "type": "third_party_archive",
               "url": "https://ctftime.org/event/3290"
+            },
+            {
+              "title": "final-1v1",
+              "type": "official_repository",
+              "url": "https://github.com/ctf-compfest-18/final-1v1"
+            },
+            {
+              "title": "hacker-class",
+              "type": "official_repository",
+              "url": "https://github.com/ctf-compfest-18/hacker-class"
+            },
+            {
+              "title": "quals-challenges-public",
+              "type": "official_repository",
+              "url": "https://github.com/ctf-compfest-18/quals-challenges-public"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 24,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 40,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            },
+            {
+              "challenge_count": 20,
+              "id": "warmup",
+              "name": "Warmup",
+              "type": "warmup"
             }
           ],
           "slug": "competitions/compfest-ctf/2026",
@@ -562,6 +1055,14 @@
       "years": {
         "2024": {
           "archived": true,
+          "category_counts": {
+            "crypto": 4,
+            "forensics": 3,
+            "mobile": 3,
+            "pwn": 4,
+            "rev": 5,
+            "web": 4
+          },
           "challenge_count": 23,
           "date_end": "2024-06-23",
           "date_start": "2024-06-23",
@@ -579,11 +1080,33 @@
               "url": "https://student-activity.binus.ac.id/csc/2024/08/ctf-contest-cybersecurity-skills-in-the-digital-age/"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 5,
+              "id": "warmup",
+              "name": "Warm Up",
+              "type": "warmup"
+            },
+            {
+              "challenge_count": 18,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
           "slug": "competitions/csc-ctf-contest/2024",
           "status": "completed"
         },
         "2026": {
           "archived": true,
+          "category_counts": {
+            "crypto": 5,
+            "forensics": 5,
+            "misc": 5,
+            "pwn": 5,
+            "rev": 5,
+            "web": 5
+          },
           "challenge_count": 30,
           "date_end": "2026-05-09",
           "date_start": "2026-05-09",
@@ -600,7 +1123,72 @@
               "url": "https://student-activity.binus.ac.id/csc/2026/05/csc-ctf-contest-2026/"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 6,
+              "id": "warmup",
+              "name": "Warm Up",
+              "type": "warmup"
+            },
+            {
+              "challenge_count": 24,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
           "slug": "competitions/csc-ctf-contest/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "cyber-breaker",
+      "name": "Cyber Breaker Competition",
+      "organizer": "Cyber Breaker Ecosystem (cyberbreaker-id)",
+      "url": "https://cyberbreaker.id/",
+      "years": {
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 32,
+            "misc": 11,
+            "pwn": 29,
+            "rev": 33,
+            "web": 39
+          },
+          "challenge_count": 144,
+          "date_end": "2025-09-14",
+          "date_start": "2025-08-16",
+          "name": "Cyber Breaker Competition 2025 (Season 2)",
+          "participant_count": 616,
+          "refs": [
+            {
+              "title": "RRQ x Peris AI CBC Season 2 timeline (qual 16 Aug, semifinal 13 Sep, grand final 14 Sep 2025)",
+              "type": "other",
+              "url": "https://blog.rrqworld.com/rrq-and-peris-ai-launch-cbc-s2-where-esports-meets-cybersecurity/"
+            },
+            {
+              "title": "Cyber Breaker Challenges 2025 (Season 2)",
+              "type": "official_repository",
+              "url": "https://github.com/cyberbreaker-id/challenges-2025"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 12,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 132,
+              "id": "final",
+              "name": "Grand Final (Speedrun)",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/cyber-breaker/2025",
           "status": "completed"
         }
       }
@@ -613,6 +1201,10 @@
       "years": {
         "2015": {
           "archived": true,
+          "category_counts": {
+            "forensics": 1,
+            "pwn": 2
+          },
           "challenge_count": 3,
           "date_end": "2015-11-10",
           "name": "Cyber Jawara 2015",
@@ -629,6 +1221,19 @@
               "url": "https://github.com/aliansi/soal-cyber-jawara-2015"
             }
           ],
+          "rounds": [
+            {
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 3,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
           "slug": "competitions/cyber-jawara/2015",
           "status": "completed",
           "writeups": [
@@ -640,7 +1245,16 @@
         },
         "2017": {
           "archived": true,
+          "category_counts": {
+            "forensics": 5,
+            "misc": 3,
+            "pwn": 5,
+            "rev": 5,
+            "web": 5
+          },
           "challenge_count": 23,
+          "date_end": "2017-09-28",
+          "date_start": "2017-09-26",
           "name": "Cyber Jawara 2017",
           "refs": [
             {
@@ -649,11 +1263,25 @@
               "url": "https://github.com/akanura/cyber-jawara-2017"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 23,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            }
+          ],
           "slug": "competitions/cyber-jawara/2017",
           "status": "completed"
         },
         "2018": {
           "archived": true,
+          "category_counts": {
+            "crypto": 1,
+            "misc": 1,
+            "pwn": 4,
+            "web": 6
+          },
           "challenge_count": 12,
           "date_end": "2018-10-11",
           "date_start": "2018-10-09",
@@ -665,18 +1293,42 @@
               "url": "https://github.com/farisv/CJ2018-Final-CTF"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 12,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
           "slug": "competitions/cyber-jawara/2018",
           "status": "completed"
         },
         "2019": {
           "archived": true,
+          "category_counts": {
+            "forensics": 5,
+            "pwn": 4,
+            "rev": 5,
+            "web": 3
+          },
           "challenge_count": 17,
+          "date_end": "2019-10-16",
+          "date_start": "2019-09-06",
           "name": "Cyber Jawara 2019",
           "refs": [
             {
               "title": "ArkAngels/CTF-Source-Codes - Cyber Jawara 2019 Qualification",
               "type": "third_party_archive",
               "url": "https://github.com/ArkAngels/CTF-Source-Codes"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 17,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
             }
           ],
           "slug": "competitions/cyber-jawara/2019",
@@ -690,7 +1342,16 @@
         },
         "2020": {
           "archived": true,
+          "category_counts": {
+            "crypto": 3,
+            "forensics": 5,
+            "pwn": 12,
+            "rev": 10,
+            "web": 12
+          },
           "challenge_count": 42,
+          "date_end": "2020-10-01",
+          "date_start": "2020-10-01",
           "name": "Cyber Jawara 2020",
           "refs": [
             {
@@ -704,6 +1365,26 @@
               "url": "https://github.com/farisv/CJ2020-Final-CTF"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 3,
+              "id": "warmup",
+              "name": "Warmup",
+              "type": "warmup"
+            },
+            {
+              "challenge_count": 26,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 13,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
           "slug": "competitions/cyber-jawara/2020",
           "status": "completed",
           "writeups": [
@@ -715,6 +1396,14 @@
         },
         "2023": {
           "archived": true,
+          "category_counts": {
+            "crypto": 2,
+            "forensics": 4,
+            "misc": 2,
+            "pwn": 4,
+            "rev": 4,
+            "web": 6
+          },
           "challenge_count": 22,
           "date_end": "2023-12-16",
           "name": "Cyber Jawara 2023",
@@ -728,6 +1417,22 @@
               "title": "Soal Finalist Cyber Jawara 2023 (Tingkat Pelajar)",
               "type": "third_party_archive",
               "url": "https://github.com/Danieldd28/CyberJawara23-Finalist"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 12,
+              "division_id": "high-school",
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 10,
+              "division_id": "high-school",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
             }
           ],
           "slug": "competitions/cyber-jawara/2023",
@@ -760,6 +1465,13 @@
         },
         "2025": {
           "archived": true,
+          "category_counts": {
+            "crypto": 4,
+            "forensics": 9,
+            "pwn": 6,
+            "rev": 10,
+            "web": 6
+          },
           "challenge_count": 35,
           "date_end": "2025-02-08",
           "name": "Cyber Jawara 2025",
@@ -775,6 +1487,29 @@
               "url": "https://github.com/sksd-id/CJ2025-public"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 5,
+              "division_id": "csirt-team",
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 14,
+              "division_id": "high-school",
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 16,
+              "division_id": "national",
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            }
+          ],
           "slug": "competitions/cyber-jawara/2025",
           "status": "completed"
         }
@@ -787,6 +1522,15 @@
       "years": {
         "2024": {
           "archived": true,
+          "category_counts": {
+            "blockchain": 3,
+            "crypto": 4,
+            "forensics": 3,
+            "misc": 5,
+            "pwn": 4,
+            "rev": 4,
+            "web": 4
+          },
           "challenge_count": 27,
           "date_end": "2024-10-28",
           "date_start": "2024-10-27",
@@ -804,6 +1548,14 @@
               "url": "https://github.com/farisv/The-Cyber-Jawara-International-2024-CTF"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 27,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
           "slug": "competitions/cyber-jawara-international/2024",
           "status": "completed"
         }
@@ -816,6 +1568,9 @@
       "years": {
         "2024": {
           "archived": true,
+          "category_counts": {
+            "forensics": 4
+          },
           "challenge_count": 4,
           "date_end": "2024-08-22",
           "date_start": "2024-08-18",
@@ -825,6 +1580,20 @@
               "title": "CYBER SPECTERS announcement of Cyber Ops Clash",
               "type": "organizer_announcement",
               "url": "https://www.linkedin.com/feed/update/urn:li:activity:7222554339498680320"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 2,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 2,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
             }
           ],
           "slug": "competitions/cyber-ops-clash-ctf/2024",
@@ -838,10 +1607,72 @@
         },
         "2025": {
           "archived": false,
+          "date_end": "2025-08-16",
+          "date_start": "2025-08-01",
           "name": "Cyber Ops Clash 2025",
-          "refs": [],
+          "refs": [
+            {
+              "title": "Cyber Ops Clash 2.0 qualifier announcement (Cyber Specters)",
+              "type": "organizer_announcement",
+              "url": "https://www.linkedin.com/posts/cyber-specters_are-you-the-next-cyber-hero-cyber-activity-7355858020079202306-qyY9"
+            }
+          ],
           "slug": "competitions/cyber-ops-clash-ctf/2025",
           "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "cybreak",
+      "name": "CYBREAK",
+      "organizer": "Lab NETICS, Departemen Teknik Informatika ITS",
+      "url": "https://ctf.cybreak.org/",
+      "years": {
+        "2026": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 3,
+            "forensics": 3,
+            "pwn": 3,
+            "rev": 3,
+            "web": 3
+          },
+          "challenge_count": 15,
+          "date_end": "2026-09-12",
+          "date_start": "2026-09-12",
+          "name": "CYBREAK 2026",
+          "refs": [
+            {
+              "title": "CyBreak CTF platform",
+              "type": "official_website",
+              "url": "https://ctf.cybreak.org/"
+            },
+            {
+              "title": "CyBreak 2026 CTF Challenge Repository",
+              "type": "official_repository",
+              "url": "https://github.com/arsitektur-jaringan-komputer/cybreak-2026-ctf"
+            },
+            {
+              "title": "SMK Negeri 7 Semarang - Murid SIJA Berprestasi Pada Ajang Cybersecurity Breakthrough (Cybreak) 2026",
+              "type": "organizer_announcement",
+              "url": "https://smkn7semarang.blogspot.com/2026/09/murid-sija-berprestasi-pada-ajang_0478931278.html"
+            },
+            {
+              "title": "ITS Gandeng BSSN Jawab Tantangan Keamanan Siber Era Kuantum (Cybreak 2026)",
+              "type": "organizer_announcement",
+              "url": "https://www.its.ac.id/news/its-gandeng-bssn-jawab-tantangan-keamanan-siber-era-kuantum/"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 15,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/cybreak/2026",
+          "status": "completed"
         }
       }
     },
@@ -853,6 +1684,15 @@
       "years": {
         "2023": {
           "archived": true,
+          "category_counts": {
+            "crypto": 8,
+            "forensics": 6,
+            "misc": 3,
+            "osint": 6,
+            "pwn": 3,
+            "rev": 6,
+            "web": 8
+          },
           "challenge_count": 40,
           "date_end": "2023-06-03",
           "date_start": "2023-05-14",
@@ -869,12 +1709,37 @@
               "url": "https://taalenta.id/blog/taalenta-dipercaya-sebagai-problem-setter-pada-ajang-capture-the-flag-ctf-findit-ugm-2023/"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 29,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 11,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
           "slug": "competitions/find-it-ctf/2023",
           "status": "completed"
         },
         "2024": {
           "archived": true,
+          "category_counts": {
+            "crypto": 3,
+            "forensics": 3,
+            "misc": 3,
+            "osint": 1,
+            "pwn": 2,
+            "rev": 2,
+            "web": 2
+          },
           "challenge_count": 16,
+          "date_end": "2024-05-01",
+          "date_start": "2024-05-01",
           "name": "Find IT! 2024 CTF",
           "refs": [
             {
@@ -893,6 +1758,14 @@
               "url": "https://github.com/jonscafe/ctfs-write-ups"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 16,
+              "id": "qualification",
+              "name": "Penyisihan",
+              "type": "qualification"
+            }
+          ],
           "slug": "competitions/find-it-ctf/2024",
           "status": "completed",
           "writeups": [
@@ -908,6 +1781,8 @@
         },
         "2025": {
           "archived": false,
+          "date_end": "2025-05-17",
+          "date_start": "2025-05-17",
           "name": "Find IT! 2025 CTF",
           "refs": [
             {
@@ -924,6 +1799,11 @@
               "title": "FINDIT!2025 final and awarding day announcement",
               "type": "organizer_announcement",
               "url": "https://id.linkedin.com/company/findit-ugm"
+            },
+            {
+              "title": "FINDIT 2025 H-1 countdown (event day 17 May 2025)",
+              "type": "organizer_announcement",
+              "url": "https://www.linkedin.com/posts/findit-ugm_h1findit-findit2025-countdownfindit-activity-7329039721047752705-Plil"
             }
           ],
           "slug": "competitions/find-it-ctf/2025",
@@ -931,6 +1811,13 @@
         },
         "2026": {
           "archived": true,
+          "category_counts": {
+            "crypto": 2,
+            "forensics": 2,
+            "pwn": 2,
+            "rev": 2,
+            "web": 2
+          },
           "challenge_count": 10,
           "name": "Find IT! CTF 2026",
           "refs": [
@@ -960,6 +1847,20 @@
               "url": "https://www.linkedin.com/posts/findit-ugm_findit-findit2026-itcompetition-activity-7430181540564996097-lwvs"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 4,
+              "id": "qualification",
+              "name": "Penyisihan",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 6,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
           "slug": "competitions/find-it-ctf/2026",
           "status": "completed"
         }
@@ -973,6 +1874,13 @@
       "years": {
         "2023": {
           "archived": true,
+          "category_counts": {
+            "crypto": 5,
+            "forensics": 2,
+            "pwn": 5,
+            "rev": 2,
+            "web": 9
+          },
           "challenge_count": 23,
           "date_end": "2023-09-16",
           "date_start": "2023-07-16",
@@ -999,6 +1907,26 @@
               "url": "https://news.ums.ac.id/id/berita/tim-mahasiswa-ums-sabet-juara-iii-pada-ajang-gemastik-xvi-2023-cabang-keamanan-siber/"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 13,
+              "id": "qualification",
+              "name": "Penyisihan",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 3,
+              "id": "warmup",
+              "name": "Pemanasan",
+              "type": "warmup"
+            },
+            {
+              "challenge_count": 7,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
           "slug": "competitions/gemastik-ctf/2023",
           "status": "completed",
           "writeups": [
@@ -1010,6 +1938,13 @@
         },
         "2024": {
           "archived": true,
+          "category_counts": {
+            "crypto": 7,
+            "forensics": 3,
+            "pwn": 6,
+            "rev": 4,
+            "web": 7
+          },
           "challenge_count": 27,
           "date_end": "2024-09-24",
           "date_start": "2024-07-12",
@@ -1041,6 +1976,26 @@
               "url": "https://pusatprestasinasional.kemendikdasmen.go.id/uploads/lampiran/Buku%20Saku%20Gemastik%20XVII%20Tahun%202024-Universitas%20Negeri%20Semarang.pdf"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 4,
+              "id": "warmup",
+              "name": "Pemanasan",
+              "type": "warmup"
+            },
+            {
+              "challenge_count": 15,
+              "id": "qualification",
+              "name": "Penyisihan",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 8,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
           "slug": "competitions/gemastik-ctf/2024",
           "status": "completed",
           "writeups": [
@@ -1060,6 +2015,13 @@
         },
         "2025": {
           "archived": true,
+          "category_counts": {
+            "crypto": 2,
+            "forensics": 2,
+            "pwn": 2,
+            "rev": 2,
+            "web": 2
+          },
           "challenge_count": 10,
           "date_end": "2025-10-30",
           "date_start": "2025-08-24",
@@ -1081,6 +2043,14 @@
               "url": "https://static-gemastik18.telkomuniversity.ac.id/Panduan%20GEMASTIK%202025.pdf"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 10,
+              "id": "qualification",
+              "name": "Penyisihan",
+              "type": "qualification"
+            }
+          ],
           "slug": "competitions/gemastik-ctf/2025",
           "status": "completed"
         }
@@ -1094,6 +2064,15 @@
       "years": {
         "2023": {
           "archived": true,
+          "category_counts": {
+            "crypto": 12,
+            "forensics": 10,
+            "misc": 10,
+            "osint": 4,
+            "pwn": 9,
+            "rev": 10,
+            "web": 7
+          },
           "challenge_count": 62,
           "name": "HackToday 2023",
           "refs": [
@@ -1108,11 +2087,39 @@
               "url": "https://olimpiade-update.com/it-today-2023-competition/"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 6,
+              "id": "warmup",
+              "name": "Warm Up",
+              "type": "warmup"
+            },
+            {
+              "challenge_count": 34,
+              "id": "qualification",
+              "name": "Penyisihan",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 22,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
           "slug": "competitions/hacktoday-ctf/2023",
           "status": "completed"
         },
         "2024": {
           "archived": true,
+          "category_counts": {
+            "crypto": 4,
+            "forensics": 5,
+            "misc": 3,
+            "pwn": 6,
+            "rev": 3,
+            "web": 1
+          },
           "challenge_count": 22,
           "date_end": "2024-09-21",
           "date_start": "2024-08-17",
@@ -1137,6 +2144,26 @@
               "title": "wondping0/Hacktoday2024_Quals",
               "type": "third_party_archive",
               "url": "https://github.com/wondping0/Hacktoday2024_Quals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 3,
+              "id": "warmup",
+              "name": "Warm Up",
+              "type": "warmup"
+            },
+            {
+              "challenge_count": 17,
+              "id": "qualification",
+              "name": "Penyisihan",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 2,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
             }
           ],
           "slug": "competitions/hacktoday-ctf/2024",
@@ -1166,6 +2193,14 @@
         },
         "2025": {
           "archived": true,
+          "category_counts": {
+            "crypto": 2,
+            "forensics": 4,
+            "misc": 7,
+            "pwn": 6,
+            "rev": 6,
+            "web": 4
+          },
           "challenge_count": 29,
           "date_end": "2025-09-27",
           "date_start": "2025-08-02",
@@ -1175,6 +2210,20 @@
               "title": "HackToday 2025 challenge repository",
               "type": "official_repository",
               "url": "https://github.com/cybersecurityipb/hacktoday2025"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 14,
+              "id": "qualification",
+              "name": "Penyisihan",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 15,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
             }
           ],
           "slug": "competitions/hacktoday-ctf/2025",
@@ -1258,6 +2307,14 @@
       "years": {
         "2020": {
           "archived": true,
+          "category_counts": {
+            "crypto": 4,
+            "forensics": 4,
+            "osint": 2,
+            "pwn": 2,
+            "rev": 2,
+            "web": 3
+          },
           "challenge_count": 17,
           "name": "HOLOGY 3.0 CTF",
           "refs": [
@@ -1272,11 +2329,27 @@
               "url": "https://github.com/porosub/infra-ctf/tree/b6b983276062c03778ab0efd08595ec3ad5db406/Hology%203.0"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 17,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            }
+          ],
           "slug": "competitions/hology-ctf/2020",
           "status": "completed"
         },
         "2021": {
           "archived": true,
+          "category_counts": {
+            "crypto": 5,
+            "forensics": 7,
+            "misc": 3,
+            "pwn": 7,
+            "rev": 6,
+            "web": 3
+          },
           "challenge_count": 31,
           "name": "HOLOGY 4.0 CTF",
           "refs": [
@@ -1291,18 +2364,51 @@
               "url": "https://github.com/porosub/infra-ctf/tree/b6b983276062c03778ab0efd08595ec3ad5db406/Hology%204.0"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 23,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 8,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
           "slug": "competitions/hology-ctf/2021",
           "status": "completed"
         },
         "2023": {
           "archived": true,
+          "category_counts": {
+            "web": 6
+          },
           "challenge_count": 6,
+          "date_end": "2023-10-08",
+          "date_start": "2023-10-08",
           "name": "HOLOGY 6.0 CTF",
           "refs": [
             {
               "title": "Hology-qual-2023 and Hology-final-2023 at github.com/dimasma0305/My-CTF-Challenges",
               "type": "official_repository",
               "url": "https://github.com/dimasma0305/My-CTF-Challenges/tree/4873f89cbd243cf7edc324ad56e919dadfa33ecd"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 3,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 3,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
             }
           ],
           "slug": "competitions/hology-ctf/2023",
@@ -1316,13 +2422,28 @@
         },
         "2024": {
           "archived": true,
+          "category_counts": {
+            "crypto": 1,
+            "forensics": 3,
+            "pwn": 1
+          },
           "challenge_count": 5,
+          "date_end": "2024-11-03",
+          "date_start": "2024-11-03",
           "name": "HOLOGY 7.0 CTF",
           "refs": [
             {
               "title": "ITS news on Hology CTF 2025",
               "type": "other",
               "url": "https://www.its.ac.id/it/mahasiswa-its-raih-juara-2-dalam-ctf-hology-2025-bukti-keunggulan-di-bidang-keamanan-siber/"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 5,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
             }
           ],
           "slug": "competitions/hology-ctf/2024",
@@ -1348,6 +2469,8 @@
         },
         "2025": {
           "archived": false,
+          "date_end": "2025-10-12",
+          "date_start": "2025-10-12",
           "name": "HOLOGY CTF 2025",
           "refs": [
             {
@@ -1398,6 +2521,13 @@
         },
         "2024": {
           "archived": true,
+          "category_counts": {
+            "crypto": 4,
+            "forensics": 4,
+            "pwn": 3,
+            "rev": 3,
+            "web": 4
+          },
           "challenge_count": 18,
           "name": "IFEST CTF 2024",
           "refs": [
@@ -1405,6 +2535,14 @@
               "title": "PETIR CTF Archive",
               "type": "official_repository",
               "url": "https://github.com/PETIRsec/ctf-archive/tree/056ebe3bda4644fcd3d148dc16c34baa92457ffd/ifest-2024"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 18,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
             }
           ],
           "slug": "competitions/ifest-ctf/2024",
@@ -1447,20 +2585,49 @@
       "years": {
         "2022": {
           "archived": false,
+          "date_end": "2022-09-18",
+          "date_start": "2022-09-17",
           "name": "IntechFest CTF 2022",
-          "refs": [],
+          "refs": [
+            {
+              "title": "CTFtime / Information and Technology Festival 2022 (IntechFest CTF 2022, 17-18 Sep)",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/list/?year=2022"
+            }
+          ],
           "slug": "competitions/intechfest-ctf/2022",
           "status": "unknown"
         },
         "2023": {
           "archived": true,
+          "category_counts": {
+            "forensics": 1,
+            "misc": 2,
+            "pwn": 2,
+            "web": 4
+          },
           "challenge_count": 9,
+          "date_end": "2023-09-10",
+          "date_start": "2023-09-09",
           "name": "IntechFest 2023 PNBCTF",
           "refs": [
+            {
+              "title": "CTFtime / IntechFest CTF 2023 (9-10 Sep)",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2043/"
+            },
             {
               "title": "INTECHFEST-CTF-2023-Challenges (community challenge repository)",
               "type": "third_party_archive",
               "url": "https://github.com/TCP1P/INTECHFEST-CTF-2023-Challenges"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 9,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
             }
           ],
           "slug": "competitions/intechfest-ctf/2023",
@@ -1468,6 +2635,16 @@
         },
         "2024": {
           "archived": true,
+          "category_counts": {
+            "crypto": 4,
+            "forensics": 4,
+            "misc": 5,
+            "mobile": 4,
+            "osint": 2,
+            "pwn": 4,
+            "rev": 4,
+            "web": 4
+          },
           "challenge_count": 31,
           "date_end": "2024-09-08",
           "date_start": "2024-09-07",
@@ -1479,11 +2656,26 @@
               "url": "https://github.com/ctf-itb/intechfest-ctf-2024-challenges-public/blob/main/conf.yaml"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 31,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
           "slug": "competitions/intechfest-ctf/2024",
           "status": "completed"
         },
         "2025": {
           "archived": true,
+          "category_counts": {
+            "crypto": 4,
+            "forensics": 4,
+            "pwn": 3,
+            "rev": 4,
+            "web": 4
+          },
           "challenge_count": 19,
           "date_end": "2025-09-07",
           "date_start": "2025-09-06",
@@ -1500,6 +2692,14 @@
               "url": "https://himaiftelkom.com/informasi-lomba-agustus-september-2025/"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 19,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
           "slug": "competitions/intechfest-ctf/2025",
           "status": "completed"
         }
@@ -1512,20 +2712,37 @@
       "years": {
         "2024": {
           "archived": true,
+          "category_counts": {
+            "crypto": 7,
+            "forensics": 2,
+            "osint": 2,
+            "pwn": 4,
+            "rev": 2,
+            "web": 3
+          },
           "challenge_count": 20,
           "date_end": "2024-12-08",
           "date_start": "2024-11-23",
           "name": "Interfest 2024 CTF",
           "refs": [
             {
-              "title": "Interfest 2024 official event website source",
-              "type": "official_website",
-              "url": "https://github.com/wisnusat/interfest2024"
-            },
-            {
               "title": "Ajang Lomba - Interfest 2024: Kompetisi & Workshop Teknologi",
               "type": "other",
               "url": "https://www.ajanglomba.com/2024/10/interfest-2024-kompetisi-workshop_5.html"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 11,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 9,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
             }
           ],
           "slug": "competitions/interfest-ctf/2024",
@@ -1550,6 +2767,14 @@
       "years": {
         "2024": {
           "archived": true,
+          "category_counts": {
+            "crypto": 6,
+            "forensics": 6,
+            "osint": 3,
+            "pwn": 1,
+            "rev": 6,
+            "web": 6
+          },
           "challenge_count": 28,
           "name": "IT Del CTF 2024",
           "refs": [
@@ -1557,6 +2782,14 @@
               "title": "IT Del CTF challenge repository",
               "type": "official_repository",
               "url": "https://github.com/jonscafe/itdel-ctf"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 28,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
             }
           ],
           "slug": "competitions/itdel-ctf/2024",
@@ -1572,6 +2805,14 @@
       "years": {
         "2025": {
           "archived": true,
+          "category_counts": {
+            "crypto": 5,
+            "forensics": 6,
+            "misc": 5,
+            "pwn": 3,
+            "rev": 6,
+            "web": 3
+          },
           "challenge_count": 28,
           "date_end": "2025-08-23",
           "date_start": "2025-07-24",
@@ -1593,6 +2834,26 @@
               "url": "https://www.infolombait.com/2025/06/it-fest-2025.html"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 6,
+              "id": "warmup",
+              "name": "Warm Up",
+              "type": "warmup"
+            },
+            {
+              "challenge_count": 12,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 10,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
           "slug": "competitions/itfest-micro-ipb/2025",
           "status": "completed"
         }
@@ -1606,6 +2867,15 @@
       "years": {
         "2025": {
           "archived": true,
+          "category_counts": {
+            "blockchain": 6,
+            "cloud": 6,
+            "crypto": 5,
+            "forensics": 6,
+            "pwn": 6,
+            "rev": 6,
+            "web": 7
+          },
           "challenge_count": 42,
           "date_end": "2025-08-10",
           "date_start": "2025-08-01",
@@ -1620,6 +2890,20 @@
               "title": "ITSEC Cybersecurity Summit 2025",
               "type": "official_website",
               "url": "https://itsec.asia/blog/7-things-youll-only-find-at-itsec-cybersecurity-summit-2025"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 29,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 13,
+              "id": "final",
+              "name": "Grand Final",
+              "type": "final"
             }
           ],
           "slug": "competitions/itsec-ctf/2025",
@@ -1664,6 +2948,14 @@
       "years": {
         "2021": {
           "archived": true,
+          "category_counts": {
+            "crypto": 6,
+            "forensics": 7,
+            "misc": 2,
+            "pwn": 7,
+            "rev": 6,
+            "web": 6
+          },
           "challenge_count": 34,
           "name": "JOINTS CTF 2021",
           "refs": [
@@ -1671,6 +2963,26 @@
               "title": "OmahTI-UGM/JOINTS2021-CTF-Probset",
               "type": "official_repository",
               "url": "https://github.com/OmahTI-UGM/JOINTS2021-CTF-Probset"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 1,
+              "id": "warmup",
+              "name": "Warm Up",
+              "type": "warmup"
+            },
+            {
+              "challenge_count": 16,
+              "id": "qualification",
+              "name": "Penyisihan",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 17,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
             }
           ],
           "slug": "competitions/joints-ctf/2021",
@@ -1733,6 +3045,13 @@
       "years": {
         "2022": {
           "archived": true,
+          "category_counts": {
+            "crypto": 3,
+            "forensics": 1,
+            "misc": 1,
+            "rev": 2
+          },
+          "challenge_count": 7,
           "date_end": "2022-11-12",
           "date_start": "2022-11-05",
           "name": "National Cyber Week CTF 2022",
@@ -1749,11 +3068,29 @@
               "url": "https://student-activity.binus.ac.id/csc/2022/11/national-cyber-week-2022/"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 7,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
           "slug": "competitions/national-cyber-week-ctf/2022",
           "status": "completed"
         },
         "2023": {
           "archived": true,
+          "category_counts": {
+            "crypto": 2,
+            "misc": 1
+          },
+          "challenge_count": 3,
           "date_end": "2023-12-03",
           "date_start": "2023-11-19",
           "name": "National Cyber Week CTF 2023",
@@ -1765,11 +3102,32 @@
               "url": "https://student-activity.binus.ac.id/csc/2023/12/recap-national-cyber-week-2023/"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 3,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
           "slug": "competitions/national-cyber-week-ctf/2023",
           "status": "completed"
         },
         "2024": {
           "archived": true,
+          "category_counts": {
+            "crypto": 5,
+            "forensics": 5,
+            "misc": 4,
+            "pwn": 3,
+            "rev": 5,
+            "web": 5
+          },
           "challenge_count": 27,
           "date_end": "2024-11-16",
           "date_start": "2024-10-06",
@@ -1792,11 +3150,34 @@
               "url": "https://web.archive.org/web/20241215230447/https://ncw.cscbinus.com/"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 19,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 8,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
           "slug": "competitions/national-cyber-week-ctf/2024",
           "status": "completed"
         },
         "2025": {
           "archived": true,
+          "category_counts": {
+            "blockchain": 3,
+            "crypto": 3,
+            "forensics": 3,
+            "mobile": 1,
+            "pwn": 3,
+            "rev": 2,
+            "web": 3
+          },
           "challenge_count": 18,
           "date_end": "2025-12-06",
           "date_start": "2025-11-23",
@@ -1811,6 +3192,19 @@
               "title": "NATIONAL CYBER WEEK 2025 (organizer recap)",
               "type": "organizer_announcement",
               "url": "https://student-activity.binus.ac.id/csc/2025/12/national-cyber-week-2025/"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 18,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "id": "final",
+              "name": "Final",
+              "type": "final"
             }
           ],
           "slug": "competitions/national-cyber-week-ctf/2025",
@@ -1845,6 +3239,13 @@
       "years": {
         "2024": {
           "archived": true,
+          "category_counts": {
+            "crypto": 4,
+            "forensics": 4,
+            "pwn": 5,
+            "rev": 4,
+            "web": 6
+          },
           "challenge_count": 23,
           "date_end": "2024-02-04",
           "name": "NETCOMP 2.0",
@@ -1863,6 +3264,20 @@
               "title": "NETCOMP 2.0",
               "type": "official_website",
               "url": "https://tri.sv.ugm.ac.id/netcomp2/"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 5,
+              "id": "warmup",
+              "name": "Warm Up",
+              "type": "warmup"
+            },
+            {
+              "challenge_count": 18,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
             }
           ],
           "slug": "competitions/netcomp-ctf/2024",
@@ -1934,6 +3349,11 @@
       "years": {
         "2025": {
           "archived": true,
+          "category_counts": {
+            "misc": 2,
+            "pwn": 1,
+            "web": 2
+          },
           "challenge_count": 5,
           "date_end": "2025-04-13",
           "name": "RECURSION 1.0 CTF",
@@ -1947,6 +3367,20 @@
               "title": "RECURSION 1.0",
               "type": "official_website",
               "url": "https://recursionuh.my.id/"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 3,
+              "id": "warmup",
+              "name": "Warm Up",
+              "type": "warmup"
+            },
+            {
+              "challenge_count": 2,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
             }
           ],
           "slug": "competitions/recursion-ctf/2025",
@@ -1987,6 +3421,13 @@
       "years": {
         "2023": {
           "archived": true,
+          "category_counts": {
+            "crypto": 3,
+            "forensics": 3,
+            "pwn": 3,
+            "rev": 3,
+            "web": 4
+          },
           "challenge_count": 16,
           "name": "SecureTheSystem 2023",
           "refs": [
@@ -1994,6 +3435,14 @@
               "title": "TCP1P SecureTheSystem2023 challenge repository",
               "type": "official_repository",
               "url": "https://github.com/TCP1P/SecureTheSystem2023"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 16,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
             }
           ],
           "slug": "competitions/securethesystem-ctf/2023",
@@ -2023,6 +3472,16 @@
         },
         "2023": {
           "archived": true,
+          "category_counts": {
+            "crypto": 8,
+            "forensics": 5,
+            "joy": 2,
+            "misc": 2,
+            "osint": 8,
+            "pwn": 7,
+            "rev": 7,
+            "web": 7
+          },
           "challenge_count": 46,
           "date_end": "2023-11-04",
           "date_start": "2023-09-30",
@@ -2034,11 +3493,32 @@
               "url": "https://github.com/Kelompok-Studi-Linux-Stikom-Bali/soal-slashroot-7"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 28,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 18,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
           "slug": "competitions/slashroot-ctf/2023",
           "status": "completed"
         },
         "2024": {
           "archived": true,
+          "category_counts": {
+            "crypto": 5,
+            "forensics": 2,
+            "pwn": 6,
+            "rev": 7,
+            "web": 6
+          },
           "challenge_count": 26,
           "date_end": "2024-11-08",
           "date_start": "2024-09-28",
@@ -2048,6 +3528,20 @@
               "title": "SLASHROOT CTF",
               "type": "official_repository",
               "url": "https://github.com/Kelompok-Studi-Linux-Stikom-Bali/slashroot-8-challs"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 12,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 14,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
             }
           ],
           "slug": "competitions/slashroot-ctf/2024",
@@ -2062,7 +3556,19 @@
       "years": {
         "2024": {
           "archived": true,
-          "challenge_count": 36,
+          "category_counts": {
+            "blockchain": 2,
+            "boot2root": 6,
+            "crypto": 3,
+            "forensics": 3,
+            "jail": 3,
+            "osint": 3,
+            "programming": 3,
+            "pwn": 3,
+            "rev": 4,
+            "web": 1
+          },
+          "challenge_count": 31,
           "date_end": "2024-11-24",
           "date_start": "2024-11-23",
           "name": "SNI CTF 2024",
@@ -2083,6 +3589,14 @@
               "url": "https://www.linkedin.com/posts/serikatnewbie-id_cybersecurity-capturetheflag-activity-7266629122141896704-fMCa"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 31,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
           "slug": "competitions/sni-ctf/2024",
           "status": "completed",
           "writeups": [
@@ -2094,6 +3608,14 @@
         },
         "2025": {
           "archived": true,
+          "category_counts": {
+            "crypto": 2,
+            "forensics": 3,
+            "pwn": 4,
+            "rev": 4,
+            "web": 2
+          },
+          "challenge_count": 15,
           "date_end": "2025-11-23",
           "date_start": "2025-11-22",
           "name": "SNI CTF 2025",
@@ -2107,6 +3629,14 @@
               "title": "HIMA IF Telkom University note on SNI CTF 2025",
               "type": "other",
               "url": "https://himaiftelkom.com/informasi-lomba-november-desember-2025-2/"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 15,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
             }
           ],
           "slug": "competitions/sni-ctf/2025",
@@ -2132,6 +3662,16 @@
       "years": {
         "2023": {
           "archived": true,
+          "category_counts": {
+            "blockchain": 4,
+            "crypto": 8,
+            "forensics": 8,
+            "misc": 11,
+            "mobile": 5,
+            "pwn": 9,
+            "rev": 8,
+            "web": 8
+          },
           "challenge_count": 61,
           "date_end": "2023-10-15",
           "date_start": "2023-10-13",
@@ -2148,11 +3688,30 @@
               "url": "https://github.com/TCP1P/TCP1P-CTF-2023-Challenges"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 61,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
           "slug": "competitions/tcp1p-ctf/2023",
           "status": "completed"
         },
         "2024": {
           "archived": true,
+          "category_counts": {
+            "blockchain": 6,
+            "crypto": 7,
+            "forensics": 8,
+            "misc": 10,
+            "mobile": 4,
+            "osint": 7,
+            "pwn": 8,
+            "rev": 7,
+            "web": 8
+          },
           "challenge_count": 65,
           "date_end": "2024-10-13",
           "date_start": "2024-10-11",
@@ -2169,6 +3728,14 @@
               "url": "https://github.com/TCP1P/TCP1P-CTF-2024-Challenges-Public"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 65,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
           "slug": "competitions/tcp1p-ctf/2024",
           "status": "completed"
         }
@@ -2181,7 +3748,18 @@
       "years": {
         "2024": {
           "archived": true,
+          "category_counts": {
+            "blockchain": 1,
+            "crypto": 11,
+            "forensics": 4,
+            "misc": 1,
+            "pwn": 8,
+            "rev": 4,
+            "web": 7
+          },
           "challenge_count": 36,
+          "date_end": "2024-03-01",
+          "date_start": "2024-03-01",
           "name": "TCP1P CTF Special Ramadhan 2024",
           "refs": [
             {
@@ -2190,11 +3768,29 @@
               "url": "https://github.com/TCP1P/TCP1P-CTF-Special-Ramadhan-2024"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 36,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
           "slug": "competitions/tcp1p-ctf-special-ramadhan/2024",
           "status": "completed"
         },
         "2025": {
           "archived": true,
+          "category_counts": {
+            "blockchain": 5,
+            "crypto": 6,
+            "forensics": 6,
+            "misc": 2,
+            "osint": 3,
+            "pwn": 4,
+            "rev": 5,
+            "web": 4
+          },
           "challenge_count": 35,
           "date_start": "2025-03-04",
           "name": "TCP1P CTF Special Ramadhan 2025",
@@ -2203,6 +3799,14 @@
               "title": "TCP1P CTF Special Ramadhan 2025 repository",
               "type": "official_repository",
               "url": "https://github.com/TCP1P/TCP1P-CTF-Special-Ramadhan-2025"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 35,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
             }
           ],
           "slug": "competitions/tcp1p-ctf-special-ramadhan/2025",
@@ -2218,6 +3822,9 @@
       "years": {
         "2023": {
           "archived": true,
+          "category_counts": {
+            "web": 3
+          },
           "challenge_count": 3,
           "date_end": "2023-01-21",
           "name": "Techcomfest 2023 CTF",
@@ -2229,11 +3836,23 @@
               "url": "https://ab.polines.ac.id/en/techcomfest-2023/"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 3,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
           "slug": "competitions/techcomfest-ctf/2023",
           "status": "completed"
         },
         "2024": {
           "archived": true,
+          "category_counts": {
+            "blockchain": 2,
+            "web": 8
+          },
           "challenge_count": 10,
           "date_end": "2024-01-20",
           "date_start": "2023-12-21",
@@ -2255,11 +3874,38 @@
               "url": "https://github.com/dimasma0305/My-CTF-Challenges/tree/4873f89cbd243cf7edc324ad56e919dadfa33ecd/My-CTF-Challenges/TECHCOMFEST-2024"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 3,
+              "id": "warmup",
+              "name": "Warm-up",
+              "type": "warmup"
+            },
+            {
+              "challenge_count": 6,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 1,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
           "slug": "competitions/techcomfest-ctf/2024",
           "status": "completed"
         },
         "2025": {
           "archived": true,
+          "category_counts": {
+            "crypto": 5,
+            "forensics": 3,
+            "pwn": 6,
+            "rev": 5,
+            "web": 6
+          },
           "challenge_count": 25,
           "date_end": "2025-01-20",
           "date_start": "2024-12-21",
@@ -2281,11 +3927,32 @@
               "url": "https://techcomfest.ukmpcc.org/"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 17,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 8,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
           "slug": "competitions/techcomfest-ctf/2025",
           "status": "completed"
         },
         "2026": {
           "archived": true,
+          "category_counts": {
+            "crypto": 3,
+            "forensics": 3,
+            "pwn": 5,
+            "rev": 5,
+            "web": 5
+          },
           "challenge_count": 21,
           "date_end": "2026-01-20",
           "date_start": "2025-12-21",
@@ -2312,6 +3979,20 @@
               "url": "https://www.techcomfest.com/competition/ctf"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 17,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 4,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
           "slug": "competitions/techcomfest-ctf/2026",
           "status": "completed"
         }
@@ -2325,6 +4006,8 @@
       "years": {
         "2023": {
           "archived": false,
+          "date_end": "2023-07-15",
+          "date_start": "2023-07-09",
           "name": "TechnoFair CTF 2023",
           "refs": [],
           "slug": "competitions/technofair-ctf/2023",
@@ -2332,6 +4015,14 @@
         },
         "2024": {
           "archived": true,
+          "category_counts": {
+            "crypto": 6,
+            "forensics": 6,
+            "misc": 1,
+            "pwn": 6,
+            "rev": 6,
+            "web": 6
+          },
           "challenge_count": 31,
           "name": "TechnoFair 11.0 Capture The Flag",
           "refs": [
@@ -2339,6 +4030,20 @@
               "title": "TechnoFair 11 CTF challenge archive (community mirror)",
               "type": "third_party_archive",
               "url": "https://github.com/endraanugrah12/TechnoFair11-CTF"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 22,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 9,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
             }
           ],
           "slug": "competitions/technofair-ctf/2024",
@@ -2376,6 +4081,13 @@
       "years": {
         "2024": {
           "archived": true,
+          "category_counts": {
+            "crypto": 4,
+            "forensics": 4,
+            "pwn": 4,
+            "rev": 4,
+            "web": 4
+          },
           "challenge_count": 20,
           "date_end": "2024-11-10",
           "date_start": "2024-11-09",
@@ -2408,6 +4120,14 @@
               "url": "https://sainsdata.pens.ac.id/kompetisi-cyber-security-2024/"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 20,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
           "slug": "competitions/tsa-cyber-champion/2024",
           "status": "completed"
         }
@@ -2420,6 +4140,9 @@
       "years": {
         "2023": {
           "archived": true,
+          "category_counts": {
+            "pwn": 10
+          },
           "challenge_count": 10,
           "date_end": "2023-05-23",
           "name": "U-Connect 2023 (Cybersecurity Hackathon)",
@@ -2435,6 +4158,20 @@
               "url": "https://www.youtube.com/watch?v=yvwg-oOTJnw"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 5,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 5,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
           "slug": "competitions/uconnect-ctf/2023",
           "status": "completed"
         }
@@ -2447,6 +4184,11 @@
       "years": {
         "2025": {
           "archived": true,
+          "category_counts": {
+            "crypto": 4,
+            "forensics": 4,
+            "web": 4
+          },
           "challenge_count": 12,
           "name": "UKM EXPO 2025 Micro CTF",
           "refs": [
@@ -2461,6 +4203,14 @@
               "url": "https://www.its.ac.id/news/gerigi-x-ukm-expo-its-2025-ukir-semangat-berkarya-mahasiswa-baru/"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 12,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
           "slug": "competitions/ukex-micro-ctf/2025",
           "status": "completed"
         }
@@ -2473,6 +4223,8 @@
       "years": {
         "2023": {
           "archived": false,
+          "date_end": "2023-05-19",
+          "date_start": "2023-04-15",
           "name": "Unity CTF 2023",
           "refs": [],
           "slug": "competitions/unity-ctf/2023",
@@ -2494,8 +4246,15 @@
       "years": {
         "2022": {
           "archived": false,
+          "date_end": "2022-09-15",
+          "date_start": "2022-09-15",
           "name": "Wreck-IT 3.0",
           "refs": [
+            {
+              "title": "WRECK-IT 3.0 final CTF (Poltek SSN; 15 September 2022)",
+              "type": "other",
+              "url": "https://poltekssn.ac.id/artikel/wreck-it-3-0-kompetisi-capture-the-flag-oleh-bank-sinarmas-dan-poltek-ssn-sebagai-sarana-edukatif-dan-atraktif-dalam-menanamkan-kesadaran-keamanan-siber/"
+            },
             {
               "title": "Bank Sinarmas on Wreck-IT 4.0",
               "type": "other",
@@ -2507,6 +4266,14 @@
         },
         "2023": {
           "archived": true,
+          "category_counts": {
+            "crypto": 6,
+            "forensics": 3,
+            "misc": 7,
+            "pwn": 3,
+            "rev": 5,
+            "web": 4
+          },
           "challenge_count": 28,
           "date_end": "2023-05-20",
           "date_start": "2023-05-20",
@@ -2534,11 +4301,25 @@
               "url": "https://www.banksinarmas.com/id/informasi/wreck-it-2023"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 28,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            }
+          ],
           "slug": "competitions/wreck-it/2023",
           "status": "completed"
         },
         "2024": {
           "archived": true,
+          "category_counts": {
+            "crypto": 2,
+            "forensics": 2,
+            "rev": 2,
+            "web": 2
+          },
           "challenge_count": 8,
           "date_end": "2024-08-21",
           "date_start": "2024-08-21",
@@ -2555,11 +4336,23 @@
               "url": "https://poltekssn.ac.id/berita/korps-taruna-poltek-ssn-selenggarakan-event-wreck-it-5-0/"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 8,
+              "division_id": "junior",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
           "slug": "competitions/wreck-it/2024",
           "status": "completed"
         },
         "2025": {
           "archived": true,
+          "category_counts": {
+            "web": 4
+          },
           "challenge_count": 4,
           "date_end": "2025-10-23",
           "date_start": "2025-10-04",
@@ -2581,6 +4374,15 @@
               "url": "https://poltekssn.ac.id/berita/poltek-ssn-sukses-gelar-icocics-dan-final-wreck-it-competition-2025-kolaborasi-global-untuk-ketahanan-siber-nasional/"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 4,
+              "division_id": "junior",
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            }
+          ],
           "slug": "competitions/wreck-it/2025",
           "status": "completed",
           "writeups": [
@@ -2592,6 +4394,13 @@
         },
         "2026": {
           "archived": true,
+          "category_counts": {
+            "crypto": 6,
+            "forensics": 6,
+            "pwn": 6,
+            "rev": 6,
+            "web": 4
+          },
           "challenge_count": 28,
           "date_start": "2026-08-07",
           "name": "Wreck-IT 7.0",
@@ -2610,6 +4419,22 @@
               "title": "Wreck-IT 7.0 terms of service",
               "type": "official_website",
               "url": "https://wreckit.id/terms"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 14,
+              "division_id": "junior",
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 14,
+              "division_id": "umum",
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
             }
           ],
           "slug": "competitions/wreck-it/2026",
