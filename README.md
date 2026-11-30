@@ -1,13 +1,54 @@
 # Public CTF Tracker
 
-The page reads one JSON file from `sources/`. With no `source` query parameter, it loads `sources/id.json`. `?source=my` loads `sources/my.json` when that id is listed in the page. An unknown id also loads `sources/id.json`.
+A browsable, client-side dashboard of public CTF competitions and their archived challenges, built by [HunterGround](https://hunterground.io).
 
-Replace a file in `sources/` to update that archive's feed. When you add a file, add its id to the source list in `index.html`.
+The tracker turns the raw archive feed into an interactive page: an **edition matrix** of competitions by year, a **challenges-by-category** donut, a **monthly cadence** view, and per-edition detail modals with rounds, writeups, and winners. It's a single static `index.html` — no build step, no server, no backend.
 
-Writeups and winners are shown only when the selected feed includes them.
+The page is a reader over this archive's machine-readable feed (`index/feed.json`). It is **display-only**: authoritative facts live in the archive's YAML metadata, and the tracker never edits them.
 
-Serve this directory:
+## Usage
+
+Serve this directory from any static server:
 
 ```sh
 python3 -m http.server
 ```
+
+Then open the page. Click any colored cell in the edition matrix to open that edition's detail modal.
+
+## Feed
+
+The tracker reads one JSON feed from `sources/`:
+
+- With no `source` query parameter, it loads `sources/id.json`.
+- `?source=my` loads `sources/my.json` when that id is listed in the page.
+- An unknown id falls back to `sources/id.json`.
+
+To update an archive's feed, replace the matching file in `sources/`. When you add a new feed, also add its id to the source list in `index.html`.
+
+Writeups and winners are shown only when the selected feed includes them.
+
+## Technical details
+
+### Aggregates
+
+Each feed edition may carry a tree-derived `challenge_count` (the number of archived `challenge.yaml` files) and a `category_counts` spread (`{ "web": 5, "pwn": 3 }`).
+
+- The header sums `challenge_count` across all editions into an aggregate **Challenges** card.
+- The page rolls up `category_counts` across every edition into a country-wide **category donut**, computed client-side (so the feed needs no pre-aggregation), with a legend of category names and counts. Hovering a segment shows its name and count.
+- The edition modal shows its per-category breakdown as chips when `category_counts` is present.
+
+### Rounds
+
+An edition may also carry `rounds`, a list of the stages the event ran (qualification, final, and so on). Each entry has `id` and `name`, and may include `type`, `challenge_count`, and `division_id`. The edition modal shows these as chips; when entries carry a `division_id`, they are grouped under a label per division.
+
+### Output links
+
+From an edition modal, **GitHub** opens that edition's directory in the archive tree, and the HunterGround mark links to `hunterground.io` to play its challenges. Editions marked `archived: false` show placeholders instead of outbound links, with a note that no challenge files are archived yet.
+
+## Development
+
+- `index.html` — the entire application (markup, styles, and logic)
+- `sources/<id>.json` — one feed per archive, copied from that archive's `index/feed.json`
+- `.github/workflows/deploy.yml` — deploys this directory to a static host
+- `wrangler.jsonc` — Cloudflare Workers deployment config
