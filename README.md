@@ -20,9 +20,11 @@ Then open the page. Click any colored cell in the edition matrix to open that ed
 
 The tracker reads one JSON feed from `sources/`:
 
-- With no `source` query parameter, it loads `sources/id.json`.
+- With no `source` query parameter, it loads `sources/id.json` (Indonesia).
 - `?source=my` loads `sources/my.json` when that id is listed in the page.
 - An unknown id falls back to `sources/id.json`.
+
+Indonesia is the only feed with competitions. The other ASEAN members are empty placeholders: Brunei (`bn`), Cambodia (`kh`), Laos (`la`), Malaysia (`my`), Myanmar (`mm`), the Philippines (`ph`), Singapore (`sg`), Thailand (`th`), Timor-Leste (`tl`), and Vietnam (`vn`).
 
 To update an archive's feed, replace the matching file in `sources/`. When you add a new feed, also add its id to the source list in `index.html`.
 
