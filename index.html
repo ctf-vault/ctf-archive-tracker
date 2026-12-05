@@ -93,10 +93,17 @@
         <p class="mt-1 text-slate-400">Historical data and metrics of public CTF competitions.</p>
       </div>
       <div class="flex items-end gap-3">
-        <label class="text-sm text-slate-400 flex flex-col gap-1">
-          Source
-          <select id="source-select" class="bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-slate-100"></select>
-        </label>
+        <div id="source-control" class="relative flex flex-col gap-1 text-sm text-slate-400">
+          <span id="source-label">Source</span>
+          <button id="source-button" type="button" class="flex min-w-40 items-center justify-between gap-3 rounded-lg border border-slate-700 bg-slate-900 px-3 py-2 text-slate-100 hover:border-slate-500" aria-expanded="false" aria-haspopup="listbox" aria-controls="source-list" aria-labelledby="source-label source-button-label">
+            <span id="source-button-label"></span>
+            <span aria-hidden="true" class="text-slate-400">▾</span>
+          </button>
+          <div id="source-menu" hidden class="absolute left-0 top-full z-30 mt-1 w-56 rounded-lg border border-slate-700 bg-slate-900 p-2 shadow-lg">
+            <input id="source-search" type="search" placeholder="Search country" autocomplete="off" aria-label="Search country" aria-controls="source-list" class="w-full rounded-lg border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-slate-100">
+            <ul id="source-list" role="listbox" aria-labelledby="source-label" class="mt-2 max-h-60 overflow-y-auto"></ul>
+          </div>
+        </div>
         <div id="share-control" class="relative">
           <button id="share-button" type="button" class="rounded-lg border border-slate-700 bg-slate-900 px-3 py-2 text-sm text-slate-100 hover:border-slate-500" aria-expanded="false" aria-haspopup="menu" aria-controls="share-menu">Share</button>
           <div id="share-menu" hidden role="menu" aria-label="Share this page" class="absolute right-0 z-30 mt-2 w-40 rounded-lg border border-slate-700 bg-slate-900 py-1 shadow-lg">
@@ -449,14 +456,101 @@
       return rows;
     }
 
-    function fillSelect(activeId) {
-      const select = document.getElementById("source-select");
-      clear(select);
-      for (const source of SOURCES) {
-        const option = el("option", "", source.name);
-        option.value = source.id;
-        if (source.id === activeId) option.selected = true;
-        select.appendChild(option);
+    function sourceById(id) {
+      return SOURCES.find((source) => source.id === id) || SOURCES.find((source) => source.id === "id");
+    }
+
+    function matchingSources(query) {
+      const needle = query.trim().toLowerCase();
+      if (needle === "") return SOURCES;
+      return SOURCES.filter((source) => source.name.toLowerCase().includes(needle) || source.id.toLowerCase().includes(needle));
+    }
+
+    function renderSourceOptions(activeId, query) {
+      const list = document.getElementById("source-list");
+      clear(list);
+      const matches = matchingSources(query);
+      if (matches.length === 0) {
+        list.appendChild(el("li", "px-3 py-2 text-sm text-slate-500", "No matches"));
+        return;
+      }
+      for (const source of matches) {
+        const selected = source.id === activeId;
+        const button = el("button", selected ? "block w-full rounded px-3 py-2 text-left text-sm bg-slate-800 text-amber-400" : "block w-full rounded px-3 py-2 text-left text-sm text-slate-100 hover:bg-slate-800", source.name);
+        button.type = "button";
+        button.setAttribute("role", "option");
+        button.setAttribute("aria-selected", selected ? "true" : "false");
+        button.dataset.sourceId = source.id;
+        button.addEventListener("click", () => chooseSource(source.id));
+        const item = el("li");
+        item.setAttribute("role", "presentation");
+        item.appendChild(button);
+        list.appendChild(item);
+      }
+      const current = list.querySelector("[aria-selected='true']");
+      if (current) current.scrollIntoView({ block: "nearest" });
+    }
+
+    function chooseSource(id) {
+      const url = new URL(location.href);
+      if (id === "id") url.searchParams.delete("source");
+      else url.searchParams.set("source", id);
+      location.href = url;
+    }
+
+    function closeSourceMenu() {
+      document.getElementById("source-menu").hidden = true;
+      document.getElementById("source-button").setAttribute("aria-expanded", "false");
+    }
+
+    function openSourceMenu() {
+      closeShareMenu();
+      const menu = document.getElementById("source-menu");
+      menu.hidden = false;
+      document.getElementById("source-button").setAttribute("aria-expanded", "true");
+      const search = document.getElementById("source-search");
+      search.value = "";
+      renderSourceOptions(selectedSourceId(), "");
+      search.focus();
+    }
+
+    function focusSourceOption(options, index) {
+      if (options.length === 0) return;
+      options[Math.max(0, Math.min(index, options.length - 1))].focus();
+    }
+
+    function onSourceSearchKey(event) {
+      const options = [...document.querySelectorAll("#source-list [role='option']")];
+      if (event.key === "ArrowDown") {
+        event.preventDefault();
+        focusSourceOption(options, 0);
+      } else if (event.key === "ArrowUp") {
+        event.preventDefault();
+        focusSourceOption(options, options.length - 1);
+      } else if (event.key === "Enter") {
+        event.preventDefault();
+        if (options.length === 1) chooseSource(options[0].dataset.sourceId);
+      } else if (event.key === "Escape") {
+        event.preventDefault();
+        closeSourceMenu();
+        document.getElementById("source-button").focus();
+      }
+    }
+
+    function onSourceListKey(event) {
+      const options = [...document.querySelectorAll("#source-list [role='option']")];
+      const index = options.indexOf(document.activeElement);
+      if (event.key === "ArrowDown") {
+        event.preventDefault();
+        focusSourceOption(options, index + 1);
+      } else if (event.key === "ArrowUp") {
+        event.preventDefault();
+        if (index <= 0) document.getElementById("source-search").focus();
+        else focusSourceOption(options, index - 1);
+      } else if (event.key === "Escape") {
+        event.preventDefault();
+        closeSourceMenu();
+        document.getElementById("source-button").focus();
       }
     }
 
@@ -1125,6 +1219,7 @@
     }
 
     function openShareMenu() {
+      closeSourceMenu();
       fillShareLinks();
       document.getElementById("share-menu").hidden = false;
       document.getElementById("share-button").setAttribute("aria-expanded", "true");
@@ -1193,13 +1288,16 @@
 
     async function init() {
       const sourceId = selectedSourceId();
-      fillSelect(sourceId);
-      document.getElementById("source-select").addEventListener("change", (event) => {
-        const url = new URL(location.href);
-        if (event.target.value === "id") url.searchParams.delete("source");
-        else url.searchParams.set("source", event.target.value);
-        location.href = url;
+      document.getElementById("source-button-label").textContent = sourceById(sourceId).name;
+      document.getElementById("source-button").addEventListener("click", () => {
+        if (document.getElementById("source-menu").hidden) openSourceMenu();
+        else closeSourceMenu();
       });
+      document.getElementById("source-search").addEventListener("input", (event) => {
+        renderSourceOptions(selectedSourceId(), event.target.value);
+      });
+      document.getElementById("source-search").addEventListener("keydown", onSourceSearchKey);
+      document.getElementById("source-list").addEventListener("keydown", onSourceListKey);
       document.getElementById("competition-search").addEventListener("input", () => renderMatrix(currentFeed));
       const matrixX = document.getElementById("matrix-x");
       matrixX.addEventListener("scroll", () => {
@@ -1211,9 +1309,13 @@
       document.getElementById("share-copy").addEventListener("click", copyShareLink);
       document.addEventListener("click", (event) => {
         if (!document.getElementById("share-control").contains(event.target)) closeShareMenu();
+        if (!document.getElementById("source-control").contains(event.target)) closeSourceMenu();
       });
       document.addEventListener("keydown", (event) => {
-        if (event.key === "Escape") closeShareMenu();
+        if (event.key === "Escape") {
+          closeShareMenu();
+          closeSourceMenu();
+        }
       });
       document.getElementById("modal-close").addEventListener("click", closeModal);
       document.getElementById("modal").addEventListener("click", (event) => {
