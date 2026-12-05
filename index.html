@@ -80,6 +80,14 @@
       color: rgb(148 163 184);
       font-weight: 500;
     }
+    #tour-spotlight {
+      position: fixed;
+      z-index: 71;
+      border-radius: 0.75rem;
+      box-shadow: 0 0 0 9999px rgba(2, 6, 23, 0.78);
+      outline: 2px solid rgb(245 158 11);
+      pointer-events: none;
+    }
   </style>
 </head>
 <body class="bg-slate-950 text-slate-200 min-h-screen">
@@ -119,7 +127,7 @@
   <main class="max-w-6xl mx-auto px-4 py-6 space-y-6">
     <p id="load-error" class="hidden rounded-lg border border-red-900 bg-red-950 px-4 py-3 text-red-200"></p>
 
-    <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+    <section id="summary-section" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
       <div class="rounded-xl border border-slate-800 bg-slate-900 px-4 py-3">
         <p class="text-sm text-slate-400">Competitions</p>
         <p id="competition-count" class="text-2xl font-semibold text-amber-400">0</p>
@@ -150,8 +158,8 @@
       <p id="delivery-summary" class="mt-4 hidden text-sm text-slate-400"></p>
     </section>
 
-    <section class="rounded-xl border border-slate-800 bg-slate-900 px-4 pb-4">
-      <div class="matrix-sticky pt-4">
+    <section id="matrix-section" class="rounded-xl border border-slate-800 bg-slate-900 px-4 pb-4">
+      <div id="matrix-intro" class="matrix-sticky pt-4">
         <div class="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
           <div>
             <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
@@ -161,7 +169,7 @@
             <p id="matrix-hint" class="mt-1 text-sm text-slate-400">Click a colored cell to view more details about the edition.</p>
             <p id="matrix-legend" class="mt-1 text-sm text-slate-400">Filled cells have archived challenge files. Outlined cells are recorded only.</p>
           </div>
-          <label class="text-sm text-slate-400 flex flex-col gap-1 sm:w-64">
+          <label id="matrix-search" class="text-sm text-slate-400 flex flex-col gap-1 sm:w-64">
             Search
             <input id="competition-search" type="search" placeholder="Name or organizer" class="bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-slate-100">
           </label>
@@ -185,7 +193,7 @@
       <a href="https://hunterground.io" class="inline-flex justify-center rounded-lg bg-amber-500 px-4 py-2 text-sm font-semibold text-slate-950 hover:bg-amber-400" target="_blank" rel="noopener noreferrer">Open HunterGround</a>
     </aside>
 
-    <section class="rounded-xl border border-slate-800 bg-slate-900 p-4">
+    <section id="month-section" class="rounded-xl border border-slate-800 bg-slate-900 p-4">
       <h2 class="text-xl font-semibold text-white">Monthly cadence</h2>
       <p class="mt-1 text-sm text-slate-400">Counted from each edition start date. Editions without a start date stay in the matrix only. Click a month to filter the matrix. List on the month chip opens the editions that start in it.</p>
       <div id="month-grid" class="mt-4 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3"></div>
@@ -210,6 +218,25 @@
       <ul id="winners-list" class="mt-4 space-y-2"></ul>
     </section>
   </main>
+
+  <button id="tour-replay" type="button" class="fixed bottom-4 right-4 z-40 rounded-full border border-slate-700 bg-slate-900 px-3 py-1.5 text-sm text-slate-100 shadow-lg hover:border-amber-400" aria-label="Replay the page tour">Tour</button>
+
+  <div id="tour" hidden>
+    <div class="fixed inset-0 z-[70]"></div>
+    <div id="tour-spotlight"></div>
+    <div id="tour-card" class="fixed z-[72] w-[min(22rem,calc(100vw-2rem))] rounded-xl border border-slate-700 bg-slate-900 p-4 shadow-2xl" role="dialog" aria-modal="true" aria-labelledby="tour-title">
+      <p id="tour-progress" class="text-xs font-medium text-amber-400"></p>
+      <h2 id="tour-title" class="mt-1 text-lg font-semibold text-white"></h2>
+      <p id="tour-body" class="mt-2 text-sm leading-relaxed text-slate-300"></p>
+      <div class="mt-4 flex items-center justify-between gap-2">
+        <button id="tour-skip" type="button" class="text-sm text-slate-400 hover:text-white">Skip</button>
+        <div class="flex gap-2">
+          <button id="tour-back" type="button" class="rounded-lg border border-slate-700 px-3 py-1.5 text-sm text-slate-100 hover:border-slate-500 disabled:cursor-not-allowed disabled:opacity-40">Back</button>
+          <button id="tour-next" type="button" class="rounded-lg bg-amber-500 px-3 py-1.5 text-sm font-semibold text-slate-950 hover:bg-amber-400">Next</button>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <div id="modal" class="hidden fixed inset-0 z-50 bg-black/70 items-center justify-center p-4">
     <div class="max-w-lg w-full max-h-[85vh] overflow-y-auto rounded-xl border border-slate-700 bg-slate-900 p-5" role="dialog" aria-modal="true" aria-labelledby="modal-title">
@@ -1161,6 +1188,10 @@
         openEdition = null;
         syncUrl();
       }
+      if (tourDeferred) {
+        tourDeferred = false;
+        startTour();
+      }
     }
 
     function openEditionFromUrl() {
@@ -1195,6 +1226,205 @@
       renderWriteups(rows);
       renderWinners(rows);
       openEditionFromUrl();
+      if (tourOpen) {
+        requestAnimationFrame(() => requestAnimationFrame(() => {
+          if (tourOpen) showTourStep();
+        }));
+      } else {
+        offerTour();
+      }
+    }
+
+    const TOUR_KEY = "tracker-tour-seen";
+    const TOUR_STEPS = [
+      {
+        target: "#source-control",
+        title: "Choose a country",
+        body: "Counts, charts, and the matrix all follow the country selected here.",
+      },
+      {
+        target: "#summary-section",
+        title: "Archive at a glance",
+        body: "Competitions and editions in this feed, how many editions are archived versus recorded only, and how many challenge files are stored.",
+      },
+      {
+        target: "#matrix-intro",
+        title: "Edition matrix",
+        body: "Each row is a competition and each column is a year. A filled cell has archived challenge files. An outlined cell is recorded only. Click a cell to open that edition.",
+      },
+      {
+        target: "#matrix-search",
+        title: "Find a competition",
+        body: "Filter the matrix by competition name or organizer.",
+      },
+      {
+        target: "#month-section",
+        title: "Monthly cadence",
+        body: "Click a month to filter the matrix to editions that start then. After a month is selected, List on that filter opens those editions.",
+      },
+    ];
+    let tourIndex = 0;
+    let tourOpen = false;
+    let tourDeferred = false;
+
+    function tourSeen() {
+      try {
+        return localStorage.getItem(TOUR_KEY) === "1";
+      } catch (error) {
+        return false;
+      }
+    }
+
+    function markTourSeen() {
+      try {
+        localStorage.setItem(TOUR_KEY, "1");
+      } catch (error) {
+        /* Storage can be blocked; the tour can still be replayed. */
+      }
+    }
+
+    function setTourInert(on) {
+      document.querySelector("header").inert = on;
+      document.querySelector("main").inert = on;
+      document.getElementById("tour-replay").inert = on;
+      document.getElementById("modal").inert = on;
+    }
+
+    function placeTour(target) {
+      const margin = 8;
+      const pad = 6;
+      const gap = 12;
+      const spot = document.getElementById("tour-spotlight");
+      const card = document.getElementById("tour-card");
+      const cardWidth = card.offsetWidth;
+      const cardHeight = card.offsetHeight;
+      let rect = target.getBoundingClientRect();
+      const needed = cardHeight + gap + pad + margin;
+      const spaceBelow = window.innerHeight - rect.bottom - margin;
+      const roomAboveTarget = Math.max(0, rect.top - margin);
+      if (spaceBelow < needed && roomAboveTarget > 0 && spaceBelow + roomAboveTarget >= needed) {
+        window.scrollBy(0, needed - spaceBelow);
+        rect = target.getBoundingClientRect();
+      } else if (spaceBelow < needed && roomAboveTarget < needed && roomAboveTarget + window.scrollY >= needed) {
+        window.scrollBy(0, -(needed - roomAboveTarget));
+        rect = target.getBoundingClientRect();
+      }
+
+      const top = Math.max(margin, rect.top - pad);
+      const left = Math.max(margin, rect.left - pad);
+      const right = Math.min(window.innerWidth - margin, rect.right + pad);
+      const bottom = Math.min(window.innerHeight - margin, rect.bottom + pad);
+      spot.style.top = `${top}px`;
+      spot.style.left = `${left}px`;
+      spot.style.width = `${Math.max(0, right - left)}px`;
+      spot.style.height = `${Math.max(0, bottom - top)}px`;
+
+      const below = bottom + gap;
+      const above = top - gap - cardHeight;
+      const candidates = [];
+      if (below + cardHeight <= window.innerHeight - margin) candidates.push(below);
+      if (above >= margin) candidates.push(above);
+      candidates.push(margin, Math.max(margin, window.innerHeight - margin - cardHeight));
+      let cardTop = candidates[0];
+      let leastOverlap = Infinity;
+      for (const candidate of candidates) {
+        const overlap = Math.max(0, Math.min(candidate + cardHeight, bottom) - Math.max(candidate, top));
+        if (overlap < leastOverlap) {
+          leastOverlap = overlap;
+          cardTop = candidate;
+        }
+      }
+
+      let cardLeft = left;
+      if (cardLeft + cardWidth > window.innerWidth - margin) cardLeft = window.innerWidth - margin - cardWidth;
+      if (cardLeft < margin) cardLeft = margin;
+
+      card.style.top = `${cardTop}px`;
+      card.style.left = `${cardLeft}px`;
+    }
+
+    function showTourStep() {
+      const step = TOUR_STEPS[tourIndex];
+      document.getElementById("tour-progress").textContent = `${tourIndex + 1} of ${TOUR_STEPS.length}`;
+      document.getElementById("tour-title").textContent = step.title;
+      document.getElementById("tour-body").textContent = step.body;
+      const last = tourIndex === TOUR_STEPS.length - 1;
+      document.getElementById("tour-next").textContent = last ? "Done" : "Next";
+      document.getElementById("tour-back").disabled = tourIndex === 0;
+      const target = document.querySelector(step.target);
+      const card = document.getElementById("tour-card");
+      if (!target) {
+        endTour(true);
+        return;
+      }
+      card.style.visibility = "hidden";
+      target.scrollIntoView({ block: "nearest", inline: "nearest" });
+      requestAnimationFrame(() => {
+        if (!tourOpen) return;
+        placeTour(target);
+        card.style.visibility = "visible";
+        document.getElementById("tour-next").focus();
+      });
+    }
+
+    function startTour() {
+      closeShareMenu();
+      closeSourceMenu();
+      tourDeferred = false;
+      tourIndex = 0;
+      tourOpen = true;
+      document.getElementById("tour").hidden = false;
+      document.getElementById("tour-replay").hidden = true;
+      setTourInert(true);
+      showTourStep();
+    }
+
+    function endTour(remember) {
+      if (!tourOpen) return;
+      tourOpen = false;
+      document.getElementById("tour").hidden = true;
+      document.getElementById("tour-replay").hidden = false;
+      setTourInert(false);
+      if (remember) markTourSeen();
+    }
+
+    function offerTour() {
+      if (tourSeen() || tourOpen || tourDeferred) return;
+      requestAnimationFrame(() => requestAnimationFrame(() => {
+        if (tourSeen() || tourOpen || tourDeferred) return;
+        if (!document.getElementById("modal").classList.contains("hidden")) {
+          tourDeferred = true;
+          return;
+        }
+        startTour();
+      }));
+    }
+
+    function onTourLayout() {
+      if (!tourOpen) return;
+      const target = document.querySelector(TOUR_STEPS[tourIndex].target);
+      if (target) placeTour(target);
+    }
+
+    function onTourKey(event) {
+      if (!tourOpen) return false;
+      if (event.key === "Escape") {
+        endTour(true);
+        return true;
+      }
+      if (event.key !== "Tab") return false;
+      const buttons = [...document.querySelectorAll("#tour-card button")].filter((button) => !button.disabled);
+      if (buttons.length === 0) return false;
+      const first = buttons[0];
+      const last = buttons[buttons.length - 1];
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first.focus();
+      }
+      return true;
     }
 
     function shareTargets() {
@@ -1311,7 +1541,26 @@
         if (!document.getElementById("share-control").contains(event.target)) closeShareMenu();
         if (!document.getElementById("source-control").contains(event.target)) closeSourceMenu();
       });
+      document.getElementById("tour-replay").addEventListener("click", startTour);
+      document.getElementById("tour-skip").addEventListener("click", () => endTour(true));
+      document.getElementById("tour-back").addEventListener("click", () => {
+        if (tourIndex > 0) {
+          tourIndex -= 1;
+          showTourStep();
+        }
+      });
+      document.getElementById("tour-next").addEventListener("click", () => {
+        if (tourIndex < TOUR_STEPS.length - 1) {
+          tourIndex += 1;
+          showTourStep();
+        } else {
+          endTour(true);
+        }
+      });
+      window.addEventListener("resize", onTourLayout);
+      window.addEventListener("scroll", onTourLayout, true);
       document.addEventListener("keydown", (event) => {
+        if (onTourKey(event)) return;
         if (event.key === "Escape") {
           closeShareMenu();
           closeSourceMenu();
