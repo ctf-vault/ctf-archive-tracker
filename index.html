@@ -112,7 +112,7 @@
   <main class="max-w-6xl mx-auto px-4 py-6 space-y-6">
     <p id="load-error" class="hidden rounded-lg border border-red-900 bg-red-950 px-4 py-3 text-red-200"></p>
 
-    <section class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+    <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
       <div class="rounded-xl border border-slate-800 bg-slate-900 px-4 py-3">
         <p class="text-sm text-slate-400">Competitions</p>
         <p id="competition-count" class="text-2xl font-semibold text-amber-400">0</p>
@@ -120,6 +120,11 @@
       <div class="rounded-xl border border-slate-800 bg-slate-900 px-4 py-3">
         <p class="text-sm text-slate-400">Editions</p>
         <p id="edition-count" class="text-2xl font-semibold text-amber-400">0</p>
+      </div>
+      <div class="rounded-xl border border-slate-800 bg-slate-900 px-4 py-3">
+        <p class="text-sm text-slate-400">Archived</p>
+        <p id="archived-count" class="text-2xl font-semibold text-amber-400">0</p>
+        <p id="recorded-only-count" class="text-sm text-slate-400">0 recorded only</p>
       </div>
       <div class="rounded-xl border border-slate-800 bg-slate-900 px-4 py-3">
         <p class="text-sm text-slate-400">Challenges</p>
@@ -135,6 +140,7 @@
           <svg id="category-donut" viewBox="0 0 120 120" class="h-72 w-72 shrink-0" role="img" aria-label="Distribution of archived challenges by category"></svg>
         </div>
       </div>
+      <p id="delivery-summary" class="mt-4 hidden text-sm text-slate-400"></p>
     </section>
 
     <section class="rounded-xl border border-slate-800 bg-slate-900 px-4 pb-4">
@@ -146,12 +152,14 @@
               <p id="matrix-source" class="text-slate-300"></p>
             </div>
             <p id="matrix-hint" class="mt-1 text-sm text-slate-400">Click a colored cell to view more details about the edition.</p>
+            <p id="matrix-legend" class="mt-1 text-sm text-slate-400">Filled cells have archived challenge files. Outlined cells are recorded only.</p>
           </div>
           <label class="text-sm text-slate-400 flex flex-col gap-1 sm:w-64">
             Search
-            <input id="competition-search" type="search" placeholder="Competition name" class="bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-slate-100">
+            <input id="competition-search" type="search" placeholder="Name or organizer" class="bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-slate-100">
           </label>
         </div>
+        <div id="matrix-filters" class="hidden mt-3 flex flex-wrap items-center gap-2"></div>
         <p id="matrix-empty" class="hidden mt-3 text-slate-400">No competitions in this feed.</p>
         <div id="matrix-year-bar" class="matrix-year-bar mt-4" aria-hidden="true" hidden>
           <div id="matrix-year-track" class="matrix-year-track"></div>
@@ -172,8 +180,9 @@
 
     <section class="rounded-xl border border-slate-800 bg-slate-900 p-4">
       <h2 class="text-xl font-semibold text-white">Monthly cadence</h2>
-      <p class="mt-1 text-sm text-slate-400">Counted from each edition start date. Editions without a start date stay in the matrix only. Click a month to list the editions that start in it.</p>
+      <p class="mt-1 text-sm text-slate-400">Counted from each edition start date. Editions without a start date stay in the matrix only. Click a month to filter the matrix. List on the month chip opens the editions that start in it.</p>
       <div id="month-grid" class="mt-4 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3"></div>
+      <p id="month-undated" class="mt-3 hidden text-sm text-slate-400"></p>
       <div class="mt-4 flex justify-end">
         <div class="flex items-center gap-2 text-xs text-slate-400" role="img" aria-label="Color scale from low to high edition counts">
           <span>Low</span>
@@ -185,6 +194,7 @@
 
     <section id="writeups-section" class="hidden rounded-xl border border-slate-800 bg-slate-900 p-4">
       <h2 class="text-xl font-semibold text-white">Writeups</h2>
+      <p id="writeups-summary" class="mt-1 text-sm text-slate-400"></p>
       <ul id="writeups-list" class="mt-4 space-y-3"></ul>
     </section>
 
@@ -225,6 +235,8 @@
     ];
     const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
     let currentFeed = { events: [] };
+    let filters = { category: null, month: null };
+    let openEdition = null;
 
     function selectedSourceId() {
       const requested = new URLSearchParams(location.search).get("source");
@@ -341,6 +353,91 @@
       return anchor;
     }
 
+    function searchQuery() {
+      return document.getElementById("competition-search").value.trim().toLowerCase();
+    }
+
+    function eventMatchesQuery(event, query) {
+      if (!query) return true;
+      return [event.name, event.id, event.organizer]
+        .filter((value) => typeof value === "string")
+        .join("\n")
+        .toLowerCase()
+        .includes(query);
+    }
+
+    function editionMatches(edition, month) {
+      const selectedMonth = month === undefined ? filters.month : month;
+      if (filters.category) {
+        const counts = edition && edition.category_counts;
+        if (!counts || typeof counts !== "object" || typeof counts[filters.category] !== "number") return false;
+      }
+      if (selectedMonth != null && monthIndex(edition) !== selectedMonth) return false;
+      return true;
+    }
+
+    function feedHasCategory(feed, category) {
+      return editionsOf(feed).some((row) => {
+        const counts = row.edition.category_counts;
+        return counts && typeof counts === "object" && typeof counts[category] === "number";
+      });
+    }
+
+    function feedHasMonth(feed, month) {
+      return editionsOf(feed).some((row) => monthIndex(row.edition) === month);
+    }
+
+    function readFilters(feed) {
+      const params = new URLSearchParams(location.search);
+      let category = params.get("category");
+      if (typeof category !== "string" || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(category) || !feedHasCategory(feed, category)) {
+        category = null;
+      }
+      let month = null;
+      const monthRaw = params.get("month");
+      if (typeof monthRaw === "string" && /^(?:[1-9]|1[0-2])$/.test(monthRaw)) {
+        const index = Number(monthRaw) - 1;
+        if (feedHasMonth(feed, index)) month = index;
+      }
+      filters = { category, month };
+    }
+
+    function syncUrl() {
+      const url = new URL(location.href);
+      const set = (key, value) => {
+        if (value == null || value === "") url.searchParams.delete(key);
+        else url.searchParams.set(key, String(value));
+      };
+      set("category", filters.category);
+      set("month", filters.month == null ? null : filters.month + 1);
+      set("event", openEdition && openEdition.id);
+      set("year", openEdition && openEdition.year);
+      const next = `${url.pathname}${url.search}${url.hash}`;
+      const current = `${location.pathname}${location.search}${location.hash}`;
+      if (next !== current) history.replaceState(null, "", url);
+    }
+
+    function setFilters(next) {
+      filters = next;
+      syncUrl();
+      const rows = editionsOf(currentFeed);
+      renderCategoryChart(rows);
+      renderMatrix(currentFeed);
+      renderMonths(rows);
+    }
+
+    function toggleCategory(category) {
+      setFilters({ category: filters.category === category ? null : category, month: filters.month });
+    }
+
+    function toggleMonth(index) {
+      setFilters({ category: filters.category, month: filters.month === index ? null : index });
+    }
+
+    function clearFilters() {
+      setFilters({ category: null, month: null });
+    }
+
     function editionsOf(feed) {
       const rows = [];
       for (const event of feed.events || []) {
@@ -367,6 +464,10 @@
       const events = Array.isArray(feed.events) ? feed.events : [];
       document.getElementById("competition-count").textContent = String(events.length);
       document.getElementById("edition-count").textContent = String(rows.length);
+      const archived = rows.filter((row) => row.edition.archived === true).length;
+      const recordedOnly = rows.filter((row) => row.edition.archived === false).length;
+      document.getElementById("archived-count").textContent = String(archived);
+      document.getElementById("recorded-only-count").textContent = `${recordedOnly} recorded only`;
       const total = rows.reduce((sum, row) => sum + (Number.isInteger(row.edition.challenge_count) ? row.edition.challenge_count : 0), 0);
       document.getElementById("challenge-count").textContent = String(total);
     }
@@ -425,20 +526,28 @@
         const innerArc = describeArc(cx, cy, inner, startAngle, endAngle);
         const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
         path.setAttribute("d", `${outerArc} L ${polarToCartesian(cx, cy, inner, startAngle).x} ${polarToCartesian(cx, cy, inner, startAngle).y} ${innerArc} Z`);
+        const selected = filters.category === entry.category;
+        const dimmed = filters.category != null && !selected;
         path.setAttribute("fill", color);
         path.setAttribute("stroke", "rgb(15 23 42)");
         path.setAttribute("stroke-width", "1");
-        path.setAttribute("class", "cursor-pointer opacity-80 hover:opacity-100");
+        path.setAttribute("class", dimmed ? "cursor-pointer opacity-40 hover:opacity-100" : selected ? "cursor-pointer opacity-100" : "cursor-pointer opacity-80 hover:opacity-100");
         const title = document.createElementNS("http://www.w3.org/2000/svg", "title");
         title.textContent = `${entry.category}: ${entry.count}`;
         path.appendChild(title);
+        path.addEventListener("click", () => toggleCategory(entry.category));
         svg.appendChild(path);
 
-        const item = el("li", "flex items-center gap-3 text-sm");
-        item.appendChild(el("span", "h-3 w-3 shrink-0 rounded-sm", ""));
-        item.lastChild.style.backgroundColor = color;
-        item.appendChild(el("span", "text-slate-200 capitalize", entry.category));
-        item.appendChild(el("span", "ml-2 text-slate-400 tabular-nums", String(entry.count)));
+        const item = el("li");
+        const button = el("button", "flex w-full items-center gap-3 text-left text-sm", "");
+        button.type = "button";
+        button.setAttribute("aria-pressed", selected ? "true" : "false");
+        button.appendChild(el("span", "h-3 w-3 shrink-0 rounded-sm", ""));
+        button.lastChild.style.backgroundColor = color;
+        button.appendChild(el("span", dimmed ? "capitalize text-slate-500" : "capitalize text-slate-200", entry.category));
+        button.appendChild(el("span", "ml-2 text-slate-400 tabular-nums", String(entry.count)));
+        button.addEventListener("click", () => toggleCategory(entry.category));
+        item.appendChild(button);
         legend.appendChild(item);
       });
 
@@ -449,6 +558,27 @@
       center.setAttribute("fill", "rgb(15 23 42)");
       svg.appendChild(center);
       svg.setAttribute("aria-label", `Distribution of archived challenges by category. Total ${total}.`);
+    }
+
+    function renderDeliverySummary(rows) {
+      const node = document.getElementById("delivery-summary");
+      const counts = { online: 0, onsite: 0, hybrid: 0 };
+      for (const row of rows) {
+        const rounds = Array.isArray(row.edition.rounds) ? row.edition.rounds : [];
+        for (const round of rounds) {
+          if (round && Object.prototype.hasOwnProperty.call(counts, round.delivery)) counts[round.delivery] += 1;
+        }
+      }
+      const parts = ["online", "onsite", "hybrid"]
+        .filter((key) => counts[key] > 0)
+        .map((key) => `${counts[key]} ${key}`);
+      if (parts.length === 0) {
+        node.classList.add("hidden");
+        node.textContent = "";
+        return;
+      }
+      node.classList.remove("hidden");
+      node.textContent = `Round delivery: ${parts.join(", ")}.`;
     }
 
     function flagEmoji(country) {
@@ -467,24 +597,86 @@
       return String(event.name || event.id || "");
     }
 
+    function cellTitle(edition) {
+      const parts = [];
+      const when = formatRange(edition.date_start, edition.date_end);
+      if (when) parts.push(when);
+      if (Number.isInteger(edition.challenge_count)) {
+        parts.push(`${edition.challenge_count} ${edition.challenge_count === 1 ? "challenge" : "challenges"}`);
+      }
+      if (edition.archived === false) parts.push("recorded only");
+      else if (edition.archived === true) parts.push("files archived");
+      return parts.join(" · ");
+    }
+
+    function filterChip(label, onRemove) {
+      const chip = el("span", "inline-flex items-center gap-1 rounded-full border border-slate-700 bg-slate-800 py-1 pl-3 pr-1 text-xs text-slate-200");
+      chip.appendChild(el("span", "capitalize", label));
+      const remove = el("button", "rounded-full px-1 text-slate-400 hover:text-white", "×");
+      remove.type = "button";
+      remove.setAttribute("aria-label", `Remove ${label} filter`);
+      remove.addEventListener("click", onRemove);
+      chip.appendChild(remove);
+      return chip;
+    }
+
+    function renderFilters() {
+      const bar = document.getElementById("matrix-filters");
+      clear(bar);
+      if (filters.category == null && filters.month == null) {
+        bar.classList.add("hidden");
+        return;
+      }
+      bar.classList.remove("hidden");
+      if (filters.category) {
+        const category = filters.category;
+        bar.appendChild(filterChip(category, () => toggleCategory(category)));
+      }
+      if (filters.month != null) {
+        const index = filters.month;
+        const chip = filterChip(MONTHS[index], () => toggleMonth(index));
+        const list = el("button", "rounded-full px-2 text-amber-300 hover:text-amber-200", "List");
+        list.type = "button";
+        list.addEventListener("click", () => {
+          const query = searchQuery();
+          const rows = editionsOf(currentFeed).filter((row) => eventMatchesQuery(row.event, query) && editionMatches(row.edition, index));
+          openMonth(index, rows);
+        });
+        chip.insertBefore(list, chip.lastChild);
+        bar.appendChild(chip);
+      }
+      const clearButton = el("button", "text-xs text-slate-400 hover:text-white", "Clear");
+      clearButton.type = "button";
+      clearButton.addEventListener("click", clearFilters);
+      bar.appendChild(clearButton);
+    }
+
     function renderMatrix(feed) {
       const head = document.getElementById("matrix-head");
       const body = document.getElementById("matrix-body");
       const empty = document.getElementById("matrix-empty");
       const hint = document.getElementById("matrix-hint");
+      const legend = document.getElementById("matrix-legend");
       clear(head);
       clear(body);
       const events = Array.isArray(feed.events) ? feed.events.slice() : [];
       events.sort((a, b) => competitionLabel(a).localeCompare(competitionLabel(b)));
-      const query = document.getElementById("competition-search").value.trim().toLowerCase();
-      const visible = query
-        ? events.filter((event) => competitionLabel(event).toLowerCase().includes(query))
-        : events;
-      const years = [...new Set(visible.flatMap((event) => Object.keys(event.years || {})))].sort();
+      const query = searchQuery();
+      const visible = events.filter((event) => {
+        if (!eventMatchesQuery(event, query)) return false;
+        const yearsOf = event.years && typeof event.years === "object" ? event.years : {};
+        return Object.values(yearsOf).some((edition) => editionMatches(edition || {}));
+      });
+      const years = [...new Set(visible.flatMap((event) => {
+        const yearsOf = event.years && typeof event.years === "object" ? event.years : {};
+        return Object.keys(yearsOf).filter((year) => editionMatches(yearsOf[year] || {}));
+      }))].sort();
       const feedHasEvents = events.length > 0;
       empty.textContent = feedHasEvents ? "No competitions match this search." : "No competitions in this feed.";
       empty.classList.toggle("hidden", visible.length > 0);
       hint.classList.toggle("hidden", visible.length === 0);
+      legend.classList.toggle("hidden", visible.length === 0);
+      renderFilters();
       if (visible.length === 0) {
         scheduleMatrixHeader();
         return;
@@ -510,11 +702,21 @@
         for (const year of years) {
           const cell = el("td", "p-0");
           const edition = event.years && event.years[year];
-          if (edition) {
-            const button = el("button", "w-full min-w-10 h-8 rounded opacity-80 hover:opacity-100", "");
+          if (edition && editionMatches(edition)) {
+            const recordedOnly = edition.archived === false;
+            const button = el("button", recordedOnly
+              ? "w-full min-w-10 h-8 rounded border bg-transparent opacity-80 hover:opacity-100"
+              : "w-full min-w-10 h-8 rounded opacity-80 hover:opacity-100", "");
             button.type = "button";
-            button.style.backgroundColor = color;
-            button.setAttribute("aria-label", `${label || "Competition"} ${year}`);
+            if (recordedOnly) {
+              button.style.borderColor = color;
+              button.style.backgroundColor = "transparent";
+            } else {
+              button.style.backgroundColor = color;
+            }
+            const title = cellTitle(edition);
+            button.title = title;
+            button.setAttribute("aria-label", `${label || "Competition"} ${year}. ${title}`);
             button.addEventListener("click", () => openModal(event, year, edition));
             cell.appendChild(button);
           }
@@ -610,8 +812,10 @@
         if (count > 0) {
           card.type = "button";
           card.classList.add("hover:border-amber-400");
+          if (filters.month === index) card.classList.add("ring-2", "ring-amber-400");
+          card.setAttribute("aria-pressed", filters.month === index ? "true" : "false");
           card.setAttribute("aria-label", `${MONTHS[index]}, ${count} ${count === 1 ? "edition" : "editions"}`);
-          card.addEventListener("click", () => openMonth(index, group));
+          card.addEventListener("click", () => toggleMonth(index));
         }
         const strength = peak === 0 ? 0 : count / peak;
         card.style.background = `rgba(245, 158, 11, ${0.08 + strength * 0.45})`;
@@ -619,6 +823,15 @@
         card.appendChild(el("p", "text-lg font-semibold text-white", String(count)));
         grid.appendChild(card);
       });
+      const undated = rows.filter((row) => monthIndex(row.edition) === null).length;
+      const note = document.getElementById("month-undated");
+      if (undated > 0) {
+        note.classList.remove("hidden");
+        note.textContent = `${undated} ${undated === 1 ? "edition has" : "editions have"} no start date and ${undated === 1 ? "is" : "are"} not in this calendar.`;
+      } else {
+        note.classList.add("hidden");
+        note.textContent = "";
+      }
     }
 
     function renderWriteups(rows) {
@@ -626,14 +839,25 @@
       const list = document.getElementById("writeups-list");
       clear(list);
       const items = [];
+      let editionsWith = 0;
+      let archivedWithout = 0;
       for (const row of rows) {
         const writeups = Array.isArray(row.edition.writeups) ? row.edition.writeups : [];
+        const usable = [];
         for (const writeup of writeups) {
           const href = safeUrl(writeup && writeup.url);
           if (!href) continue;
-          items.push({ href, title: writeup.title || href, event: row.event.name || row.event.id, year: row.year });
+          usable.push({ href, title: writeup.title || href, event: row.event.name || row.event.id, year: row.year });
+        }
+        if (usable.length > 0) {
+          editionsWith += 1;
+          items.push(...usable);
+        } else if (row.edition.archived === true) {
+          archivedWithout += 1;
         }
       }
+      const summary = document.getElementById("writeups-summary");
+      summary.textContent = `${items.length} ${items.length === 1 ? "writeup" : "writeups"} across ${editionsWith} ${editionsWith === 1 ? "edition" : "editions"}. ${archivedWithout} archived ${archivedWithout === 1 ? "edition has" : "editions have"} none.`;
       if (items.length === 0) {
         section.classList.add("hidden");
         return;
@@ -684,7 +908,8 @@
       // Prefer the normalized stage type (qualification, final, ...) as the
       // display term; fall back to the round name or id when type is unset.
       const label = round.type || round.name || round.id || "round";
-      const text = [label, typeof round.challenge_count === "number" ? String(round.challenge_count) : null]
+      const delivery = round.delivery === "online" || round.delivery === "onsite" || round.delivery === "hybrid" ? round.delivery : null;
+      const text = [label, delivery, typeof round.challenge_count === "number" ? String(round.challenge_count) : null]
         .filter(Boolean).join(" · ");
       return el("span", "rounded-full border border-slate-700 bg-slate-800 px-3 py-1 text-xs text-slate-200", text);
     }
@@ -717,14 +942,17 @@
         list.appendChild(item);
       }
       body.appendChild(list);
-      modal.classList.remove("hidden");
-      modal.classList.add("flex");
+      openEdition = null;
+      syncUrl();
+      showModal();
     }
 
     function openModal(event, year, edition) {
       const modal = document.getElementById("modal");
       const body = document.getElementById("modal-body");
       document.getElementById("modal-title").textContent = edition.name || event.name || year;
+      openEdition = typeof event.id === "string" && event.id !== "" ? { id: event.id, year: String(year) } : null;
+      syncUrl();
       clear(body);
       appendOutboundRow(body, edition);
       body.appendChild(detailRow("Competition", event.name || event.id || ""));
@@ -835,18 +1063,44 @@
       const modal = document.getElementById("modal");
       modal.classList.add("hidden");
       modal.classList.remove("flex");
+      if (openEdition) {
+        openEdition = null;
+        syncUrl();
+      }
+    }
+
+    function openEditionFromUrl() {
+      const params = new URLSearchParams(location.search);
+      const eventId = params.get("event");
+      const year = params.get("year");
+      if (typeof eventId !== "string" || !/^\d{4}$/.test(year || "")) {
+        openEdition = null;
+        syncUrl();
+        return;
+      }
+      const event = (currentFeed.events || []).find((item) => item.id === eventId);
+      const edition = event && event.years && event.years[year];
+      if (!event || !edition) {
+        openEdition = null;
+        syncUrl();
+        return;
+      }
+      openModal(event, year, edition);
     }
 
     function renderFeed(feed) {
       currentFeed = feed;
+      readFilters(feed);
       renderSourceLabel(feed);
       const rows = editionsOf(feed);
       renderCounts(feed, rows);
       renderCategoryChart(rows);
+      renderDeliverySummary(rows);
       renderMatrix(feed);
       renderMonths(rows);
       renderWriteups(rows);
       renderWinners(rows);
+      openEditionFromUrl();
     }
 
     function shareTargets() {
