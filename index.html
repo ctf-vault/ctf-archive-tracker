@@ -80,6 +80,13 @@
       color: rgb(148 163 184);
       font-weight: 500;
     }
+    #matrix-x {
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+    #matrix-x::-webkit-scrollbar {
+      display: none;
+    }
     #tour-spotlight {
       position: fixed;
       z-index: 71;
@@ -799,6 +806,7 @@
       legend.classList.toggle("hidden", visible.length === 0);
       renderFilters();
       if (visible.length === 0) {
+        pinMatrixToEnd = false;
         scheduleMatrixHeader();
         return;
       }
@@ -845,10 +853,12 @@
         }
         body.appendChild(row);
       });
+      pinMatrixToEnd = true;
       scheduleMatrixHeader();
     }
 
     let matrixHeaderFrame = 0;
+    let pinMatrixToEnd = false;
 
     function scheduleMatrixHeader() {
       cancelAnimationFrame(matrixHeaderFrame);
@@ -864,6 +874,7 @@
       clear(track);
       bar.querySelector(".matrix-year-name")?.remove();
       if (cells.length === 0) {
+        pinMatrixToEnd = false;
         bar.hidden = true;
         bar.style.height = "";
         scroller.style.marginTop = "";
@@ -873,6 +884,10 @@
       bar.hidden = false;
       bar.style.height = "";
       scroller.style.marginTop = "0px";
+      if (pinMatrixToEnd) {
+        pinMatrixToEnd = false;
+        scroller.scrollLeft = scroller.scrollWidth - scroller.clientWidth;
+      }
       const tableBox = table.getBoundingClientRect();
       const headBox = head.getBoundingClientRect();
       const gap = cells[0].getBoundingClientRect().top - tableBox.top;
