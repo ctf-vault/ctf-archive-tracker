@@ -47,9 +47,15 @@
         "2024": {
           "archived": true,
           "category_counts": {
-            "pwn": 2
+            "boot2root": 2,
+            "crypto": 2,
+            "forensics": 3,
+            "osint": 1,
+            "pwn": 2,
+            "rev": 2,
+            "web": 2
           },
-          "challenge_count": 2,
+          "challenge_count": 14,
           "date_end": "2024-08-18",
           "date_start": "2024-08-18",
           "name": "0byteCTF 2024",
@@ -68,7 +74,7 @@
           ],
           "rounds": [
             {
-              "challenge_count": 2,
+              "challenge_count": 14,
               "id": "main",
               "name": "Main",
               "type": "other"
@@ -84,6 +90,25 @@
       "name": "Agrihack",
       "organizer": "Cyber Security IPB (CSI), Himpunan Mahasiswa Ilmu Komputer (Himalkom) IPB University",
       "years": {
+        "2022": {
+          "archived": false,
+          "name": "Agrihack 0x07",
+          "refs": [
+            {
+              "title": "Numero Uno Arroefy - 3rd place Agrihack 0x07 CTF 2022",
+              "type": "other",
+              "url": "https://id.linkedin.com/in/unoarroefy"
+            }
+          ],
+          "slug": "competitions/agrihack-ctf/2022",
+          "status": "completed",
+          "writeups": [
+            {
+              "title": "CTF Agrihack: Early Challenge (Agrihack 0x07)",
+              "url": "https://naufalardhani.medium.com/cyber-security-ipb-agrihack-early-challenge-82ae02d8ab92"
+            }
+          ]
+        },
         "2023": {
           "archived": true,
           "category_counts": {
@@ -157,6 +182,21 @@
           ],
           "slug": "competitions/agrihack-ctf/2024",
           "status": "completed"
+        },
+        "2025": {
+          "archived": false,
+          "date_end": "2025-11-08",
+          "date_start": "2025-09-30",
+          "name": "Agrihack 0x0A",
+          "refs": [],
+          "slug": "competitions/agrihack-ctf/2025",
+          "status": "completed",
+          "writeups": [
+            {
+              "title": "AGRIHACK 0x0A CTF - Cyber Security IPB Selection",
+              "url": "https://www.linkedin.com/posts/faiz-aidil-baihaqi-a03573324_cybersecurity-ctf-agrihack-activity-7438250115364061184-JS4o"
+            }
+          ]
         }
       }
     },
@@ -319,6 +359,25 @@
           "slug": "competitions/ara-ctf/2024",
           "status": "completed"
         },
+        "2025": {
+          "archived": false,
+          "date_end": "2025-02-22",
+          "name": "CTF ARA 6.0",
+          "refs": [
+            {
+              "title": "Problem Setter ARA 6.0 CTF - Heroes Cyber Security",
+              "type": "other",
+              "url": "https://hcs-team.com/portfolio"
+            },
+            {
+              "title": "Departemen Teknologi Informasi Konsisten Mengadakan Kompetisi Cyber Security Bergengsi Lewat CTF ARA 6.0",
+              "type": "organizer_announcement",
+              "url": "https://www.its.ac.id/it/departemen-teknologi-informasi-konsisten-mengadakan-kompetisi-cyber-security-bergengsi-lewat-ctf-ara-6-0"
+            }
+          ],
+          "slug": "competitions/ara-ctf/2025",
+          "status": "completed"
+        },
         "2026": {
           "archived": true,
           "category_counts": {
@@ -446,6 +505,29 @@
             }
           ],
           "slug": "competitions/arkavidia-ctf/2021",
+          "status": "completed"
+        },
+        "2023": {
+          "archived": false,
+          "name": "Arkavidia 8.0 Capture The Flag",
+          "refs": [
+            {
+              "title": "Edward, BINUSIAN yang Berhasil Juarai Arkavidia 8.0",
+              "type": "other",
+              "url": "https://binus.ac.id/bekasi/2023/06/edward-binusian-yang-berhasil-juarai-arkavidia-8-0/"
+            },
+            {
+              "title": "Pendaftaran Competition Arkavidia 8.0 dibuka",
+              "type": "organizer_announcement",
+              "url": "https://www.instagram.com/p/Cld6k3GPc7w/"
+            },
+            {
+              "title": "Arkavidia 8.0 winners",
+              "type": "organizer_announcement",
+              "url": "https://www.instagram.com/p/Cqs1FkYvk-p/"
+            }
+          ],
+          "slug": "competitions/arkavidia-ctf/2023",
           "status": "completed"
         },
         "2025": {
@@ -581,6 +663,45 @@
               "url": "https://www.linkedin.com/posts/muhammad-zaky-adzkiya-aa22a5198_ctf-university-cybersecurity-activity-6995668048925925376--lYF"
             }
           ]
+        },
+        "2023": {
+          "archived": false,
+          "name": "BeeFest 2023",
+          "refs": [
+            {
+              "title": "SOFTWARE ENGINEERING DEVELOPMENT AND LOGICAL COMPETITION - BeeFest 2023",
+              "type": "organizer_announcement",
+              "url": "https://www.instagram.com/p/CxapruDxboh/"
+            },
+            {
+              "title": "BEEFEST 2023 is coming!!",
+              "type": "organizer_announcement",
+              "url": "https://www.instagram.com/p/Cxaq3MzRd3x/"
+            }
+          ],
+          "slug": "competitions/beectf/2023",
+          "status": "completed",
+          "writeups": [
+            {
+              "title": "Rekap beberapa event lomba CTF - BEECTF BEFEST 2023",
+              "url": "https://www.linkedin.com/posts/ardhptr21_rekap-beberapa-event-lomba-ctf-yang-sudah-activity-7127280391937294336-LRE9"
+            }
+          ]
+        },
+        "2024": {
+          "archived": false,
+          "date_end": "2024-11-03",
+          "date_start": "2024-11-03",
+          "name": "BeeFest 2024",
+          "refs": [
+            {
+              "title": "BeeFest 2024",
+              "type": "official_website",
+              "url": "https://socs.binus.ac.id/2024/11/29/beefest-2024/"
+            }
+          ],
+          "slug": "competitions/beectf/2024",
+          "status": "completed"
         },
         "2025": {
           "archived": true,
@@ -729,13 +850,41 @@
       "url": "https://compfest.id/",
       "years": {
         "2019": {
-          "archived": false,
+          "archived": true,
+          "category_counts": {
+            "crypto": 2,
+            "programming": 2,
+            "pwn": 4,
+            "rev": 1,
+            "web": 1
+          },
+          "challenge_count": 10,
           "date_end": "2019-09-08",
           "date_start": "2019-08-03",
           "name": "COMPFEST CTF 2019",
-          "refs": [],
+          "refs": [
+            {
+              "title": "CTF-Compfest-11-Problem",
+              "type": "official_repository",
+              "url": "https://github.com/FwP-IDN/CTF-Compfest-11-Problem"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 7,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 3,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
           "slug": "competitions/compfest-ctf/2019",
-          "status": "unknown"
+          "status": "completed"
         },
         "2020": {
           "archived": true,
@@ -1053,6 +1202,21 @@
       "organizer": "Cyber Security Community (CSC), BINUS University",
       "url": "https://csc.tf/",
       "years": {
+        "2023": {
+          "archived": false,
+          "date_end": "2023-07-21",
+          "date_start": "2023-07-20",
+          "name": "CTF Contest CSC 2023",
+          "refs": [
+            {
+              "title": "CTF Contest CSC 2023",
+              "type": "organizer_announcement",
+              "url": "https://student-activity.binus.ac.id/csc/2023/08/ctf-contest-csc-2023/"
+            }
+          ],
+          "slug": "competitions/csc-ctf-contest/2023",
+          "status": "completed"
+        },
         "2024": {
           "archived": true,
           "category_counts": {
@@ -1095,6 +1259,21 @@
             }
           ],
           "slug": "competitions/csc-ctf-contest/2024",
+          "status": "completed"
+        },
+        "2025": {
+          "archived": false,
+          "date_end": "2025-06-01",
+          "date_start": "2025-06-01",
+          "name": "CSC CTF Contest 2025",
+          "refs": [
+            {
+              "title": "CSC CTF Contest 2025",
+              "type": "organizer_announcement",
+              "url": "https://student-activity.binus.ac.id/csc/2025/06/csc-ctf-contest-2025/"
+            }
+          ],
+          "slug": "competitions/csc-ctf-contest/2025",
           "status": "completed"
         },
         "2026": {
@@ -1148,6 +1327,30 @@
       "organizer": "Cyber Breaker Ecosystem (cyberbreaker-id)",
       "url": "https://cyberbreaker.id/",
       "years": {
+        "2024": {
+          "archived": false,
+          "date_end": "2024-09-22",
+          "name": "Cyber Breaker Competition Season 1",
+          "refs": [
+            {
+              "title": "Cyber Breaker Competition",
+              "type": "official_website",
+              "url": "https://cyberbreaker.id/"
+            },
+            {
+              "title": "Cyber Breaker Competition Season 1 Grand Final",
+              "type": "organizer_announcement",
+              "url": "https://www.instagram.com/p/DAM0DEaPXx6/"
+            },
+            {
+              "title": "Cyber Breaker Competition - Season 1: Qualification Stage",
+              "type": "organizer_announcement",
+              "url": "https://www.youtube.com/watch?v=yYx9a-fy3TY"
+            }
+          ],
+          "slug": "competitions/cyber-breaker/2024",
+          "status": "completed"
+        },
         "2025": {
           "archived": true,
           "category_counts": {
@@ -1199,6 +1402,67 @@
       "organizer": "CSIRT.ID",
       "url": "https://cyberjawara.id/",
       "years": {
+        "2012": {
+          "archived": false,
+          "name": "Cyber Jawara 2012",
+          "refs": [
+            {
+              "title": "CSIRT.ID cyber competition",
+              "type": "organizer_announcement",
+              "url": "https://csirt.id/activities/cyber-competition/"
+            },
+            {
+              "title": "CTFtime / Cyber Jawara",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/ctf/971/"
+            },
+            {
+              "title": "YoKo Kho - Cyber Jawara 2012 archive link",
+              "type": "other",
+              "url": "https://id.linkedin.com/in/config"
+            }
+          ],
+          "slug": "competitions/cyber-jawara/2012",
+          "status": "completed"
+        },
+        "2013": {
+          "archived": false,
+          "name": "Cyber Jawara 2013",
+          "refs": [
+            {
+              "title": "YoKo Kho - Cyber Jawara 2013",
+              "type": "other",
+              "url": "https://id.linkedin.com/in/config"
+            },
+            {
+              "title": "Cyberjawara 2014 - lomba hacking",
+              "type": "other",
+              "url": "https://julismail.staff.telkomuniversity.ac.id/cyberjawara-2014/"
+            }
+          ],
+          "slug": "competitions/cyber-jawara/2013",
+          "status": "completed"
+        },
+        "2014": {
+          "archived": false,
+          "date_end": "2014-11-05",
+          "date_start": "2014-10-22",
+          "name": "Cyber Jawara 2014",
+          "refs": [
+            {
+              "title": "Cyberjawara 2014 - lomba hacking",
+              "type": "other",
+              "url": "https://julismail.staff.telkomuniversity.ac.id/cyberjawara-2014/"
+            },
+            {
+              "title": "Tim Gethuk FRI Juara Dua 'Cyber Jawara 2014'",
+              "type": "other",
+              "url": "https://telkomuniversity.ac.id/en/tim-gethuk-fri-juara-dua-cyber-jawara-2014/"
+            }
+          ],
+          "slug": "competitions/cyber-jawara/2014",
+          "status": "completed"
+        },
         "2015": {
           "archived": true,
           "category_counts": {
@@ -1242,6 +1506,21 @@
               "url": "https://github.com/rndc/cyberjawara-2015-final-writeup"
             }
           ]
+        },
+        "2016": {
+          "archived": false,
+          "date_end": "2016-09-27",
+          "date_start": "2016-08-24",
+          "name": "Cyber Jawara 2016",
+          "refs": [
+            {
+              "title": "Mahasiswa Fakultas Ilmu Komputer Duta Bangsa Masuk 8 Besar Cyber Jawara Competition 2016",
+              "type": "other",
+              "url": "https://udb.ac.id/berita/mahasiswa-fakultas-ilmu-komputer-duta-bangsa-masuk-8-besar-cyber-jawara-competition-2016"
+            }
+          ],
+          "slug": "competitions/cyber-jawara/2016",
+          "status": "completed"
         },
         "2017": {
           "archived": true,
@@ -1391,6 +1670,48 @@
             {
               "title": "Cyber Jawara 2020 Final write-up",
               "url": "https://tripoloski1337.github.io/ctf/2020/10/18/writeup-cyberjawara-2020-final.html"
+            }
+          ]
+        },
+        "2021": {
+          "archived": false,
+          "date_end": "2021-12-01",
+          "date_start": "2021-10-31",
+          "name": "Cyber Jawara 2021",
+          "refs": [
+            {
+              "title": "National Hacking Competition Cyber Jawara 2021",
+              "type": "organizer_announcement",
+              "url": "https://idnsa.id/webinar/t/national-hacking-competition-cyber-jawara-2021"
+            }
+          ],
+          "slug": "competitions/cyber-jawara/2021",
+          "status": "completed",
+          "writeups": [
+            {
+              "title": "Writeup Cyber Jawara 2021 - KreSec",
+              "url": "https://kresec.medium.com/writeup-cyber-jawara-2021-99e35046ba8b"
+            }
+          ]
+        },
+        "2022": {
+          "archived": false,
+          "date_end": "2022-12-22",
+          "date_start": "2022-12-21",
+          "name": "Cyber Jawara 2022",
+          "refs": [
+            {
+              "title": "Cyber Jawara 2022 agenda",
+              "type": "official_website",
+              "url": "https://cyberjawara.id/images/Agenda.pdf"
+            }
+          ],
+          "slug": "competitions/cyber-jawara/2022",
+          "status": "completed",
+          "writeups": [
+            {
+              "title": "Cyber Jawara 2022 Quals - InersIn",
+              "url": "https://inersin.medium.com/cyber-jawara-2022-quals-12fb74db9248"
             }
           ]
         },
@@ -1682,6 +2003,31 @@
       "organizer": "Keluarga Mahasiswa Teknik Elektro dan Teknologi Informasi, Fakultas Teknik, Universitas Gadjah Mada",
       "url": "https://find-it.id/",
       "years": {
+        "2022": {
+          "archived": false,
+          "date_end": "2022-05-29",
+          "date_start": "2022-05-16",
+          "name": "Find IT! 2022 Capture The Flag",
+          "refs": [
+            {
+              "title": "Capture The Flag - Find IT! 2022",
+              "type": "official_website",
+              "url": "https://findit2022.vercel.app/competition/capture-the-flag"
+            },
+            {
+              "title": "Find IT! 2022 Competitions",
+              "type": "organizer_announcement",
+              "url": "https://www.facebook.com/finditugm/posts/4415955815171603/"
+            },
+            {
+              "title": "Find IT! 2022 greeting",
+              "type": "organizer_announcement",
+              "url": "https://www.youtube.com/watch?v=wWH6ADsUjDs"
+            }
+          ],
+          "slug": "competitions/find-it-ctf/2022",
+          "status": "completed"
+        },
         "2023": {
           "archived": true,
           "category_counts": {
@@ -1872,6 +2218,57 @@
       "organizer": "Balai Pengembangan Talenta Indonesia (BPTI), Pusat Prestasi Nasional (PUSPRESNAS), Sekretariat Jenderal, Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi",
       "url": "https://gemastik.kemdikbud.go.id/",
       "years": {
+        "2021": {
+          "archived": false,
+          "date_end": "2021-10-07",
+          "date_start": "2021-08-07",
+          "name": "GEMASTIK XIV Keamanan Siber",
+          "refs": [
+            {
+              "title": "Pedoman GEMASTIK 2021 (XIV)",
+              "type": "official_website",
+              "url": "http://kemahasiswaan.unhas.ac.id/file/Pedoman-GEMASTIK-2021.pdf"
+            }
+          ],
+          "slug": "competitions/gemastik-ctf/2021",
+          "status": "completed",
+          "writeups": [
+            {
+              "title": "Pengalaman mengikuti kompetisi Keamanan Siber GEMASTIK XIV",
+              "url": "https://rafipriatna.id/notes/pengalaman-mengikuti-kompetisi-gemastik-xiv"
+            }
+          ]
+        },
+        "2022": {
+          "archived": false,
+          "date_end": "2022-11-25",
+          "date_start": "2022-10-23",
+          "name": "GEMASTIK XV Keamanan Siber",
+          "refs": [
+            {
+              "title": "GEMASTIK XV Sukses Terselenggara di FILKOM UB",
+              "type": "other",
+              "url": "https://filkom.ub.ac.id/2022/12/05/gemastik-xv-sukses-terselanggara-di-filkom-ub"
+            },
+            {
+              "title": "Pedoman GEMASTIK Tahun 2022 (XV), LLDikti 6",
+              "type": "official_website",
+              "url": "https://lldikti6.id/wp-content/uploads/2022/09/Pedoman-GEMASTIK-Tahun-2022-1.pdf"
+            },
+            {
+              "title": "Pedoman GEMASTIK 2022 (XV)",
+              "type": "official_website",
+              "url": "https://tk.ilkom.unsri.ac.id/wp-content/uploads/2022/09/Pedoman-GEMASTIK-2022.pdf"
+            },
+            {
+              "title": "Pulihkan Indonesia lewat Teknologi, Kemendikbud Ristek Gelar Gemastik 2022",
+              "type": "other",
+              "url": "https://www.kompas.com/edu/read/2022/11/23/163831271/pulihkan-indonesia-lewat-teknologi-kemendikbud-ristek-gelar-gemastik-2022"
+            }
+          ],
+          "slug": "competitions/gemastik-ctf/2022",
+          "status": "completed"
+        },
         "2023": {
           "archived": true,
           "category_counts": {
@@ -2062,6 +2459,60 @@
       "organizer": "Himpunan Mahasiswa Ilmu Komputer (Himalkom) IPB University",
       "url": "https://ittoday.web.id/competition/hack-today",
       "years": {
+        "2019": {
+          "archived": false,
+          "name": "HackToday 2019",
+          "refs": [],
+          "slug": "competitions/hacktoday-ctf/2019",
+          "status": "completed",
+          "writeups": [
+            {
+              "title": "tripoloski blog - about (2019 HackToday CTF finalist)",
+              "url": "https://tripoloski1337.github.io/about"
+            }
+          ]
+        },
+        "2020": {
+          "archived": false,
+          "name": "HackToday 2020",
+          "refs": [],
+          "slug": "competitions/hacktoday-ctf/2020",
+          "status": "completed",
+          "writeups": [
+            {
+              "title": "Hacktoday IPB 2020 CTF quals",
+              "url": "https://tripoloski1337.github.io/ctf/2020/09/06/Hacktoday-IPB-2020-CTF-quals.html"
+            }
+          ]
+        },
+        "2021": {
+          "archived": false,
+          "name": "HackToday 2021",
+          "refs": [
+            {
+              "title": "HackToday, UX Today, dan IT Business Competition di IPB 2021",
+              "type": "other",
+              "url": "https://www.informasilomba.com/2021/07/hacktoday-ux-today-dan-it-business.html"
+            }
+          ],
+          "slug": "competitions/hacktoday-ctf/2021",
+          "status": "completed"
+        },
+        "2022": {
+          "archived": false,
+          "date_end": "2022-08-28",
+          "date_start": "2022-08-28",
+          "name": "HackToday 2022",
+          "refs": [],
+          "slug": "competitions/hacktoday-ctf/2022",
+          "status": "completed",
+          "writeups": [
+            {
+              "title": "Write Up Kualifikasi Hacktoday 2022",
+              "url": "https://medium.com/@muhammadnafiz2017/write-up-kualifikasi-hacktoday-2022-c04423d9f1d8"
+            }
+          ]
+        },
         "2023": {
           "archived": true,
           "category_counts": {
@@ -2256,6 +2707,25 @@
       "name": "Healthkathon",
       "organizer": "BPJS Kesehatan",
       "years": {
+        "2021": {
+          "archived": false,
+          "name": "Healthkathon 2.0",
+          "refs": [
+            {
+              "title": "COMING SOON! BPJS Kesehatan menghadirkan kompetisi Healthkathon 2.0",
+              "type": "organizer_announcement",
+              "url": "https://www.facebook.com/BPJSKesehatanRI/posts/586401133532315/"
+            }
+          ],
+          "slug": "competitions/healthkathon/2021",
+          "status": "completed",
+          "writeups": [
+            {
+              "title": "WriteUp Healthkathon 2.0 BPJS Kesehatan",
+              "url": "https://medium.com/@arpansa/writeup-healthkathon-2-0-bpjs-kesehatan-194c3f83e0a6"
+            }
+          ]
+        },
         "2022": {
           "archived": false,
           "date_start": "2022-09-17",
@@ -2296,6 +2766,47 @@
           ],
           "slug": "competitions/healthkathon/2024",
           "status": "completed"
+        },
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 3,
+            "forensics": 4,
+            "pwn": 3,
+            "rev": 3,
+            "web": 3
+          },
+          "challenge_count": 16,
+          "name": "BPJS CTF 2025",
+          "refs": [],
+          "rounds": [
+            {
+              "challenge_count": 16,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/healthkathon/2025",
+          "status": "completed"
+        },
+        "2026": {
+          "archived": false,
+          "name": "Healthkathon 2026",
+          "refs": [
+            {
+              "title": "Healthkathon 2026 is coming!",
+              "type": "organizer_announcement",
+              "url": "https://www.instagram.com/p/DcAsfNEiXsi/"
+            },
+            {
+              "title": "Healthkathon 2026 schedule post",
+              "type": "organizer_announcement",
+              "url": "https://www.instagram.com/p/DeWMUSzE1ST/"
+            }
+          ],
+          "slug": "competitions/healthkathon/2026",
+          "status": "unknown"
         }
       }
     },
@@ -2380,6 +2891,30 @@
           ],
           "slug": "competitions/hology-ctf/2021",
           "status": "completed"
+        },
+        "2022": {
+          "archived": false,
+          "name": "HOLOGY 5.0 CTF",
+          "refs": [
+            {
+              "title": "CSI IPB achievements - Hology 5.0",
+              "type": "other",
+              "url": "https://himalkom-ipb.com/community/csi"
+            },
+            {
+              "title": "HOUSE OF TECHNOLOGY (@HOLOGY_UB) - HOLOGY 5.0",
+              "type": "organizer_announcement",
+              "url": "https://x.com/HOLOGY_UB"
+            }
+          ],
+          "slug": "competitions/hology-ctf/2022",
+          "status": "completed",
+          "writeups": [
+            {
+              "title": "HOLOGY 5.0 CTF - Patar Isac Pardomuan",
+              "url": "https://patarisac.github.io/about/"
+            }
+          ]
         },
         "2023": {
           "archived": true,
@@ -2505,6 +3040,37 @@
       "organizer": "Himpunan Mahasiswa Teknik Informatika (HIMATIF) FMIPA, Universitas Padjadjaran",
       "url": "https://ifestunpad.com/",
       "years": {
+        "2018": {
+          "archived": false,
+          "name": "IFest 2018 Capture The Flag",
+          "refs": [
+            {
+              "title": "LinuxSec on IFest 2018 CTF",
+              "type": "other",
+              "url": "https://linuxsec.org/2018/09/event-capture-the-flag-ifest-2018.html"
+            }
+          ],
+          "slug": "competitions/ifest-ctf/2018",
+          "status": "completed"
+        },
+        "2019": {
+          "archived": false,
+          "name": "IFest Competition 2019 Capture The Flag",
+          "refs": [
+            {
+              "title": "Kompetisi Capture The Flag IFest Competition 2019",
+              "type": "other",
+              "url": "https://linuxsec.org/2019/09/kompetisi-capture-the-flag-ifest-competition-2019.html"
+            },
+            {
+              "title": "Informatics Festival 2019",
+              "type": "other",
+              "url": "https://www.codepolitan.com/blog/informatics-festival-2019/"
+            }
+          ],
+          "slug": "competitions/ifest-ctf/2019",
+          "status": "completed"
+        },
         "2022": {
           "archived": false,
           "name": "IFEST CTF 2022",
@@ -2701,6 +3267,26 @@
             }
           ],
           "slug": "competitions/intechfest-ctf/2025",
+          "status": "completed"
+        },
+        "2026": {
+          "archived": false,
+          "date_end": "2026-09-05",
+          "date_start": "2026-08-14",
+          "name": "IntechFest 2026 PNBCTF",
+          "refs": [
+            {
+              "title": "IntechFest",
+              "type": "official_website",
+              "url": "https://intechfest.cc"
+            },
+            {
+              "title": "Capture The Flag - IntechFest 2026",
+              "type": "official_website",
+              "url": "https://intechfest.cc/detail-ctf"
+            }
+          ],
+          "slug": "competitions/intechfest-ctf/2026",
           "status": "completed"
         }
       }
@@ -3338,6 +3924,31 @@
               "url": "https://zenc.my.id/blog/netcomp-30"
             }
           ]
+        },
+        "2026": {
+          "archived": false,
+          "date_end": "2026-02-05",
+          "date_start": "2026-02-04",
+          "name": "NETCOMP 4.0",
+          "refs": [
+            {
+              "title": "Tim PETIR BINUS Raih Juara 2 di NETCOMP 4.0",
+              "type": "other",
+              "url": "https://socs.binus.ac.id/2026/02/26/tim-petir-binus-raih-juara-2-di-netcomp-4-0/"
+            },
+            {
+              "title": "NATIONAL NETWORKING COMPETITION 4.0",
+              "type": "organizer_announcement",
+              "url": "https://tri.sv.ugm.ac.id/netcompugm/"
+            },
+            {
+              "title": "NETCOMP 4.0 recap day 1",
+              "type": "organizer_announcement",
+              "url": "https://www.instagram.com/p/DUW5OHrEkLZ/"
+            }
+          ],
+          "slug": "competitions/netcomp-ctf/2026",
+          "status": "completed"
         }
       }
     },
@@ -3415,6 +4026,52 @@
       }
     },
     {
+      "id": "redmask-ctf",
+      "name": "RedMask CTF",
+      "years": {
+        "2020": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 5,
+            "forensics": 5,
+            "pwn": 3,
+            "rev": 3,
+            "web": 5
+          },
+          "challenge_count": 21,
+          "name": "RedMask CTF 2020",
+          "refs": [
+            {
+              "title": "RedMask CTF Qualification Challenges",
+              "type": "official_repository",
+              "url": "https://github.com/cacadosman/RedMask-CTF-Chals"
+            },
+            {
+              "title": "RedMask CTF Final Challenges",
+              "type": "official_repository",
+              "url": "https://github.com/hanasuru/RedMask-CTF-Final-Chals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 13,
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 8,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/redmask-ctf/2020",
+          "status": "completed"
+        }
+      }
+    },
+    {
       "id": "securethesystem-ctf",
       "name": "SecureTheSystem CTF",
       "organizer": "TCP1P",
@@ -3456,6 +4113,54 @@
       "organizer": "UKM Kelompok Studi Linux, ITB STIKOM Bali",
       "url": "https://www.slashrootctf.id/",
       "years": {
+        "2018": {
+          "archived": false,
+          "date_end": "2018-08-25",
+          "date_start": "2018-07-28",
+          "name": "SlashRoot CTF 3.0",
+          "refs": [
+            {
+              "title": "SlashRoot CTF 3.0 Competition 2018",
+              "type": "other",
+              "url": "https://www.codepolitan.com/blog/slashroot-ctf-30-competition-2018/"
+            },
+            {
+              "title": "UKM KSL Gelar Lomba Hacking Slashroot 3.0",
+              "type": "organizer_announcement",
+              "url": "https://www.stikom-bali.ac.id/id/ukm-ksl-gelar-lomba-hacking-slashroot-3-0"
+            }
+          ],
+          "slug": "competitions/slashroot-ctf/2018",
+          "status": "completed"
+        },
+        "2019": {
+          "archived": false,
+          "name": "SlashRoot CTF 4.0",
+          "refs": [
+            {
+              "title": "SlashRoot CTF 4.0",
+              "type": "organizer_announcement",
+              "url": "https://www.codepolitan.com/blog/slashroot-ctf-4-0/"
+            }
+          ],
+          "slug": "competitions/slashroot-ctf/2019",
+          "status": "completed"
+        },
+        "2021": {
+          "archived": false,
+          "date_end": "2021-10-17",
+          "date_start": "2021-10-17",
+          "name": "SlashRoot CTF 5.0",
+          "refs": [
+            {
+              "title": "Kelompok Studi Linux Gelar Lomba Slashroot CTF 5.0",
+              "type": "organizer_announcement",
+              "url": "https://www.stikom-bali.ac.id/id/kelompok-studi-linux-gelar-lomba-slashroot-ctf-5-0/"
+            }
+          ],
+          "slug": "competitions/slashroot-ctf/2021",
+          "status": "completed"
+        },
         "2022": {
           "archived": false,
           "date_end": "2022-10-16",
@@ -3820,6 +4525,30 @@
       "organizer": "UKM Polytechnic Computer Club (PCC), Politeknik Negeri Semarang",
       "url": "https://www.techcomfest.com/",
       "years": {
+        "2022": {
+          "archived": false,
+          "date_end": "2022-01-09",
+          "name": "Techcomfest 2022",
+          "refs": [
+            {
+              "title": "TECHCOMFEST 2022 - Berita Polines",
+              "type": "organizer_announcement",
+              "url": "https://polines.ac.id/id/berita/techcomfest-2022"
+            },
+            {
+              "title": "TECHCOMFEST 2022 - pwn.college CTF archive",
+              "type": "third_party_archive",
+              "url": "https://pwn.college/ctf-archive/techcompfest2022/"
+            },
+            {
+              "title": "Techcomfest 2022 announcement",
+              "type": "organizer_announcement",
+              "url": "https://www.instagram.com/p/CW49B0nBvXP/"
+            }
+          ],
+          "slug": "competitions/techcomfest-ctf/2022",
+          "status": "completed"
+        },
         "2023": {
           "archived": true,
           "category_counts": {
@@ -4071,6 +4800,34 @@
           ],
           "slug": "competitions/technofair-ctf/2025",
           "status": "completed"
+        },
+        "2026": {
+          "archived": false,
+          "name": "TechnoFair 13.0 Capture The Flag",
+          "refs": [
+            {
+              "title": "TechnoFair 12.0 Capture The Flag",
+              "type": "official_website",
+              "url": "https://bemfikti-gunadarma.web.id/technofair/details/competitions/capture-the-flag"
+            },
+            {
+              "title": "Arizha Praja Wirakusuma - CTF Problem Setter Technofair 2026",
+              "type": "other",
+              "url": "https://id.linkedin.com/in/arizha"
+            },
+            {
+              "title": "TechnoFair 13.0 - BEM FIKTI open recruitment",
+              "type": "other",
+              "url": "https://oprec-bemfiktiug.page.gd/departemen/akademik"
+            },
+            {
+              "title": "TechnoFair 2026",
+              "type": "organizer_announcement",
+              "url": "https://www.instagram.com/p/DX_VXvrDzBD/"
+            }
+          ],
+          "slug": "competitions/technofair-ctf/2026",
+          "status": "unknown"
         }
       }
     },
@@ -4244,6 +5001,38 @@
       "organizer": "Senat Korps Taruna, Politeknik Siber dan Sandi Negara",
       "url": "https://wreckit.id/",
       "years": {
+        "2019": {
+          "archived": false,
+          "name": "Wreck-IT 2019",
+          "refs": [
+            {
+              "title": "WRECK-IT, Kompetisi & Seminar Keamanan Siber",
+              "type": "organizer_announcement",
+              "url": "https://poltekssn.ac.id/en/berita/wreck-it-kompetisi-seminar-keamanan-siber/"
+            }
+          ],
+          "slug": "competitions/wreck-it/2019",
+          "status": "completed"
+        },
+        "2021": {
+          "archived": false,
+          "name": "Wreck-IT 2.0",
+          "refs": [
+            {
+              "title": "Wujudkan Edukasi Keamanan Siber Nasional, Bank Sinarmas dan POLTEK SSN Adakan WRECK-IT 2.0",
+              "type": "organizer_announcement",
+              "url": "https://www.banksinarmas.com/id/informasi/wujudkan-edukasi-keamanan-siber-nasional"
+            }
+          ],
+          "slug": "competitions/wreck-it/2021",
+          "status": "completed",
+          "writeups": [
+            {
+              "title": "Writeup Mobile Penetration Testing challenge wreckit CTF 2021",
+              "url": "https://tripoloski1337.github.io/ctf/2021/06/14/Writeup-Mobile-pentest-wreckit-2021.html"
+            }
+          ]
+        },
         "2022": {
           "archived": false,
           "date_end": "2022-09-15",
