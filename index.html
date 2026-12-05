@@ -24,7 +24,33 @@
   <meta name="twitter:image" content="https://tracker.hunterground.io/og-image.png">
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
-    body { font-family: Inter, ui-sans-serif, system-ui, sans-serif; }
+    body {
+      --matrix-gap: 0.25rem;
+      font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+    }
+    .matrix-name {
+      position: sticky;
+      left: var(--matrix-gap);
+      z-index: 2;
+      background-color: rgb(15 23 42);
+      box-shadow:
+        calc(var(--matrix-gap) * -1) 0 0 rgb(15 23 42),
+        calc(var(--matrix-gap) + 1px) 0 0 rgb(15 23 42);
+    }
+    .matrix-year-name {
+      position: absolute;
+      z-index: 1;
+      left: var(--matrix-gap);
+      box-sizing: border-box;
+      display: flex;
+      align-items: flex-start;
+      background-color: rgb(15 23 42);
+      color: rgb(148 163 184);
+      font-weight: 500;
+      box-shadow:
+        calc(var(--matrix-gap) * -1) 0 0 rgb(15 23 42),
+        calc(var(--matrix-gap) + 1px) 0 0 rgb(15 23 42);
+    }
     .matrix-sticky {
       position: sticky;
       top: 0;
@@ -453,7 +479,7 @@
       }
 
       const headRow = el("tr");
-      headRow.appendChild(el("th", "text-left text-slate-400 font-medium px-2 py-1", "Competition"));
+      headRow.appendChild(el("th", "matrix-name text-left text-slate-400 font-medium px-2 py-1", "Competition"));
       for (const year of years) {
         headRow.appendChild(el("th", "text-slate-400 font-medium px-2 py-1", year));
       }
@@ -462,7 +488,7 @@
       visible.forEach((event) => {
         const color = MATRIX_COLORS[events.indexOf(event) % MATRIX_COLORS.length];
         const row = el("tr");
-        const nameCell = el("th", "text-left font-medium px-2 py-1 whitespace-nowrap");
+        const nameCell = el("th", "matrix-name text-left font-medium px-2 py-1 whitespace-nowrap");
         nameCell.style.color = color;
         const href = safeUrl(event.url);
         const label = competitionLabel(event);
@@ -501,6 +527,7 @@
       const head = document.getElementById("matrix-head");
       const cells = [...head.querySelectorAll("th")];
       clear(track);
+      bar.querySelector(".matrix-year-name")?.remove();
       if (cells.length === 0) {
         bar.hidden = true;
         bar.style.height = "";
@@ -523,7 +550,16 @@
       const origin = table.getBoundingClientRect();
       track.style.width = `${table.scrollWidth}px`;
       track.style.transform = `translateX(${-scroller.scrollLeft}px)`;
-      for (const cell of cells) {
+      const [nameCell, ...yearCells] = cells;
+      const nameBox = nameCell.getBoundingClientRect();
+      const nameStyle = getComputedStyle(nameCell);
+      const nameLabel = el("span", "matrix-year-name", nameCell.textContent);
+      nameLabel.style.top = `${nameBox.top - barBox.top}px`;
+      nameLabel.style.width = `${nameBox.width}px`;
+      nameLabel.style.height = `${nameBox.height}px`;
+      nameLabel.style.padding = nameStyle.padding;
+      bar.appendChild(nameLabel);
+      for (const cell of yearCells) {
         const box = cell.getBoundingClientRect();
         const style = getComputedStyle(cell);
         const label = el("span", "", cell.textContent);
