@@ -36,6 +36,7 @@
           "rounds": [
             {
               "challenge_count": 2,
+              "delivery": "online",
               "id": "main",
               "name": "Main",
               "type": "other"
@@ -75,6 +76,7 @@
           "rounds": [
             {
               "challenge_count": 14,
+              "delivery": "online",
               "id": "main",
               "name": "Main",
               "type": "other"
@@ -230,18 +232,21 @@
           "rounds": [
             {
               "challenge_count": 4,
+              "delivery": "online",
               "id": "warmup",
               "name": "Pemanasan",
               "type": "warmup"
             },
             {
               "challenge_count": 20,
+              "delivery": "online",
               "id": "qualification",
               "name": "Penyisihan",
               "type": "qualification"
             },
             {
               "challenge_count": 11,
+              "delivery": "online",
               "id": "final",
               "name": "Final",
               "type": "final"
@@ -345,12 +350,14 @@
           "rounds": [
             {
               "challenge_count": 20,
+              "delivery": "online",
               "id": "qualification",
               "name": "Qualification",
               "type": "qualification"
             },
             {
               "challenge_count": 10,
+              "delivery": "onsite",
               "id": "final",
               "name": "Final",
               "type": "final"
@@ -407,6 +414,7 @@
           "rounds": [
             {
               "challenge_count": 16,
+              "delivery": "online",
               "id": "main",
               "name": "Main",
               "type": "other"
@@ -456,12 +464,14 @@
           "rounds": [
             {
               "challenge_count": 13,
+              "delivery": "online",
               "id": "qualification",
               "name": "Qualification",
               "type": "qualification"
             },
             {
               "challenge_count": 4,
+              "delivery": "onsite",
               "id": "final",
               "name": "Final",
               "type": "final"
@@ -560,12 +570,14 @@
             },
             {
               "challenge_count": 26,
+              "delivery": "online",
               "id": "qualification",
               "name": "Qualification",
               "type": "qualification"
             },
             {
               "challenge_count": 12,
+              "delivery": "onsite",
               "id": "final",
               "name": "Final",
               "type": "final"
@@ -737,12 +749,14 @@
           "rounds": [
             {
               "challenge_count": 12,
+              "delivery": "online",
               "id": "qualification",
               "name": "Qualification",
               "type": "qualification"
             },
             {
               "challenge_count": 10,
+              "delivery": "onsite",
               "id": "final",
               "name": "Final",
               "type": "final"
@@ -784,12 +798,14 @@
           "rounds": [
             {
               "challenge_count": 15,
+              "delivery": "online",
               "id": "qualification",
               "name": "Qualification",
               "type": "qualification"
             },
             {
               "challenge_count": 10,
+              "delivery": "onsite",
               "id": "final",
               "name": "Final",
               "type": "final"
@@ -833,6 +849,7 @@
           "rounds": [
             {
               "challenge_count": 31,
+              "delivery": "online",
               "id": "main",
               "name": "Main",
               "type": "other"
@@ -1126,6 +1143,7 @@
           "rounds": [
             {
               "challenge_count": 28,
+              "delivery": "online",
               "id": "qualification",
               "name": "Qualification",
               "type": "qualification"
@@ -1174,18 +1192,21 @@
           "rounds": [
             {
               "challenge_count": 24,
+              "delivery": "online",
               "id": "qualification",
               "name": "Qualification",
               "type": "qualification"
             },
             {
               "challenge_count": 40,
+              "delivery": "onsite",
               "id": "final",
               "name": "Final",
               "type": "final"
             },
             {
               "challenge_count": 20,
+              "delivery": "online",
               "id": "warmup",
               "name": "Warmup",
               "type": "warmup"
@@ -1247,12 +1268,14 @@
           "rounds": [
             {
               "challenge_count": 5,
+              "delivery": "online",
               "id": "warmup",
               "name": "Warm Up",
               "type": "warmup"
             },
             {
               "challenge_count": 18,
+              "delivery": "online",
               "id": "main",
               "name": "Main",
               "type": "other"
@@ -1305,12 +1328,14 @@
           "rounds": [
             {
               "challenge_count": 6,
+              "delivery": "online",
               "id": "warmup",
               "name": "Warm Up",
               "type": "warmup"
             },
             {
               "challenge_count": 24,
+              "delivery": "online",
               "id": "main",
               "name": "Main",
               "type": "other"
@@ -1380,12 +1405,14 @@
           "rounds": [
             {
               "challenge_count": 12,
+              "delivery": "online",
               "id": "qualification",
               "name": "Qualification",
               "type": "qualification"
             },
             {
               "challenge_count": 132,
+              "delivery": "online",
               "id": "final",
               "name": "Grand Final (Speedrun)",
               "type": "final"
@@ -1487,12 +1514,14 @@
           ],
           "rounds": [
             {
+              "delivery": "online",
               "id": "qualification",
               "name": "Qualification",
               "type": "qualification"
             },
             {
               "challenge_count": 3,
+              "delivery": "onsite",
               "id": "final",
               "name": "Final",
               "type": "final"
@@ -1545,6 +1574,7 @@
           "rounds": [
             {
               "challenge_count": 23,
+              "delivery": "online",
               "id": "qualification",
               "name": "Qualification",
               "type": "qualification"
@@ -1575,6 +1605,7 @@
           "rounds": [
             {
               "challenge_count": 12,
+              "delivery": "onsite",
               "id": "final",
               "name": "Final",
               "type": "final"
@@ -1605,6 +1636,7 @@
           "rounds": [
             {
               "challenge_count": 17,
+              "delivery": "online",
               "id": "qualification",
               "name": "Qualification",
               "type": "qualification"
@@ -1647,18 +1679,21 @@
           "rounds": [
             {
               "challenge_count": 3,
+              "delivery": "online",
               "id": "warmup",
               "name": "Warmup",
               "type": "warmup"
             },
             {
               "challenge_count": 26,
+              "delivery": "online",
               "id": "qualification",
               "name": "Qualification",
               "type": "qualification"
             },
             {
               "challenge_count": 13,
+              "delivery": "online",
               "id": "final",
               "name": "Final",
               "type": "final"
@@ -1743,6 +1778,7 @@
           "rounds": [
             {
               "challenge_count": 12,
+              "delivery": "online",
               "division_id": "high-school",
               "id": "qualification",
               "name": "Qualification",
@@ -1750,6 +1786,7 @@
             },
             {
               "challenge_count": 10,
+              "delivery": "onsite",
               "division_id": "high-school",
               "id": "final",
               "name": "Final",
@@ -1811,6 +1848,7 @@
           "rounds": [
             {
               "challenge_count": 5,
+              "delivery": "online",
               "division_id": "csirt-team",
               "id": "qualification",
               "name": "Qualification",
@@ -1818,6 +1856,7 @@
             },
             {
               "challenge_count": 14,
+              "delivery": "online",
               "division_id": "high-school",
               "id": "qualification",
               "name": "Qualification",
@@ -1825,6 +1864,7 @@
             },
             {
               "challenge_count": 16,
+              "delivery": "online",
               "division_id": "national",
               "id": "qualification",
               "name": "Qualification",
@@ -1872,6 +1912,7 @@
           "rounds": [
             {
               "challenge_count": 27,
+              "delivery": "online",
               "id": "main",
               "name": "Main",
               "type": "other"
@@ -1906,12 +1947,14 @@
           "rounds": [
             {
               "challenge_count": 2,
+              "delivery": "online",
               "id": "qualification",
               "name": "Qualification",
               "type": "qualification"
             },
             {
               "challenge_count": 2,
+              "delivery": "online",
               "id": "final",
               "name": "Final",
               "type": "final"
@@ -1987,6 +2030,7 @@
           "rounds": [
             {
               "challenge_count": 15,
+              "delivery": "onsite",
               "id": "main",
               "name": "Main",
               "type": "other"
@@ -2058,12 +2102,14 @@
           "rounds": [
             {
               "challenge_count": 29,
+              "delivery": "online",
               "id": "qualification",
               "name": "Qualification",
               "type": "qualification"
             },
             {
               "challenge_count": 11,
+              "delivery": "online",
               "id": "final",
               "name": "Final",
               "type": "final"
@@ -2107,6 +2153,7 @@
           "rounds": [
             {
               "challenge_count": 16,
+              "delivery": "online",
               "id": "qualification",
               "name": "Penyisihan",
               "type": "qualification"
@@ -2196,6 +2243,7 @@
           "rounds": [
             {
               "challenge_count": 4,
+              "delivery": "online",
               "id": "qualification",
               "name": "Penyisihan",
               "type": "qualification"
@@ -2307,18 +2355,21 @@
           "rounds": [
             {
               "challenge_count": 13,
+              "delivery": "online",
               "id": "qualification",
               "name": "Penyisihan",
               "type": "qualification"
             },
             {
               "challenge_count": 3,
+              "delivery": "onsite",
               "id": "warmup",
               "name": "Pemanasan",
               "type": "warmup"
             },
             {
               "challenge_count": 7,
+              "delivery": "onsite",
               "id": "final",
               "name": "Final",
               "type": "final"
@@ -2376,18 +2427,21 @@
           "rounds": [
             {
               "challenge_count": 4,
+              "delivery": "onsite",
               "id": "warmup",
               "name": "Pemanasan",
               "type": "warmup"
             },
             {
               "challenge_count": 15,
+              "delivery": "online",
               "id": "qualification",
               "name": "Penyisihan",
               "type": "qualification"
             },
             {
               "challenge_count": 8,
+              "delivery": "onsite",
               "id": "final",
               "name": "Final",
               "type": "final"
@@ -2443,6 +2497,7 @@
           "rounds": [
             {
               "challenge_count": 10,
+              "delivery": "online",
               "id": "qualification",
               "name": "Penyisihan",
               "type": "qualification"
@@ -2541,18 +2596,21 @@
           "rounds": [
             {
               "challenge_count": 6,
+              "delivery": "online",
               "id": "warmup",
               "name": "Warm Up",
               "type": "warmup"
             },
             {
               "challenge_count": 34,
+              "delivery": "online",
               "id": "qualification",
               "name": "Penyisihan",
               "type": "qualification"
             },
             {
               "challenge_count": 22,
+              "delivery": "online",
               "id": "final",
               "name": "Final",
               "type": "final"
@@ -2600,18 +2658,21 @@
           "rounds": [
             {
               "challenge_count": 3,
+              "delivery": "online",
               "id": "warmup",
               "name": "Warm Up",
               "type": "warmup"
             },
             {
               "challenge_count": 17,
+              "delivery": "online",
               "id": "qualification",
               "name": "Penyisihan",
               "type": "qualification"
             },
             {
               "challenge_count": 2,
+              "delivery": "onsite",
               "id": "final",
               "name": "Final",
               "type": "final"
@@ -2666,12 +2727,14 @@
           "rounds": [
             {
               "challenge_count": 14,
+              "delivery": "online",
               "id": "qualification",
               "name": "Penyisihan",
               "type": "qualification"
             },
             {
               "challenge_count": 15,
+              "delivery": "online",
               "id": "final",
               "name": "Final",
               "type": "final"
@@ -2782,6 +2845,7 @@
           "rounds": [
             {
               "challenge_count": 16,
+              "delivery": "online",
               "id": "main",
               "name": "Main",
               "type": "other"
@@ -2935,6 +2999,7 @@
           "rounds": [
             {
               "challenge_count": 3,
+              "delivery": "online",
               "id": "qualification",
               "name": "Qualification",
               "type": "qualification"
@@ -3031,6 +3096,148 @@
           ],
           "slug": "competitions/hology-ctf/2026",
           "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "idsecconf-ctf",
+      "name": "IDSECCONF CTF",
+      "organizer": "Komite IDSECCONF",
+      "url": "https://ctf.idsecconf.org",
+      "years": {
+        "2023": {
+          "archived": false,
+          "date_end": "2023-10-29",
+          "date_start": "2023-10-28",
+          "name": "IDSECCONF 2023 CTF",
+          "participant_count": 159,
+          "refs": [
+            {
+              "title": "Press Release",
+              "type": "organizer_announcement",
+              "url": "https://2023.idsecconf.org/2023/10/press-release.html"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/idsecconf-ctf/2023",
+          "status": "completed"
+        },
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "web": 1
+          },
+          "challenge_count": 1,
+          "date_end": "2024-10-27",
+          "name": "IDSECCONF 2024 CTF",
+          "refs": [
+            {
+              "title": "IDSECCONF 2024 CTF",
+              "type": "organizer_announcement",
+              "url": "https://2024.idsecconf.org/p/ctf.html"
+            },
+            {
+              "title": "noverdy/ctf-challenges - IDSECCONF 2024 seclab-projects",
+              "type": "official_repository",
+              "url": "https://github.com/noverdy/ctf-challenges/tree/main/idsecconf-2024/seclab-projects"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 1,
+              "delivery": "onsite",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/idsecconf-ctf/2024",
+          "status": "completed"
+        },
+        "2025": {
+          "archived": false,
+          "name": "IDSECCONF 2025 CTF",
+          "refs": [
+            {
+              "title": "Press Release",
+              "type": "organizer_announcement",
+              "url": "https://2025.idsecconf.org/2025/05/press-release-idsecconf2025.html"
+            },
+            {
+              "title": "Heroes Cyber Security portfolio - Problem Setter IDSECCONF 2025",
+              "type": "other",
+              "url": "https://hcs-team.com/portfolio"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "delivery": "onsite",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/idsecconf-ctf/2025",
+          "status": "completed",
+          "writeups": [
+            {
+              "title": "Writeup - CTF \"Bukan Kortek\" (IDSECCONF 2025)",
+              "url": "https://log.serat.us/writeup-bukan-kortek-idsecconf-2025"
+            }
+          ]
+        },
+        "2026": {
+          "archived": false,
+          "date_end": "2026-12-06",
+          "date_start": "2026-11-29",
+          "name": "IDSECCONF 2026 CTF",
+          "refs": [
+            {
+              "title": "IDSECCONF 2026 - Indonesia IT Security Conference",
+              "type": "official_website",
+              "url": "https://2026.idsecconf.org"
+            },
+            {
+              "title": "IDSECCONF 2026 CTF",
+              "type": "organizer_announcement",
+              "url": "https://2026.idsecconf.org/p/ctf.html"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "delivery": "onsite",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/idsecconf-ctf/2026",
+          "status": "ongoing"
         }
       }
     },
@@ -3191,6 +3398,7 @@
           "rounds": [
             {
               "challenge_count": 9,
+              "delivery": "online",
               "id": "main",
               "name": "Main",
               "type": "other"
@@ -3225,6 +3433,7 @@
           "rounds": [
             {
               "challenge_count": 31,
+              "delivery": "online",
               "id": "main",
               "name": "Main",
               "type": "other"
@@ -3261,6 +3470,7 @@
           "rounds": [
             {
               "challenge_count": 19,
+              "delivery": "online",
               "id": "main",
               "name": "Main",
               "type": "other"
@@ -3423,18 +3633,21 @@
           "rounds": [
             {
               "challenge_count": 6,
+              "delivery": "online",
               "id": "warmup",
               "name": "Warm Up",
               "type": "warmup"
             },
             {
               "challenge_count": 12,
+              "delivery": "online",
               "id": "qualification",
               "name": "Qualification",
               "type": "qualification"
             },
             {
               "challenge_count": 10,
+              "delivery": "onsite",
               "id": "final",
               "name": "Final",
               "type": "final"
@@ -3481,6 +3694,7 @@
           "rounds": [
             {
               "challenge_count": 29,
+              "delivery": "online",
               "id": "qualification",
               "name": "Qualification",
               "type": "qualification"
@@ -3554,18 +3768,21 @@
           "rounds": [
             {
               "challenge_count": 1,
+              "delivery": "online",
               "id": "warmup",
               "name": "Warm Up",
               "type": "warmup"
             },
             {
               "challenge_count": 16,
+              "delivery": "online",
               "id": "qualification",
               "name": "Penyisihan",
               "type": "qualification"
             },
             {
               "challenge_count": 17,
+              "delivery": "online",
               "id": "final",
               "name": "Final",
               "type": "final"
@@ -3657,11 +3874,13 @@
           "rounds": [
             {
               "challenge_count": 7,
+              "delivery": "online",
               "id": "qualification",
               "name": "Qualification",
               "type": "qualification"
             },
             {
+              "delivery": "onsite",
               "id": "final",
               "name": "Final",
               "type": "final"
@@ -3691,11 +3910,13 @@
           "rounds": [
             {
               "challenge_count": 3,
+              "delivery": "online",
               "id": "qualification",
               "name": "Qualification",
               "type": "qualification"
             },
             {
+              "delivery": "onsite",
               "id": "final",
               "name": "Final",
               "type": "final"
@@ -3739,12 +3960,14 @@
           "rounds": [
             {
               "challenge_count": 19,
+              "delivery": "online",
               "id": "qualification",
               "name": "Qualification",
               "type": "qualification"
             },
             {
               "challenge_count": 8,
+              "delivery": "onsite",
               "id": "final",
               "name": "Final",
               "type": "final"
@@ -3783,11 +4006,13 @@
           "rounds": [
             {
               "challenge_count": 18,
+              "delivery": "online",
               "id": "qualification",
               "name": "Qualification",
               "type": "qualification"
             },
             {
+              "delivery": "onsite",
               "id": "final",
               "name": "Final",
               "type": "final"
@@ -3855,12 +4080,14 @@
           "rounds": [
             {
               "challenge_count": 5,
+              "delivery": "online",
               "id": "warmup",
               "name": "Warm Up",
               "type": "warmup"
             },
             {
               "challenge_count": 18,
+              "delivery": "online",
               "id": "qualification",
               "name": "Qualification",
               "type": "qualification"
@@ -3983,12 +4210,14 @@
           "rounds": [
             {
               "challenge_count": 3,
+              "delivery": "online",
               "id": "warmup",
               "name": "Warm Up",
               "type": "warmup"
             },
             {
               "challenge_count": 2,
+              "delivery": "online",
               "id": "final",
               "name": "Final",
               "type": "final"
@@ -4396,6 +4625,7 @@
           "rounds": [
             {
               "challenge_count": 61,
+              "delivery": "online",
               "id": "main",
               "name": "Main",
               "type": "other"
@@ -4436,6 +4666,7 @@
           "rounds": [
             {
               "challenge_count": 65,
+              "delivery": "online",
               "id": "main",
               "name": "Main",
               "type": "other"
@@ -4568,6 +4799,7 @@
           "rounds": [
             {
               "challenge_count": 3,
+              "delivery": "hybrid",
               "id": "main",
               "name": "Main",
               "type": "other"
@@ -4606,18 +4838,21 @@
           "rounds": [
             {
               "challenge_count": 3,
+              "delivery": "online",
               "id": "warmup",
               "name": "Warm-up",
               "type": "warmup"
             },
             {
               "challenge_count": 6,
+              "delivery": "online",
               "id": "qualification",
               "name": "Qualification",
               "type": "qualification"
             },
             {
               "challenge_count": 1,
+              "delivery": "onsite",
               "id": "final",
               "name": "Final",
               "type": "final"
@@ -4659,12 +4894,14 @@
           "rounds": [
             {
               "challenge_count": 17,
+              "delivery": "online",
               "id": "qualification",
               "name": "Qualification",
               "type": "qualification"
             },
             {
               "challenge_count": 8,
+              "delivery": "onsite",
               "id": "final",
               "name": "Final",
               "type": "final"
@@ -4711,12 +4948,14 @@
           "rounds": [
             {
               "challenge_count": 17,
+              "delivery": "online",
               "id": "qualification",
               "name": "Qualification",
               "type": "qualification"
             },
             {
               "challenge_count": 4,
+              "delivery": "onsite",
               "id": "final",
               "name": "Final",
               "type": "final"
@@ -4764,12 +5003,14 @@
           "rounds": [
             {
               "challenge_count": 22,
+              "delivery": "online",
               "id": "qualification",
               "name": "Qualification",
               "type": "qualification"
             },
             {
               "challenge_count": 9,
+              "delivery": "online",
               "id": "final",
               "name": "Final",
               "type": "final"
@@ -4880,6 +5121,7 @@
           "rounds": [
             {
               "challenge_count": 20,
+              "delivery": "online",
               "id": "main",
               "name": "Main",
               "type": "other"
@@ -4924,6 +5166,7 @@
             },
             {
               "challenge_count": 5,
+              "delivery": "onsite",
               "id": "final",
               "name": "Final",
               "type": "final"
@@ -4963,6 +5206,7 @@
           "rounds": [
             {
               "challenge_count": 12,
+              "delivery": "onsite",
               "id": "main",
               "name": "Main",
               "type": "other"
@@ -5093,6 +5337,7 @@
           "rounds": [
             {
               "challenge_count": 28,
+              "delivery": "online",
               "id": "qualification",
               "name": "Qualification",
               "type": "qualification"
@@ -5128,6 +5373,7 @@
           "rounds": [
             {
               "challenge_count": 8,
+              "delivery": "onsite",
               "division_id": "junior",
               "id": "final",
               "name": "Final",
@@ -5166,6 +5412,7 @@
           "rounds": [
             {
               "challenge_count": 4,
+              "delivery": "online",
               "division_id": "junior",
               "id": "qualification",
               "name": "Qualification",
@@ -5213,6 +5460,7 @@
           "rounds": [
             {
               "challenge_count": 14,
+              "delivery": "online",
               "division_id": "junior",
               "id": "qualification",
               "name": "Qualification",
@@ -5220,6 +5468,7 @@
             },
             {
               "challenge_count": 14,
+              "delivery": "online",
               "division_id": "umum",
               "id": "qualification",
               "name": "Qualification",
