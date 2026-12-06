@@ -18,7 +18,7 @@ Then open the page. Click any cell in the edition matrix to open that edition's 
 
 ## Feed
 
-The tracker reads one JSON feed from `sources/`:
+The tracker reads one JSON feed from `sources/`. The filename and the feed `id` are the lowercase ISO code. `country` inside the feed is the uppercase ISO code (`ID`, `MY`); the page draws a flag only for that uppercase form.
 
 - With no `source` query parameter, it loads `sources/id.json` (Indonesia).
 - `?source=my` loads `sources/my.json` when that id is listed in the page.
