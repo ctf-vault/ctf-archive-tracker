@@ -64,6 +64,18 @@
               "url": "https://gitlab.com/2600-thailand/stdio/stdio-challenges/stdio-ctf-2019-legacy"
             }
           ],
+          "rounds": [
+            {
+              "id": "stdio-ctf-2019-qualification",
+              "name": "Quantification Round",
+              "type": "qualification"
+            },
+            {
+              "id": "stdio-ctf-2019-final",
+              "name": "Final Round",
+              "type": "final"
+            }
+          ],
           "slug": "competitions/stdio-ctf/2019",
           "status": "unknown"
         },
@@ -82,6 +94,13 @@
               "url": "https://gitlab.com/2600-thailand/stdio/stdio-challenges/stdio-ctf-2022-legacy"
             }
           ],
+          "rounds": [
+            {
+              "id": "stdio-ctf-2022-main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
           "slug": "competitions/stdio-ctf/2022",
           "status": "unknown"
         },
@@ -98,6 +117,13 @@
               "title": "STDiO CTF 2023 legacy (GitLab)",
               "type": "official_repository",
               "url": "https://gitlab.com/2600-thailand/stdio/stdio-challenges/stdio-ctf-2023-legacy"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "stdio-ctf-2023-main",
+              "name": "Main",
+              "type": "other"
             }
           ],
           "slug": "competitions/stdio-ctf/2023",
@@ -123,6 +149,18 @@
               "url": "https://gitlab.com/2600-thailand/stdio/stdio-challenges/stdio-ctf-2024-qualification-legacy"
             }
           ],
+          "rounds": [
+            {
+              "id": "stdio-ctf-2024-qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "id": "stdio-ctf-2024-final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
           "slug": "competitions/stdio-ctf/2024",
           "status": "unknown"
         },
@@ -146,6 +184,13 @@
               "title": "STDiO CTF 2025 legacy (GitLab)",
               "type": "official_repository",
               "url": "https://gitlab.com/2600-thailand/stdio/stdio-challenges/stdio-ctf-2025-legacy"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "stdio-ctf-2025-main",
+              "name": "Main",
+              "type": "other"
             }
           ],
           "slug": "competitions/stdio-ctf/2025",
