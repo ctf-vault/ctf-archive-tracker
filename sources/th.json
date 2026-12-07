@@ -1,6 +1,184 @@
 {
   "country": "TH",
-  "events": [],
+  "events": [
+    {
+      "id": "cyber-hero-nakorn-chiang-rai-ctf",
+      "name": "Cyber Hero Nakorn Chiang Rai CTF",
+      "years": {
+        "2026": {
+          "archived": false,
+          "date_end": "2026-09-12",
+          "date_start": "2026-09-12",
+          "name": "Cyber Hero Nakorn Chiang Rai CTF 2026",
+          "refs": [
+            {
+              "title": "Cyber Hero Nakorn Chiang Rai CTF 2026 (CTF Thailand)",
+              "type": "other",
+              "url": "https://ctf.in.th/challenge/4549/"
+            }
+          ],
+          "slug": "competitions/cyber-hero-nakorn-chiang-rai-ctf/2026",
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "it-reru-cyber-hackathon",
+      "name": "IT RERU Cyber Hackathon",
+      "organizer": "Roi Et Rajabhat University (IT RERU)",
+      "years": {
+        "2026": {
+          "archived": false,
+          "date_end": "2026-07-31",
+          "date_start": "2026-07-30",
+          "name": "IT RERU Cyber Hackathon 2026 #2",
+          "refs": [
+            {
+              "title": "IT RERU Cyber Hackathon 2026 #2 (CTF Thailand)",
+              "type": "other",
+              "url": "https://ctf.in.th/challenge/4533/"
+            }
+          ],
+          "slug": "competitions/it-reru-cyber-hackathon/2026",
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "stdio-ctf",
+      "name": "STDiO CTF",
+      "organizer": "2600 Thailand",
+      "years": {
+        "2019": {
+          "archived": false,
+          "name": "STDiO CTF 2019",
+          "refs": [
+            {
+              "title": "2600 Thailand About (organizer of STDiO CTF Competition)",
+              "type": "organizer_announcement",
+              "url": "https://2600.in.th/about/"
+            },
+            {
+              "title": "STDiO CTF 2019 legacy (GitLab)",
+              "type": "official_repository",
+              "url": "https://gitlab.com/2600-thailand/stdio/stdio-challenges/stdio-ctf-2019-legacy"
+            }
+          ],
+          "slug": "competitions/stdio-ctf/2019",
+          "status": "unknown"
+        },
+        "2022": {
+          "archived": false,
+          "name": "STDiO CTF 2022",
+          "refs": [
+            {
+              "title": "2600 Thailand About (organizer of STDiO CTF Competition)",
+              "type": "organizer_announcement",
+              "url": "https://2600.in.th/about/"
+            },
+            {
+              "title": "STDiO CTF 2022 legacy (GitLab)",
+              "type": "official_repository",
+              "url": "https://gitlab.com/2600-thailand/stdio/stdio-challenges/stdio-ctf-2022-legacy"
+            }
+          ],
+          "slug": "competitions/stdio-ctf/2022",
+          "status": "unknown"
+        },
+        "2023": {
+          "archived": false,
+          "name": "STDiO CTF 2023",
+          "refs": [
+            {
+              "title": "2600 Thailand About (organizer of STDiO CTF Competition)",
+              "type": "organizer_announcement",
+              "url": "https://2600.in.th/about/"
+            },
+            {
+              "title": "STDiO CTF 2023 legacy (GitLab)",
+              "type": "official_repository",
+              "url": "https://gitlab.com/2600-thailand/stdio/stdio-challenges/stdio-ctf-2023-legacy"
+            }
+          ],
+          "slug": "competitions/stdio-ctf/2023",
+          "status": "unknown"
+        },
+        "2024": {
+          "archived": false,
+          "name": "STDiO CTF 2024",
+          "refs": [
+            {
+              "title": "2600 Thailand About (organizer of STDiO CTF Competition)",
+              "type": "organizer_announcement",
+              "url": "https://2600.in.th/about/"
+            },
+            {
+              "title": "STDiO CTF 2024 final legacy (GitLab)",
+              "type": "official_repository",
+              "url": "https://gitlab.com/2600-thailand/stdio/stdio-challenges/stdio-ctf-2024-final-legacy"
+            },
+            {
+              "title": "STDiO CTF 2024 qualification legacy (GitLab)",
+              "type": "official_repository",
+              "url": "https://gitlab.com/2600-thailand/stdio/stdio-challenges/stdio-ctf-2024-qualification-legacy"
+            }
+          ],
+          "slug": "competitions/stdio-ctf/2024",
+          "status": "unknown"
+        },
+        "2025": {
+          "archived": false,
+          "date_end": "2025-11-09",
+          "date_start": "2025-11-08",
+          "name": "STDiO CTF 2025",
+          "refs": [
+            {
+              "title": "2600 Thailand About (organizer of STDiO CTF Competition)",
+              "type": "organizer_announcement",
+              "url": "https://2600.in.th/about/"
+            },
+            {
+              "title": "STDiO CTF 2025 (CTF Thailand)",
+              "type": "other",
+              "url": "https://ctf.in.th/news/4078/"
+            },
+            {
+              "title": "STDiO CTF 2025 legacy (GitLab)",
+              "type": "official_repository",
+              "url": "https://gitlab.com/2600-thailand/stdio/stdio-challenges/stdio-ctf-2025-legacy"
+            }
+          ],
+          "slug": "competitions/stdio-ctf/2025",
+          "status": "unknown"
+        },
+        "2026": {
+          "archived": false,
+          "date_end": "2026-09-06",
+          "date_start": "2026-09-05",
+          "name": "STDiO CTF 2026",
+          "refs": [
+            {
+              "title": "2600 Thailand About (organizer of STDiO CTF Competition)",
+              "type": "organizer_announcement",
+              "url": "https://2600.in.th/about/"
+            },
+            {
+              "title": "STDiO CTF 2026 (CTF Thailand)",
+              "type": "other",
+              "url": "https://ctf.in.th/news/4647/"
+            },
+            {
+              "title": "2600 Thailand STDiO challenges (GitLab group)",
+              "type": "official_repository",
+              "url": "https://gitlab.com/2600-thailand/stdio/stdio-challenges"
+            }
+          ],
+          "slug": "competitions/stdio-ctf/2026",
+          "status": "unknown"
+        }
+      }
+    }
+  ],
   "id": "th",
   "name": "Thailand"
 }
