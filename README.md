@@ -18,15 +18,17 @@ Then open the page. Click any cell in the edition matrix to open that edition's 
 
 ## Feed
 
-The tracker reads one JSON feed from `sources/`. The filename and the feed `id` are the lowercase ISO code. `country` inside the feed is the uppercase ISO code (`ID`, `MY`); the page draws a flag only for that uppercase form.
+The tracker reads one JSON feed from `sources/`. The filename and the feed `id` are the lowercase source code. `country` inside the feed is the uppercase ISO code (`ID`, `MY`), or `GLOBAL` for events that are not organized in one country. The page draws a flag only for a two-letter uppercase code.
 
 - With no `source` query parameter, it loads `sources/id.json` (Indonesia).
-- `?source=my` loads `sources/my.json` when that id is listed in the page.
+- `?source=my` loads `sources/my.json` when that id is listed in `archive-sources.json`.
 - An unknown id falls back to `sources/id.json`.
 
-Indonesia is the only feed with competitions. The other ASEAN members are empty placeholders: Brunei (`bn`), Cambodia (`kh`), Laos (`la`), Malaysia (`my`), Myanmar (`mm`), the Philippines (`ph`), Singapore (`sg`), Thailand (`th`), Timor-Leste (`tl`), and Vietnam (`vn`).
+The source menu groups archives by region: Global, Africa, Americas, Asia, Europe, and Oceania. Indonesia is the only feed with competitions. The other listed sources are empty placeholders.
 
-To update an archive's feed, replace the matching file in `sources/`. When you add a new feed, also add its id to the source list in `index.html`.
+An edition link opens `https://github.com/ctf-vault/<repo>/tree/master/...`. `<repo>` is `{code}-{kebab-case name}` (`id-indonesia`, `ae-united-arab-emirates`), or the code alone when those are the same (`global`).
+
+To update an archive's feed, replace the matching file in `sources/`. When you add a new feed, add its id, name, and region to `archive-sources.json`.
 
 Writeups and winners are shown only when the selected feed includes them.
 
@@ -66,6 +68,7 @@ From an edition modal, **GitHub** opens that edition's directory in the archive 
 ## Development
 
 - `index.html` — the entire application (markup, styles, and logic)
+- `archive-sources.json` — official source ids, names, and regions
 - `sources/<id>.json` — one feed per archive, copied from that archive's `index/feed.json`
 - `.github/workflows/deploy.yml` — deploys this directory to a static host
 - `wrangler.jsonc` — Cloudflare Workers deployment config
