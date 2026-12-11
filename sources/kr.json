@@ -1,6 +1,955 @@
 {
   "country": "KR",
-  "events": [],
+  "events": [
+    {
+      "id": "codegate",
+      "name": "Codegate",
+      "organizer": "CODEGATE",
+      "url": "http://ctf.codegate.org/",
+      "years": {
+        "2018": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 42
+          },
+          "challenge_count": 42,
+          "date_end": "2018-02-04",
+          "date_start": "2018-02-03",
+          "name": "Codegate 2018",
+          "participant_count": 98,
+          "refs": [
+            {
+              "title": "CTFtime event 542",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/542/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Codegate/2018/Quals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 14,
+              "delivery": "online",
+              "division_id": "general",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 14,
+              "delivery": "online",
+              "division_id": "junior",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 14,
+              "delivery": "online",
+              "division_id": "university",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/codegate/2018",
+          "status": "completed"
+        },
+        "2019": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 9
+          },
+          "challenge_count": 9,
+          "date_end": "2019-01-27",
+          "date_start": "2019-01-26",
+          "name": "Codegate 2019",
+          "participant_count": 134,
+          "refs": [
+            {
+              "title": "CTFtime event 719",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/719/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Codegate/2019/Quals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 3,
+              "delivery": "online",
+              "division_id": "general",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 3,
+              "delivery": "online",
+              "division_id": "junior",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 3,
+              "delivery": "online",
+              "division_id": "university",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/codegate/2019",
+          "status": "completed"
+        },
+        "2022": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 12,
+            "pwn": 12,
+            "rev": 9,
+            "web": 12
+          },
+          "challenge_count": 45,
+          "date_end": "2022-02-27",
+          "date_start": "2022-02-26",
+          "name": "Codegate 2022",
+          "participant_count": 65,
+          "refs": [
+            {
+              "title": "CTFtime event 1538",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1538/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Codegate/2022/Quals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 15,
+              "delivery": "online",
+              "division_id": "general",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 15,
+              "delivery": "online",
+              "division_id": "junior",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 15,
+              "delivery": "online",
+              "division_id": "university",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/codegate/2022",
+          "status": "completed"
+        },
+        "2023": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 9,
+            "pwn": 18,
+            "rev": 15,
+            "web": 9
+          },
+          "challenge_count": 51,
+          "date_end": "2023-06-18",
+          "date_start": "2023-06-17",
+          "name": "Codegate 2023",
+          "participant_count": 61,
+          "refs": [
+            {
+              "title": "CTFtime event 2006",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2006/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Codegate/2023/Quals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 17,
+              "delivery": "online",
+              "division_id": "general",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 17,
+              "delivery": "online",
+              "division_id": "junior",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 17,
+              "delivery": "online",
+              "division_id": "university",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/codegate/2023",
+          "status": "completed"
+        },
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "ai": 2,
+            "blockchain": 2,
+            "crypto": 6,
+            "misc": 6,
+            "pwn": 10,
+            "rev": 6,
+            "web": 8
+          },
+          "challenge_count": 40,
+          "date_end": "2024-06-02",
+          "date_start": "2024-06-01",
+          "name": "Codegate 2024",
+          "participant_count": 86,
+          "refs": [
+            {
+              "title": "CTFtime event 2346",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2346/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Codegate/2024/Quals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 20,
+              "delivery": "online",
+              "division_id": "general",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 20,
+              "delivery": "online",
+              "division_id": "junior",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/codegate/2024",
+          "status": "completed"
+        },
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "ai": 4,
+            "crypto": 4,
+            "pwn": 10,
+            "rev": 10,
+            "web": 10
+          },
+          "challenge_count": 38,
+          "date_end": "2025-03-29",
+          "date_start": "2025-03-29",
+          "name": "Codegate 2025",
+          "participant_count": 32,
+          "refs": [
+            {
+              "title": "CTFtime event 2706",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2706/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Codegate/2025/Quals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 19,
+              "delivery": "online",
+              "division_id": "general",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 19,
+              "delivery": "online",
+              "division_id": "junior",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/codegate/2025",
+          "status": "completed"
+        },
+        "2026": {
+          "archived": true,
+          "category_counts": {
+            "blockchain": 2,
+            "crypto": 6,
+            "misc": 2,
+            "pwn": 12,
+            "rev": 10,
+            "web": 10
+          },
+          "challenge_count": 42,
+          "date_end": "2026-03-28",
+          "date_start": "2026-03-28",
+          "name": "Codegate 2026",
+          "participant_count": 116,
+          "refs": [
+            {
+              "title": "CTFtime event 3131",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/3131/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Codegate/2026/Quals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 21,
+              "delivery": "online",
+              "division_id": "general",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 21,
+              "delivery": "online",
+              "division_id": "junior",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/codegate/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "cykor",
+      "name": "CyKor",
+      "organizer": "CyKOR",
+      "url": "https://ctf.cykor.kr/",
+      "years": {
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "blockchain": 2,
+            "crypto": 6,
+            "misc": 2,
+            "pwn": 4,
+            "rev": 5,
+            "web": 5
+          },
+          "challenge_count": 24,
+          "date_end": "2025-12-07",
+          "date_start": "2025-12-06",
+          "name": "CyKor 2025",
+          "participant_count": 37,
+          "refs": [
+            {
+              "title": "CTFtime event 3028",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/3028/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/CyKor/2025"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 24,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/cykor/2025",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "defenit",
+      "name": "Defenit",
+      "organizer": "Defenit",
+      "url": "https://ctf.defenit.kr/",
+      "years": {
+        "2020": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 7
+          },
+          "challenge_count": 7,
+          "date_end": "2020-06-07",
+          "date_start": "2020-06-05",
+          "name": "Defenit 2020",
+          "participant_count": 86,
+          "refs": [
+            {
+              "title": "CTFtime event 1060",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1060/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Defenit/2020"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 7,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/defenit/2020",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "dreamhack",
+      "name": "Dreamhack CTF",
+      "organizer": "Dreamhack",
+      "url": "https://dreamhack.io/ctf/656",
+      "years": {
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 3,
+            "pwn": 5,
+            "rev": 5,
+            "web": 3
+          },
+          "challenge_count": 16,
+          "date_end": "2025-01-25",
+          "date_start": "2025-01-25",
+          "name": "Dreamhack CTF 2025",
+          "refs": [
+            {
+              "title": "CTFtime event 2622",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2622/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Dreamhack/2025"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 16,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/dreamhack/2025",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "dreamhackinvitational",
+      "name": "DreamhackInvitational",
+      "organizer": "Theori",
+      "url": "https://dreamhack.io/",
+      "years": {
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "blockchain": 3,
+            "crypto": 3,
+            "misc": 1,
+            "pwn": 3,
+            "rev": 3,
+            "web": 3
+          },
+          "challenge_count": 16,
+          "date_end": "2024-04-28",
+          "date_start": "2024-04-27",
+          "name": "DreamhackInvitational 2024",
+          "refs": [
+            {
+              "title": "CTFtime event 2308",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2308/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/DreamhackInvitational/2024/Quals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 16,
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/dreamhackinvitational/2024",
+          "status": "completed"
+        },
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 3,
+            "pwn": 3,
+            "rev": 3,
+            "web": 3
+          },
+          "challenge_count": 12,
+          "date_end": "2025-02-09",
+          "date_start": "2025-02-08",
+          "name": "DreamhackInvitational 2025",
+          "refs": [
+            {
+              "title": "CTFtime event 2627",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2627/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/DreamhackInvitational/2025/Quals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 12,
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/dreamhackinvitational/2025",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "escape",
+      "name": "ESCAPE",
+      "organizer": "CYB3R_T3N4CI0US",
+      "url": "https://ctf.t3n4ci0us.kr/",
+      "years": {
+        "2023": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 1,
+            "forensics": 1,
+            "misc": 1,
+            "pwn": 1,
+            "rev": 1
+          },
+          "challenge_count": 5,
+          "date_end": "2023-08-05",
+          "date_start": "2023-08-05",
+          "name": "ESCAPE 2023",
+          "participant_count": 45,
+          "refs": [
+            {
+              "title": "CTFtime event 2022",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2022/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/ESCAPE/2023/Quals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 5,
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/escape/2023",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "hackersplayground",
+      "name": "Hacker's Playground",
+      "organizer": "Samsung Research Security Team",
+      "url": "https://playground.sstf.site/",
+      "years": {
+        "2020": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 3
+          },
+          "challenge_count": 3,
+          "date_end": "2020-08-18",
+          "date_start": "2020-08-18",
+          "name": "Hacker's Playground 2020",
+          "participant_count": 127,
+          "refs": [
+            {
+              "title": "CTFtime event 1107",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1107/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/HackersPlayground/2020"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 3,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/hackersplayground/2020",
+          "status": "completed"
+        },
+        "2021": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 4,
+            "pwn": 6,
+            "rev": 2
+          },
+          "challenge_count": 12,
+          "date_end": "2021-08-17",
+          "date_start": "2021-08-16",
+          "name": "Hacker's Playground 2021",
+          "participant_count": 105,
+          "refs": [
+            {
+              "title": "CTFtime event 1396",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1396/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/HackersPlayground/2021"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 12,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/hackersplayground/2021",
+          "status": "completed"
+        },
+        "2023": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 4,
+            "misc": 3,
+            "pwn": 4,
+            "rev": 5,
+            "web": 5
+          },
+          "challenge_count": 21,
+          "date_end": "2023-08-19",
+          "date_start": "2023-08-19",
+          "name": "Hacker's Playground 2023",
+          "participant_count": 98,
+          "refs": [
+            {
+              "title": "CTFtime event 2047",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2047/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/HackersPlayground/2023"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 21,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/hackersplayground/2023",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "hayyim",
+      "name": "Hayyim",
+      "organizer": "Hayyim Security",
+      "url": "http://ctf.hayyimsecurity.com/",
+      "years": {
+        "2022": {
+          "archived": true,
+          "category_counts": {
+            "pwn": 7,
+            "rev": 7,
+            "web": 7
+          },
+          "challenge_count": 21,
+          "date_end": "2022-02-12",
+          "date_start": "2022-02-12",
+          "name": "Hayyim 2022",
+          "participant_count": 66,
+          "refs": [
+            {
+              "title": "CTFtime event 1553",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1553/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Hayyim/2022"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 21,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/hayyim/2022",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "layer7",
+      "name": "Layer7",
+      "organizer": "Layer7 CTF",
+      "url": "http://ctf.layer7.kr/",
+      "years": {
+        "2019": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 5
+          },
+          "challenge_count": 5,
+          "date_end": "2019-10-07",
+          "date_start": "2019-10-06",
+          "name": "Layer7 2019",
+          "participant_count": 44,
+          "refs": [
+            {
+              "title": "CTFtime event 895",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/895/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Layer7/2019"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 5,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/layer7/2019",
+          "status": "completed"
+        },
+        "2020": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 3
+          },
+          "challenge_count": 3,
+          "date_end": "2020-11-14",
+          "date_start": "2020-11-14",
+          "name": "Layer7 2020",
+          "participant_count": 24,
+          "refs": [
+            {
+              "title": "CTFtime event 1179",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1179/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Layer7/2020"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 3,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/layer7/2020",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "t3n4ci0us",
+      "name": "T3N4CI0US",
+      "organizer": "CYB3R_T3N4CI0US",
+      "url": "https://ctf.h4ck1ng.me/",
+      "years": {
+        "2022": {
+          "archived": true,
+          "category_counts": {
+            "pwn": 1,
+            "rev": 4
+          },
+          "challenge_count": 5,
+          "date_end": "2022-03-25",
+          "date_start": "2022-03-23",
+          "name": "T3N4CI0US 2022",
+          "participant_count": 56,
+          "refs": [
+            {
+              "title": "CTFtime event 1575",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1575/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/T3N4CI0US/2022"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 5,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/t3n4ci0us/2022",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "wacon",
+      "name": "WACON",
+      "organizer": "Super Guesser",
+      "url": "https://global.wacon.world/",
+      "years": {
+        "2023": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 5,
+            "misc": 2,
+            "pwn": 5,
+            "rev": 3,
+            "web": 4
+          },
+          "challenge_count": 19,
+          "date_end": "2023-09-03",
+          "date_start": "2023-09-02",
+          "name": "WACON 2023",
+          "participant_count": 12,
+          "refs": [
+            {
+              "title": "CTFtime event 2076",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2076/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/WACON/2023/Quals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 19,
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/wacon/2023",
+          "status": "completed"
+        }
+      }
+    }
+  ],
   "id": "kr",
   "name": "South Korea"
 }
