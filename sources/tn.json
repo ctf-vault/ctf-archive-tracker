@@ -1,6 +1,476 @@
 {
   "country": "TN",
-  "events": [],
+  "events": [
+    {
+      "id": "fwordctf",
+      "name": "Fword",
+      "organizer": "Fword",
+      "url": "https://ctf.fword.tech/",
+      "years": {
+        "2020": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 6
+          },
+          "challenge_count": 6,
+          "date_end": "2020-08-30",
+          "date_start": "2020-08-29",
+          "name": "Fword 2020",
+          "participant_count": 204,
+          "refs": [
+            {
+              "title": "CTFtime event 1066",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1066/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/FwordCTF/2020"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 6,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/fwordctf/2020",
+          "status": "completed"
+        },
+        "2021": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 6,
+            "pwn": 4,
+            "rev": 4,
+            "web": 5
+          },
+          "challenge_count": 19,
+          "date_end": "2021-08-29",
+          "date_start": "2021-08-27",
+          "name": "Fword 2021",
+          "participant_count": 97,
+          "refs": [
+            {
+              "title": "CTFtime event 1405",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1405/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/FwordCTF/2021"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 19,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/fwordctf/2021",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "hackzonetunisia",
+      "name": "Hack Zone Tunisia",
+      "organizer": "pow270",
+      "url": "https://hackzone.online/",
+      "years": {
+        "2020": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 3
+          },
+          "challenge_count": 3,
+          "date_end": "2020-04-12",
+          "date_start": "2020-04-11",
+          "name": "Hack Zone Tunisia 2020",
+          "participant_count": 85,
+          "refs": [
+            {
+              "title": "CTFtime event 1029",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1029/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/HackZoneTunisia/2020"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 3,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/hackzonetunisia/2020",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "poseidonctf",
+      "name": "Poseidon",
+      "organizer": "from Sousse, with love",
+      "url": "https://ctfd.sousse.love/",
+      "years": {
+        "2020": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 4
+          },
+          "challenge_count": 4,
+          "date_end": "2020-08-09",
+          "date_start": "2020-08-08",
+          "name": "Poseidon 2020",
+          "participant_count": 128,
+          "refs": [
+            {
+              "title": "CTFtime event 1049",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1049/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/PoseidonCTF/2020"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 4,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/poseidonctf/2020",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "securinets",
+      "name": "Securinets",
+      "organizer": "Securinets",
+      "url": "https://ctf.securinets.tn/",
+      "years": {
+        "2019": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 3
+          },
+          "challenge_count": 3,
+          "date_end": "2019-03-24",
+          "date_start": "2019-03-23",
+          "name": "Securinets 2019",
+          "participant_count": 86,
+          "refs": [
+            {
+              "title": "CTFtime event 769",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/769/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Securinets/2019/Quals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 3,
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/securinets/2019",
+          "status": "completed"
+        },
+        "2020": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 6
+          },
+          "challenge_count": 6,
+          "date_end": "2020-03-22",
+          "date_start": "2020-03-21",
+          "name": "Securinets 2020",
+          "participant_count": 107,
+          "refs": [
+            {
+              "title": "CTFtime event 1016",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1016/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Securinets/2020/Quals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 6,
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/securinets/2020",
+          "status": "completed"
+        },
+        "2021": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 5,
+            "pwn": 4,
+            "rev": 3,
+            "web": 3
+          },
+          "challenge_count": 15,
+          "date_end": "2021-03-21",
+          "date_start": "2021-03-20",
+          "name": "Securinets 2021",
+          "participant_count": 64,
+          "refs": [
+            {
+              "title": "CTFtime event 1308",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1308/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Securinets/2021/Quals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 15,
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/securinets/2021",
+          "status": "completed"
+        },
+        "2022": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 5,
+            "pwn": 4,
+            "rev": 3,
+            "web": 2
+          },
+          "challenge_count": 14,
+          "date_end": "2022-04-10",
+          "date_start": "2022-04-09",
+          "name": "Securinets 2022",
+          "participant_count": 43,
+          "refs": [
+            {
+              "title": "CTFtime event 1617",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1617/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Securinets/2022/Quals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 14,
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/securinets/2022",
+          "status": "completed"
+        },
+        "2023": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 5,
+            "misc": 2,
+            "pwn": 5,
+            "rev": 3,
+            "web": 4
+          },
+          "challenge_count": 19,
+          "date_end": "2023-08-06",
+          "date_start": "2023-08-05",
+          "name": "Securinets 2023",
+          "participant_count": 113,
+          "refs": [
+            {
+              "title": "CTFtime event 1874",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1874/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Securinets/2023/Quals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 19,
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/securinets/2023",
+          "status": "completed"
+        },
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "forensics": 1,
+            "misc": 1,
+            "pwn": 3,
+            "rev": 2,
+            "web": 1
+          },
+          "challenge_count": 8,
+          "date_end": "2024-10-13",
+          "date_start": "2024-10-12",
+          "name": "Securinets 2024",
+          "participant_count": 24,
+          "refs": [
+            {
+              "title": "CTFtime event 2520",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2520/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Securinets/2024/Quals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 8,
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/securinets/2024",
+          "status": "completed"
+        },
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 4,
+            "forensics": 3,
+            "misc": 2,
+            "pwn": 6,
+            "rev": 3,
+            "web": 2
+          },
+          "challenge_count": 20,
+          "date_end": "2025-10-05",
+          "date_start": "2025-10-04",
+          "name": "Securinets 2025",
+          "participant_count": 341,
+          "refs": [
+            {
+              "title": "CTFtime event 2884",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2884/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Securinets/2025/Quals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 20,
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/securinets/2025",
+          "status": "completed"
+        },
+        "2026": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 3,
+            "forensics": 2,
+            "hardware": 2,
+            "mobile": 1,
+            "osint": 2,
+            "pwn": 6,
+            "rev": 6,
+            "web": 1
+          },
+          "challenge_count": 23,
+          "date_end": "2026-10-18",
+          "date_start": "2026-10-17",
+          "name": "Securinets 2026",
+          "participant_count": 303,
+          "refs": [
+            {
+              "title": "CTFtime event 3364",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/3364/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Securinets/2026/Quals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 23,
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/securinets/2026",
+          "status": "completed"
+        }
+      }
+    }
+  ],
   "id": "tn",
   "name": "Tunisia"
 }
