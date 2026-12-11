@@ -1,6 +1,173 @@
 {
   "country": "TR",
-  "events": [],
+  "events": [
+    {
+      "id": "3kctf",
+      "name": "3kCTF",
+      "organizer": "the3000",
+      "url": "https://ctf.the3000.org/",
+      "years": {
+        "2020": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 7
+          },
+          "challenge_count": 7,
+          "date_end": "2020-07-25",
+          "date_start": "2020-07-24",
+          "name": "3kCTF 2020",
+          "participant_count": 116,
+          "refs": [
+            {
+              "title": "CTFtime event 1077",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1077/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/3kCTF/2020"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 7,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/3kctf/2020",
+          "status": "completed"
+        },
+        "2021": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 5,
+            "pwn": 8,
+            "rev": 4,
+            "web": 5
+          },
+          "challenge_count": 22,
+          "date_end": "2021-05-16",
+          "date_start": "2021-05-15",
+          "name": "3kCTF 2021",
+          "participant_count": 54,
+          "refs": [
+            {
+              "title": "CTFtime event 1317",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1317/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/3kCTF/2021"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 22,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/3kctf/2021",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "e0f",
+      "name": "E0F",
+      "organizer": "Group 0x1A",
+      "url": "https://ctf.e0f.team/",
+      "years": {
+        "2026": {
+          "archived": true,
+          "category_counts": {
+            "rev": 14
+          },
+          "challenge_count": 14,
+          "date_end": "2026-08-23",
+          "date_start": "2026-08-22",
+          "name": "E0F 2026",
+          "participant_count": 22,
+          "refs": [
+            {
+              "title": "CTFtime event 3400",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/3400/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/E0F/2026"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 14,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/e0f/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "hasblctf",
+      "name": "HASBLCTF",
+      "organizer": "ExploitsFromHeaven1337",
+      "url": "https://www.hasblctf.tech/",
+      "years": {
+        "2026": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 6,
+            "forensics": 5,
+            "pwn": 5,
+            "rev": 4
+          },
+          "challenge_count": 20,
+          "date_end": "2026-05-31",
+          "date_start": "2026-05-29",
+          "name": "HASBLCTF 2026",
+          "participant_count": 2,
+          "refs": [
+            {
+              "title": "CTFtime event 3301",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/3301/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/HASBLCTF/2026"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 20,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/hasblctf/2026",
+          "status": "completed"
+        }
+      }
+    }
+  ],
   "id": "tr",
   "name": "Turkey"
 }
