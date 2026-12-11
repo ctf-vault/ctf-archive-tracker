@@ -1,6 +1,410 @@
 {
   "country": "IL",
-  "events": [],
+  "events": [
+    {
+      "id": "bsidestlv",
+      "name": "BSidesTLV",
+      "organizer": "BSidesTLV",
+      "url": "https://bsidestlv.com/ctf/2023/",
+      "years": {
+        "2020": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 3
+          },
+          "challenge_count": 3,
+          "date_end": "2020-06-30",
+          "date_start": "2020-06-28",
+          "name": "BSidesTLV 2020",
+          "participant_count": 82,
+          "refs": [
+            {
+              "title": "CTFtime event 1078",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1078/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BSidesTLV/2020"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 3,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/bsidestlv/2020",
+          "status": "completed"
+        },
+        "2021": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 1,
+            "pwn": 2,
+            "web": 2
+          },
+          "challenge_count": 5,
+          "date_end": "2021-07-21",
+          "date_start": "2021-07-19",
+          "name": "BSidesTLV 2021",
+          "refs": [
+            {
+              "title": "CTFtime event 1403",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1403/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BSidesTLV/2021"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 5,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/bsidestlv/2021",
+          "status": "completed"
+        },
+        "2022": {
+          "archived": true,
+          "category_counts": {
+            "blockchain": 2,
+            "crypto": 3,
+            "pwn": 3,
+            "rev": 1,
+            "web": 5
+          },
+          "challenge_count": 14,
+          "date_end": "2022-06-29",
+          "date_start": "2022-06-27",
+          "name": "BSidesTLV 2022",
+          "participant_count": 54,
+          "refs": [
+            {
+              "title": "CTFtime event 1680",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1680/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BSidesTLV/2022"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 14,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/bsidestlv/2022",
+          "status": "completed"
+        },
+        "2023": {
+          "archived": true,
+          "category_counts": {
+            "cloud": 1,
+            "crypto": 3,
+            "hardware": 1,
+            "misc": 6,
+            "mobile": 3,
+            "pwn": 5,
+            "rev": 3
+          },
+          "challenge_count": 22,
+          "date_end": "2023-06-28",
+          "date_start": "2023-06-26",
+          "name": "BSidesTLV 2023",
+          "participant_count": 85,
+          "refs": [
+            {
+              "title": "CTFtime event 2008",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2008/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BSidesTLV/2023"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 22,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/bsidestlv/2023",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "cscml",
+      "name": "CSCML",
+      "organizer": "CSCML",
+      "url": "https://cscml.zenysec.com/",
+      "years": {
+        "2020": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 2
+          },
+          "challenge_count": 2,
+          "date_end": "2020-07-03",
+          "date_start": "2020-07-02",
+          "name": "CSCML 2020",
+          "participant_count": 78,
+          "refs": [
+            {
+              "title": "CTFtime event 1071",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1071/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/CSCML/2020"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 2,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/cscml/2020",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "hexionctf",
+      "name": "Hexion",
+      "organizer": "Hexion",
+      "url": "https://ctf.hexionteam.com/",
+      "years": {
+        "2020": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 4
+          },
+          "challenge_count": 4,
+          "date_end": "2020-04-13",
+          "date_start": "2020-04-11",
+          "name": "Hexion 2020",
+          "participant_count": 85,
+          "refs": [
+            {
+              "title": "CTFtime event 1014",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1014/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/HexionCTF/2020"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 4,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/hexionctf/2020",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "ichsa",
+      "name": "ICHSA",
+      "organizer": "ICHSA",
+      "url": "https://ichsa.ctf.today/",
+      "years": {
+        "2021": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 7,
+            "hardware": 3,
+            "pwn": 2,
+            "rev": 2
+          },
+          "challenge_count": 14,
+          "date_end": "2021-06-02",
+          "date_start": "2021-05-31",
+          "name": "ICHSA 2021",
+          "participant_count": 89,
+          "refs": [
+            {
+              "title": "CTFtime event 1359",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1359/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/ICHSA/2021"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 14,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/ichsa/2021",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "ingonyamazk",
+      "name": "IngonyamaZK",
+      "organizer": "Ingonyama",
+      "url": "https://ctf.ingonyama.com/",
+      "years": {
+        "2023": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 2,
+            "web": 1
+          },
+          "challenge_count": 3,
+          "date_end": "2023-05-15",
+          "date_start": "2023-05-12",
+          "name": "IngonyamaZK 2023",
+          "participant_count": 8,
+          "refs": [
+            {
+              "title": "CTFtime event 1996",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1996/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/IngonyamaZK/2023"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 3,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/ingonyamazk/2023",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "kipodafterfree",
+      "name": "KipodAfterFree",
+      "organizer": "KipodAfterFree",
+      "url": "https://ctf.kaf.sh/",
+      "years": {
+        "2019": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 5
+          },
+          "challenge_count": 5,
+          "date_end": "2019-12-25",
+          "date_start": "2019-12-20",
+          "name": "KipodAfterFree 2019",
+          "participant_count": 85,
+          "refs": [
+            {
+              "title": "CTFtime event 945",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/945/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/KipodAfterFree/2019"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 5,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/kipodafterfree/2019",
+          "status": "completed"
+        },
+        "2020": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 3
+          },
+          "challenge_count": 3,
+          "date_end": "2020-11-08",
+          "date_start": "2020-11-06",
+          "name": "KipodAfterFree 2020",
+          "participant_count": 191,
+          "refs": [
+            {
+              "title": "CTFtime event 1133",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1133/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/KipodAfterFree/2020"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 3,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/kipodafterfree/2020",
+          "status": "completed"
+        }
+      }
+    }
+  ],
   "id": "il",
   "name": "Israel"
 }
