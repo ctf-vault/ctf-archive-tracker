@@ -1,6 +1,49 @@
 {
   "country": "PR",
-  "events": [],
+  "events": [
+    {
+      "id": "castorsctf",
+      "name": "castors",
+      "organizer": "Cyber Castors",
+      "url": "https://castorsctf20.ctfd.io/",
+      "years": {
+        "2020": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 5
+          },
+          "challenge_count": 5,
+          "date_end": "2020-05-31",
+          "date_start": "2020-05-29",
+          "name": "castors 2020",
+          "participant_count": 122,
+          "refs": [
+            {
+              "title": "CTFtime event 1063",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1063/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/castorsCTF/2020"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 5,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/castorsctf/2020",
+          "status": "completed"
+        }
+      }
+    }
+  ],
   "id": "pr",
   "name": "Puerto Rico"
 }
