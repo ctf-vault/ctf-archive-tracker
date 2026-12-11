@@ -1,6 +1,231 @@
 {
   "country": "BR",
-  "events": [],
+  "events": [
+    {
+      "id": "fireshell",
+      "name": "FireShell",
+      "organizer": "FireShell",
+      "url": "https://ctf.fireshellsecurity.team/",
+      "years": {
+        "2019": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 4
+          },
+          "challenge_count": 4,
+          "date_end": "2019-01-26",
+          "date_start": "2019-01-25",
+          "name": "FireShell 2019",
+          "participant_count": 206,
+          "refs": [
+            {
+              "title": "CTFtime event 727",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/727/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/FireShell/2019"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 4,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/fireshell/2019",
+          "status": "completed"
+        },
+        "2020": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 3
+          },
+          "challenge_count": 3,
+          "date_end": "2020-03-22",
+          "date_start": "2020-03-21",
+          "name": "FireShell 2020",
+          "participant_count": 130,
+          "refs": [
+            {
+              "title": "CTFtime event 944",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/944/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/FireShell/2020"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 3,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/fireshell/2020",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "pwn2win",
+      "name": "Pwn2Win",
+      "organizer": "Epic Leet Team",
+      "url": "https://pwn2win.party/",
+      "years": {
+        "2018": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 3
+          },
+          "challenge_count": 3,
+          "date_end": "2018-12-02",
+          "date_start": "2018-11-30",
+          "name": "Pwn2Win 2018",
+          "participant_count": 74,
+          "refs": [
+            {
+              "title": "CTFtime event 664",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/664/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Pwn2Win/2018"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 3,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/pwn2win/2018",
+          "status": "completed"
+        },
+        "2019": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 2
+          },
+          "challenge_count": 2,
+          "date_end": "2019-11-10",
+          "date_start": "2019-11-08",
+          "name": "Pwn2Win 2019",
+          "participant_count": 115,
+          "refs": [
+            {
+              "title": "CTFtime event 822",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/822/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Pwn2Win/2019"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 2,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/pwn2win/2019",
+          "status": "completed"
+        },
+        "2020": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 7
+          },
+          "challenge_count": 7,
+          "date_end": "2020-05-31",
+          "date_start": "2020-05-29",
+          "name": "Pwn2Win 2020",
+          "participant_count": 164,
+          "refs": [
+            {
+              "title": "CTFtime event 961",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/961/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Pwn2Win/2020"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 7,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/pwn2win/2020",
+          "status": "completed"
+        },
+        "2021": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 5,
+            "hardware": 2,
+            "pwn": 4,
+            "rev": 2,
+            "web": 3
+          },
+          "challenge_count": 16,
+          "date_end": "2021-05-30",
+          "date_start": "2021-05-28",
+          "name": "Pwn2Win 2021",
+          "participant_count": 185,
+          "refs": [
+            {
+              "title": "CTFtime event 1186",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1186/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Pwn2Win/2021"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 16,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/pwn2win/2021",
+          "status": "completed"
+        }
+      }
+    }
+  ],
   "id": "br",
   "name": "Brazil"
 }
