@@ -1,6 +1,98 @@
 {
   "country": "ES",
-  "events": [],
+  "events": [
+    {
+      "id": "47con",
+      "name": "47CON",
+      "organizer": "SUGUS",
+      "url": "https://sugusuva.es/ctfd/",
+      "years": {
+        "2026": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 1,
+            "misc": 1,
+            "osint": 1,
+            "pwn": 1,
+            "rev": 1,
+            "stego": 1
+          },
+          "challenge_count": 6,
+          "date_end": "2026-04-18",
+          "date_start": "2026-04-17",
+          "name": "47CON 2026",
+          "participant_count": 6,
+          "refs": [
+            {
+              "title": "CTFtime event 3253",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/3253/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/47CON/2026"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 6,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/47con/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "thehackerconclave",
+      "name": "TheHackerConclave",
+      "organizer": "C0nclav3",
+      "url": "https://ctf.thehackerconclave.es/",
+      "years": {
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "misc": 3,
+            "pwn": 3,
+            "web": 3
+          },
+          "challenge_count": 9,
+          "date_end": "2024-11-23",
+          "date_start": "2024-11-23",
+          "name": "TheHackerConclave 2024",
+          "participant_count": 67,
+          "refs": [
+            {
+              "title": "CTFtime event 2575",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2575/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/TheHackerConclave/2024"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 9,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/thehackerconclave/2024",
+          "status": "completed"
+        }
+      }
+    }
+  ],
   "id": "es",
   "name": "Spain"
 }
