@@ -1,6 +1,614 @@
 {
   "country": "SE",
-  "events": [],
+  "events": [
+    {
+      "id": "cratectf",
+      "name": "CrateCTF",
+      "organizer": "Crate-CTF",
+      "url": "https://foi.se/cratectf",
+      "years": {
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 4,
+            "forensics": 4,
+            "misc": 1,
+            "pwn": 3,
+            "rev": 3,
+            "web": 1
+          },
+          "challenge_count": 16,
+          "date_end": "2024-11-16",
+          "date_start": "2024-11-16",
+          "name": "CrateCTF 2024",
+          "participant_count": 46,
+          "refs": [
+            {
+              "title": "CTFtime event 2489",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2489/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/CrateCTF/2024"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 16,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/cratectf/2024",
+          "status": "completed"
+        },
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 3,
+            "forensics": 3,
+            "misc": 4,
+            "pwn": 7,
+            "rev": 3,
+            "web": 1
+          },
+          "challenge_count": 21,
+          "date_end": "2025-11-15",
+          "date_start": "2025-11-15",
+          "name": "CrateCTF 2025",
+          "participant_count": 79,
+          "refs": [
+            {
+              "title": "CTFtime event 2838",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2838/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/CrateCTF/2025"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 21,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/cratectf/2025",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "midnightsun",
+      "name": "MidnightSun",
+      "organizer": "HackingForSoju",
+      "url": "https://play.midnightsunctf.com/",
+      "years": {
+        "2019": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 4
+          },
+          "challenge_count": 4,
+          "date_end": "2019-04-06",
+          "date_start": "2019-04-05",
+          "name": "MidnightSun 2019",
+          "participant_count": 108,
+          "refs": [
+            {
+              "title": "CTFtime event 751",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/751/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/MidnightSun/2019/Quals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 4,
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/midnightsun/2019",
+          "status": "completed"
+        },
+        "2020": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 2
+          },
+          "challenge_count": 2,
+          "date_end": "2020-04-04",
+          "date_start": "2020-04-03",
+          "name": "MidnightSun 2020",
+          "participant_count": 156,
+          "refs": [
+            {
+              "title": "CTFtime event 935",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/935/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/MidnightSun/2020/Quals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 2,
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/midnightsun/2020",
+          "status": "completed"
+        },
+        "2021": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 9,
+            "pwn": 2,
+            "rev": 7,
+            "web": 1
+          },
+          "challenge_count": 19,
+          "date_end": "2021-04-10",
+          "date_start": "2021-04-09",
+          "name": "MidnightSun 2021",
+          "participant_count": 96,
+          "refs": [
+            {
+              "title": "CTFtime event 1139",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1139/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/MidnightSun/2021/Quals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 19,
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/midnightsun/2021",
+          "status": "completed"
+        },
+        "2022": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 4,
+            "pwn": 4,
+            "rev": 3,
+            "web": 1
+          },
+          "challenge_count": 12,
+          "date_end": "2022-04-03",
+          "date_start": "2022-04-02",
+          "name": "MidnightSun 2022",
+          "participant_count": 89,
+          "refs": [
+            {
+              "title": "CTFtime event 1474",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1474/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/MidnightSun/2022/Quals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 12,
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/midnightsun/2022",
+          "status": "completed"
+        },
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 3,
+            "misc": 2,
+            "pwn": 3,
+            "rev": 2,
+            "speed": 2,
+            "web": 1
+          },
+          "challenge_count": 13,
+          "date_end": "2024-04-21",
+          "date_start": "2024-04-20",
+          "name": "MidnightSun 2024",
+          "participant_count": 96,
+          "refs": [
+            {
+              "title": "CTFtime event 2247",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2247/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/MidnightSun/2024/Quals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 13,
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/midnightsun/2024",
+          "status": "completed"
+        },
+        "2026": {
+          "archived": true,
+          "category_counts": {
+            "misc": 6,
+            "pwn": 5,
+            "rev": 2
+          },
+          "challenge_count": 13,
+          "date_end": "2026-05-11",
+          "date_start": "2026-05-10",
+          "name": "MidnightSun 2026",
+          "participant_count": 440,
+          "refs": [
+            {
+              "title": "CTFtime event 2773",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2773/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/MidnightSun/2026/Quals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 13,
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/midnightsun/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "potluck",
+      "name": "Potluck",
+      "organizer": "ZetaTwo",
+      "url": "https://potluckctf.com/",
+      "years": {
+        "2023": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 5,
+            "misc": 3,
+            "pwn": 8,
+            "rev": 3,
+            "web": 2
+          },
+          "challenge_count": 21,
+          "date_end": "2023-12-29",
+          "date_start": "2023-12-28",
+          "name": "Potluck 2023",
+          "participant_count": 198,
+          "refs": [
+            {
+              "title": "CTFtime event 2199",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2199/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Potluck/2023"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 21,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/potluck/2023",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "sec-t",
+      "name": "SEC-T",
+      "organizer": "HackingForSoju",
+      "url": "https://sect.ctf.rocks/",
+      "years": {
+        "2022": {
+          "archived": true,
+          "category_counts": {
+            "rev": 2
+          },
+          "challenge_count": 2,
+          "date_end": "2022-09-16",
+          "date_start": "2022-09-15",
+          "name": "SEC-T 2022",
+          "participant_count": 1,
+          "refs": [
+            {
+              "title": "CTFtime event 1761",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1761/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/SEC-T/2022"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 2,
+              "delivery": "onsite",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/sec-t/2022",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "securityfest",
+      "name": "Security Fest",
+      "organizer": "HackingForSoju",
+      "url": "https://securityfest.ctf.rocks/",
+      "years": {
+        "2018": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 5
+          },
+          "challenge_count": 5,
+          "date_end": "2018-06-01",
+          "date_start": "2018-05-31",
+          "name": "Security Fest 2018",
+          "participant_count": 131,
+          "refs": [
+            {
+              "title": "CTFtime event 622",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/622/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/SecurityFest/2018"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 5,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/securityfest/2018",
+          "status": "completed"
+        },
+        "2022": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 3,
+            "pwn": 4,
+            "rev": 4,
+            "web": 2
+          },
+          "challenge_count": 13,
+          "date_end": "2022-06-03",
+          "date_start": "2022-06-02",
+          "name": "Security Fest 2022",
+          "participant_count": 30,
+          "refs": [
+            {
+              "title": "CTFtime event 1669",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1669/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/SecurityFest/2022"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 13,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/securityfest/2022",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "undutmaning",
+      "name": "Undutmaning",
+      "organizer": "Undutmaning",
+      "url": "https://undutmaning.se/",
+      "years": {
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "forensics": 1,
+            "misc": 2,
+            "pwn": 1,
+            "rev": 5,
+            "web": 1
+          },
+          "challenge_count": 10,
+          "date_end": "2024-03-23",
+          "date_start": "2024-03-23",
+          "name": "Undutmaning 2024",
+          "participant_count": 38,
+          "refs": [
+            {
+              "title": "CTFtime event 2283",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2283/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Undutmaning/2024"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 10,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/undutmaning/2024",
+          "status": "completed"
+        },
+        "2026": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 2,
+            "forensics": 3,
+            "misc": 2,
+            "osint": 2,
+            "programming": 1,
+            "pwn": 2,
+            "rev": 3,
+            "web": 3
+          },
+          "challenge_count": 18,
+          "date_end": "2026-03-21",
+          "date_start": "2026-03-21",
+          "name": "Undutmaning 2026",
+          "participant_count": 98,
+          "refs": [
+            {
+              "title": "CTFtime event 2987",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2987/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Undutmaning/2026"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 18,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/undutmaning/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "watevrctf",
+      "name": "watevr",
+      "organizer": "watevr",
+      "url": "https://ctf.watevr.xyz/",
+      "years": {
+        "2019": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 6
+          },
+          "challenge_count": 6,
+          "date_end": "2019-12-15",
+          "date_start": "2019-12-13",
+          "name": "watevr 2019",
+          "participant_count": 175,
+          "refs": [
+            {
+              "title": "CTFtime event 893",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/893/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/watevrCTF/2019"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 6,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/watevrctf/2019",
+          "status": "completed"
+        }
+      }
+    }
+  ],
   "id": "se",
   "name": "Sweden"
 }
