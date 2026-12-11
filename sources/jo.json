@@ -1,6 +1,356 @@
 {
   "country": "JO",
-  "events": [],
+  "events": [
+    {
+      "id": "0xv01d",
+      "name": "0xV01D",
+      "organizer": "OxV01D",
+      "url": "https://0xv01d-ctf.xyz/",
+      "years": {
+        "2026": {
+          "archived": true,
+          "category_counts": {
+            "ai": 10,
+            "crypto": 5,
+            "forensics": 5,
+            "malware": 6,
+            "misc": 5,
+            "mobile": 5,
+            "osint": 9,
+            "pwn": 3,
+            "rev": 3,
+            "stego": 1,
+            "web": 1
+          },
+          "challenge_count": 53,
+          "date_end": "2026-08-16",
+          "date_start": "2026-08-15",
+          "name": "0xV01D 2026 V2",
+          "participant_count": 45,
+          "refs": [
+            {
+              "title": "CTFtime event 3387",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/3387/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/0xV01D/2026-V2"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 53,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "deadsec",
+      "name": "DeadSec",
+      "organizer": "DeadSec",
+      "url": "https://www.deadsec.xyz/",
+      "years": {
+        "2023": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 7,
+            "pwn": 3,
+            "rev": 7,
+            "web": 1
+          },
+          "challenge_count": 18,
+          "date_end": "2023-05-21",
+          "date_start": "2023-05-19",
+          "name": "DeadSec 2023",
+          "participant_count": 122,
+          "refs": [
+            {
+              "title": "CTFtime event 1962",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1962/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/DeadSec/2023"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 18,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/deadsec/2023",
+          "status": "completed"
+        },
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 6,
+            "misc": 3,
+            "pwn": 4,
+            "rev": 3
+          },
+          "challenge_count": 16,
+          "date_end": "2024-07-28",
+          "date_start": "2024-07-26",
+          "name": "DeadSec 2024",
+          "participant_count": 247,
+          "refs": [
+            {
+              "title": "CTFtime event 2353",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2353/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/DeadSec/2024"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 16,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/deadsec/2024",
+          "status": "completed"
+        },
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 6,
+            "forensics": 4,
+            "misc": 3,
+            "pwn": 4,
+            "rev": 7,
+            "web": 6
+          },
+          "challenge_count": 30,
+          "date_end": "2025-07-27",
+          "date_start": "2025-07-25",
+          "name": "DeadSec 2025",
+          "participant_count": 94,
+          "refs": [
+            {
+              "title": "CTFtime event 2631",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2631/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/DeadSec/2025"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 30,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/deadsec/2025",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "pwnsec",
+      "name": "PwnSec",
+      "organizer": "PwnSec",
+      "url": "https://pwnsec.ctf.ae/",
+      "years": {
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 6,
+            "forensics": 5,
+            "misc": 5,
+            "mobile": 4,
+            "pwn": 5,
+            "rev": 7,
+            "web": 6
+          },
+          "challenge_count": 38,
+          "date_end": "2024-11-16",
+          "date_start": "2024-11-15",
+          "name": "PwnSec 2024",
+          "participant_count": 83,
+          "refs": [
+            {
+              "title": "CTFtime event 2454",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2454/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/PwnSec/2024"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 38,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/pwnsec/2024",
+          "status": "completed"
+        },
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "cloud": 1,
+            "crypto": 6,
+            "forensics": 2,
+            "misc": 5,
+            "mobile": 3,
+            "pwn": 3,
+            "rev": 4,
+            "web": 5
+          },
+          "challenge_count": 29,
+          "date_end": "2025-11-16",
+          "date_start": "2025-11-15",
+          "name": "PwnSec 2025",
+          "participant_count": 127,
+          "refs": [
+            {
+              "title": "CTFtime event 2906",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2906/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/PwnSec/2025"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 29,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/pwnsec/2025",
+          "status": "completed"
+        },
+        "2026": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 7,
+            "misc": 3,
+            "pwn": 6,
+            "rev": 6
+          },
+          "challenge_count": 22,
+          "date_end": "2026-09-13",
+          "date_start": "2026-09-12",
+          "name": "PwnSec 2026",
+          "participant_count": 304,
+          "refs": [
+            {
+              "title": "CTFtime event 3159",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/3159/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/PwnSec/2026"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 22,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/pwnsec/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "qnqsec",
+      "name": "QnQSec",
+      "organizer": "QnQSec",
+      "url": "https://ctf.qnqsec.team/",
+      "years": {
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "blockchain": 2,
+            "crypto": 10,
+            "forensics": 2,
+            "hardware": 2,
+            "misc": 7,
+            "osint": 11,
+            "pwn": 4,
+            "rev": 9,
+            "stego": 2,
+            "web": 10
+          },
+          "challenge_count": 59,
+          "date_end": "2025-10-19",
+          "date_start": "2025-10-16",
+          "name": "QnQSec 2025",
+          "participant_count": 179,
+          "refs": [
+            {
+              "title": "CTFtime event 2826",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2826/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/QnQSec/2025"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 59,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/qnqsec/2025",
+          "status": "completed"
+        }
+      }
+    }
+  ],
   "id": "jo",
   "name": "Jordan"
 }
