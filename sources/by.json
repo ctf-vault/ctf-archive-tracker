@@ -1,6 +1,180 @@
 {
   "country": "BY",
-  "events": [],
+  "events": [
+    {
+      "id": "junior-crypt",
+      "name": "Junior.Crypt",
+      "organizer": "Beavers0",
+      "url": "http://ctf-spcs.mf.grsu.by/",
+      "years": {
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 6,
+            "forensics": 11,
+            "misc": 6,
+            "osint": 8,
+            "programming": 1,
+            "rev": 3,
+            "stego": 9
+          },
+          "challenge_count": 44,
+          "date_end": "2024-07-05",
+          "date_start": "2024-07-03",
+          "name": "Junior.Crypt 2024",
+          "participant_count": 233,
+          "refs": [
+            {
+              "title": "CTFtime event 2259",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2259/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Junior.Crypt/2024"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 44,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/junior-crypt/2024",
+          "status": "completed"
+        },
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 10,
+            "forensics": 4,
+            "misc": 12,
+            "osint": 10,
+            "programming": 5,
+            "pwn": 5,
+            "rev": 8,
+            "stego": 3
+          },
+          "challenge_count": 57,
+          "date_end": "2025-07-03",
+          "date_start": "2025-07-01",
+          "name": "Junior.Crypt 2025",
+          "participant_count": 193,
+          "refs": [
+            {
+              "title": "CTFtime event 2798",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2798/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Junior.Crypt/2025"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 57,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/junior-crypt/2025",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "newyear",
+      "name": "NewYear",
+      "organizer": "Beavers0",
+      "url": "http://ctf-spcs.mf.grsu.by/",
+      "years": {
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "code": 9,
+            "crypto": 11,
+            "forensics": 4,
+            "misc": 13,
+            "stego": 4
+          },
+          "challenge_count": 41,
+          "date_end": "2024-01-14",
+          "date_start": "2023-12-30",
+          "name": "NewYear 2024",
+          "refs": [
+            {
+              "title": "CTFtime event 2218",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2218/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/NewYear/2024"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 41,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/newyear/2024",
+          "status": "completed"
+        },
+        "2026": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 5,
+            "forensics": 3,
+            "osint": 5,
+            "pwn": 2,
+            "rev": 3,
+            "stego": 4
+          },
+          "challenge_count": 22,
+          "date_end": "2026-01-12",
+          "date_start": "2026-01-10",
+          "name": "NewYear 2026",
+          "participant_count": 93,
+          "refs": [
+            {
+              "title": "CTFtime event 3021",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/3021/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/NewYear/2026"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 22,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/newyear/2026",
+          "status": "completed"
+        }
+      }
+    }
+  ],
   "id": "by",
   "name": "Belarus"
 }
