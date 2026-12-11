@@ -1,6 +1,340 @@
 {
   "country": "DK",
-  "events": [],
+  "events": [
+    {
+      "id": "brunnerctf",
+      "name": "BrunnerCTF",
+      "organizer": "SDU",
+      "url": "https://ctf.brunnerne.dk/",
+      "years": {
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "boot2root": 1,
+            "crypto": 11,
+            "forensics": 8,
+            "misc": 12,
+            "mobile": 4,
+            "osint": 4,
+            "pwn": 8,
+            "rev": 11,
+            "stego": 1,
+            "web": 7
+          },
+          "challenge_count": 67,
+          "date_end": "2025-08-24",
+          "date_start": "2025-08-22",
+          "name": "BrunnerCTF 2025",
+          "participant_count": 137,
+          "refs": [
+            {
+              "title": "CTFtime event 2835",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2835/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BrunnerCTF/2025"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 67,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/brunnerctf/2025",
+          "status": "completed"
+        },
+        "2026": {
+          "archived": true,
+          "category_counts": {
+            "boot2root": 4,
+            "crypto": 10,
+            "forensics": 6,
+            "misc": 7,
+            "mobile": 5,
+            "osint": 6,
+            "pwn": 6,
+            "rev": 7,
+            "web": 2
+          },
+          "challenge_count": 53,
+          "date_end": "2026-08-23",
+          "date_start": "2026-08-21",
+          "name": "BrunnerCTF 2026",
+          "participant_count": 302,
+          "refs": [
+            {
+              "title": "CTFtime event 3065",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/3065/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BrunnerCTF/2026"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 53,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/brunnerctf/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "fe-ctf",
+      "name": "FE-CTF",
+      "organizer": "FE-CTF",
+      "url": "https://fe-ctf.dk/",
+      "years": {
+        "2022": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 3,
+            "pwn": 6,
+            "rev": 7
+          },
+          "challenge_count": 16,
+          "date_end": "2022-10-30",
+          "date_start": "2022-10-28",
+          "name": "FE-CTF 2022",
+          "participant_count": 74,
+          "refs": [
+            {
+              "title": "CTFtime event 1776",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1776/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/FE-CTF/2022"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 16,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/fe-ctf/2022",
+          "status": "completed"
+        },
+        "2023": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 5,
+            "misc": 14,
+            "pwn": 7,
+            "rev": 4
+          },
+          "challenge_count": 30,
+          "date_end": "2023-10-29",
+          "date_start": "2023-10-27",
+          "name": "FE-CTF 2023",
+          "participant_count": 68,
+          "refs": [
+            {
+              "title": "CTFtime event 1979",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1979/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/FE-CTF/2023"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 30,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/fe-ctf/2023",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "kalmarctf",
+      "name": "KalmarCTF",
+      "organizer": "kalmarunionen",
+      "url": "https://kalmarc.tf/",
+      "years": {
+        "2023": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 8,
+            "pwn": 6,
+            "rev": 6,
+            "web": 5
+          },
+          "challenge_count": 25,
+          "date_end": "2023-03-05",
+          "date_start": "2023-03-03",
+          "name": "KalmarCTF 2023",
+          "participant_count": 168,
+          "refs": [
+            {
+              "title": "CTFtime event 1878",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1878/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/KalmarCTF/2023"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 25,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/kalmarctf/2023",
+          "status": "completed"
+        },
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 7,
+            "misc": 6,
+            "pwn": 5,
+            "rev": 4,
+            "web": 4
+          },
+          "challenge_count": 26,
+          "date_end": "2024-03-17",
+          "date_start": "2024-03-15",
+          "name": "KalmarCTF 2024",
+          "participant_count": 169,
+          "refs": [
+            {
+              "title": "CTFtime event 2227",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2227/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/KalmarCTF/2024"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 26,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/kalmarctf/2024",
+          "status": "completed"
+        },
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 8,
+            "misc": 7,
+            "pwn": 5,
+            "rev": 7,
+            "web": 8
+          },
+          "challenge_count": 35,
+          "date_end": "2025-03-09",
+          "date_start": "2025-03-07",
+          "name": "KalmarCTF 2025",
+          "participant_count": 159,
+          "refs": [
+            {
+              "title": "CTFtime event 2599",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2599/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/KalmarCTF/2025"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 35,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/kalmarctf/2025",
+          "status": "completed"
+        },
+        "2026": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 7,
+            "misc": 7,
+            "pwn": 6,
+            "rev": 4,
+            "web": 6
+          },
+          "challenge_count": 30,
+          "date_end": "2026-03-29",
+          "date_start": "2026-03-27",
+          "name": "KalmarCTF 2026",
+          "participant_count": 151,
+          "refs": [
+            {
+              "title": "CTFtime event 2983",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2983/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/KalmarCTF/2026"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 30,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/kalmarctf/2026",
+          "status": "completed"
+        }
+      }
+    }
+  ],
   "id": "dk",
   "name": "Denmark"
 }
