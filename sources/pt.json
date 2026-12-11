@@ -1,6 +1,99 @@
 {
   "country": "PT",
-  "events": [],
+  "events": [
+    {
+      "id": "uacws",
+      "name": "UACWS",
+      "organizer": "UAC",
+      "url": "https://cybersecweek.ua.pt/",
+      "years": {
+        "2022": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 10,
+            "pwn": 4,
+            "rev": 2,
+            "web": 4
+          },
+          "challenge_count": 20,
+          "date_end": "2022-05-27",
+          "date_start": "2022-05-23",
+          "name": "UACWS 2022",
+          "refs": [
+            {
+              "title": "CTFtime event 1674",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1674/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/UACWS/2022"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 20,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/uacws/2022",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "upctf",
+      "name": "upCTF",
+      "organizer": "xSTF",
+      "url": "https://ctf.xstf.pt/",
+      "years": {
+        "2026": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 5,
+            "forensics": 2,
+            "misc": 3,
+            "osint": 4,
+            "pwn": 4,
+            "rev": 4,
+            "web": 9
+          },
+          "challenge_count": 31,
+          "date_end": "2026-03-09",
+          "date_start": "2026-03-07",
+          "name": "upCTF 2026",
+          "participant_count": 83,
+          "refs": [
+            {
+              "title": "CTFtime event 3073",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/3073/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/upCTF/2026"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 31,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/upctf/2026",
+          "status": "completed"
+        }
+      }
+    }
+  ],
   "id": "pt",
   "name": "Portugal"
 }
