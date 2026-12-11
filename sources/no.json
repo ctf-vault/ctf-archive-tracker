@@ -1,6 +1,138 @@
 {
   "country": "NO",
-  "events": [],
+  "events": [
+    {
+      "id": "nns",
+      "name": "NNS",
+      "organizer": "Norske Nøkkelsnikere",
+      "url": "https://nnsc.tf/",
+      "years": {
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "blockchain": 6,
+            "crypto": 8,
+            "misc": 14,
+            "osint": 1,
+            "pwn": 6,
+            "rev": 7,
+            "web": 6
+          },
+          "challenge_count": 48,
+          "date_end": "2025-08-31",
+          "date_start": "2025-08-29",
+          "name": "NNS 2025",
+          "participant_count": 65,
+          "refs": [
+            {
+              "title": "CTFtime event 2684",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2684/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/NNS/2025"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 48,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/nns/2025",
+          "status": "completed"
+        },
+        "2026": {
+          "archived": true,
+          "category_counts": {
+            "blockchain": 6,
+            "boot2root": 1,
+            "crypto": 10,
+            "forensics": 1,
+            "misc": 13,
+            "pwn": 10,
+            "rev": 9,
+            "web": 8
+          },
+          "challenge_count": 58,
+          "date_end": "2026-09-06",
+          "date_start": "2026-09-04",
+          "name": "NNS 2026",
+          "participant_count": 301,
+          "refs": [
+            {
+              "title": "CTFtime event 3097",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/3097/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/NNS/2026"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 58,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/nns/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "tghack",
+      "name": "TG:HACK",
+      "organizer": "TG:Hack",
+      "url": "https://tghack.no/",
+      "years": {
+        "2020": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 6
+          },
+          "challenge_count": 6,
+          "date_end": "2020-04-11",
+          "date_start": "2020-04-08",
+          "name": "TG:HACK 2020",
+          "participant_count": 101,
+          "refs": [
+            {
+              "title": "CTFtime event 932",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/932/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/TGHACK/2020"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 6,
+              "delivery": "onsite",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/tghack/2020",
+          "status": "completed"
+        }
+      }
+    }
+  ],
   "id": "no",
   "name": "Norway"
 }
