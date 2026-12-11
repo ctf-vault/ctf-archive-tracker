@@ -1,6 +1,127 @@
 {
   "country": "EC",
-  "events": [],
+  "events": [
+    {
+      "id": "metared",
+      "name": "MetaRed",
+      "organizer": "CSIRT-UTPL",
+      "url": "https://ctf.cert.unlp.edu.ar/",
+      "years": {
+        "2021": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 11,
+            "mobile": 2,
+            "pwn": 8,
+            "rev": 5,
+            "web": 1
+          },
+          "challenge_count": 27,
+          "date_end": "2021-11-05",
+          "date_start": "2021-11-04",
+          "name": "MetaRed 2021",
+          "participant_count": 41,
+          "refs": [
+            {
+              "title": "CTFtime event 1487",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1487/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/MetaRed/2021"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 27,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/metared/2021",
+          "status": "completed"
+        },
+        "2022": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 5
+          },
+          "challenge_count": 5,
+          "date_end": "2022-11-22",
+          "date_start": "2022-11-21",
+          "name": "MetaRed 2022",
+          "participant_count": 51,
+          "refs": [
+            {
+              "title": "CTFtime event 1750",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1750/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/MetaRed/2022"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 5,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/metared/2022",
+          "status": "completed"
+        },
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 7,
+            "forensics": 4,
+            "misc": 4,
+            "osint": 1,
+            "pwn": 1,
+            "rev": 7,
+            "stego": 1
+          },
+          "challenge_count": 25,
+          "date_end": "2024-11-09",
+          "date_start": "2024-11-08",
+          "name": "MetaRed 2024",
+          "participant_count": 30,
+          "refs": [
+            {
+              "title": "CTFtime event 2537",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2537/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/MetaRed/2024"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 25,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/metared/2024",
+          "status": "completed"
+        }
+      }
+    }
+  ],
   "id": "ec",
   "name": "Ecuador"
 }
