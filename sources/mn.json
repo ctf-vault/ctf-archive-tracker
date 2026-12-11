@@ -1,6 +1,101 @@
 {
   "country": "MN",
-  "events": [],
+  "events": [
+    {
+      "id": "haruulzangi",
+      "name": "Haruulzangi",
+      "organizer": "haruulzangi-organizers",
+      "url": "https://2026.haruulzangi.mn/",
+      "years": {
+        "2026": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 3,
+            "forensics": 4,
+            "misc": 2,
+            "pwn": 5,
+            "rev": 4,
+            "web": 2
+          },
+          "challenge_count": 20,
+          "date_end": "2026-08-23",
+          "date_start": "2026-08-22",
+          "name": "Haruulzangi 2026",
+          "participant_count": 60,
+          "refs": [
+            {
+              "title": "CTFtime event 3379",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/3379/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Haruulzangi/2026/Quals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 20,
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/haruulzangi/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "must",
+      "name": "MUST",
+      "organizer": "Computer&Communication Security Club",
+      "url": "https://ctf.ccs-security.club/",
+      "years": {
+        "2023": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 3,
+            "forensics": 4,
+            "misc": 3,
+            "pwn": 4,
+            "rev": 5,
+            "stegano": 2
+          },
+          "challenge_count": 21,
+          "date_end": "2023-11-18",
+          "date_start": "2023-11-18",
+          "name": "MUST 2023",
+          "participant_count": 12,
+          "refs": [
+            {
+              "title": "CTFtime event 2175",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2175/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/MUST/2023/Quals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 21,
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/must/2023",
+          "status": "completed"
+        }
+      }
+    }
+  ],
   "id": "mn",
   "name": "Mongolia"
 }
