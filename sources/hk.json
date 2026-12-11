@@ -1,6 +1,193 @@
 {
   "country": "HK",
-  "events": [],
+  "events": [
+    {
+      "id": "bauhinia",
+      "name": "Bauhinia",
+      "organizer": "Black Bauhinia",
+      "url": "https://ctf.b6a.black/",
+      "years": {
+        "2023": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 6,
+            "misc": 3,
+            "pwn": 5,
+            "rev": 3,
+            "web": 5
+          },
+          "challenge_count": 22,
+          "date_end": "2023-08-21",
+          "date_start": "2023-08-19",
+          "name": "Bauhinia 2023",
+          "participant_count": 69,
+          "refs": [
+            {
+              "title": "CTFtime event 1960",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1960/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Bauhinia/2023"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 22,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/bauhinia/2023",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "gaslightctf",
+      "name": "GaslightCTF",
+      "organizer": "gaslighting",
+      "url": "https://gaslightctf.cooking/",
+      "years": {
+        "2026": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 9,
+            "forensics": 5,
+            "misc": 7,
+            "pwn": 3,
+            "rev": 2,
+            "web": 3
+          },
+          "challenge_count": 29,
+          "date_end": "2026-08-17",
+          "date_start": "2026-08-14",
+          "name": "GaslightCTF 2026",
+          "participant_count": 139,
+          "refs": [
+            {
+              "title": "CTFtime event 3181",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/3181/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/GaslightCTF/2026"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 29,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/gaslightctf/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "hkcert",
+      "name": "HKCERT",
+      "organizer": "Black Bauhinia",
+      "url": "https://platform.ctf.hkcert.org/",
+      "years": {
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 10,
+            "forensics": 2,
+            "misc": 7,
+            "pwn": 10,
+            "rev": 8,
+            "web": 9
+          },
+          "challenge_count": 46,
+          "date_end": "2024-11-10",
+          "date_start": "2024-11-08",
+          "name": "HKCERT 2024",
+          "participant_count": 109,
+          "refs": [
+            {
+              "title": "CTFtime event 2455",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2455/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/HKCERT/2024/Quals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 46,
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/hkcert/2024",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "hkustfirebird",
+      "name": "HKUSTFirebird",
+      "organizer": "HKUSTFirebird",
+      "url": "http://ctf.firebird.sh/",
+      "years": {
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 5,
+            "forensics": 4,
+            "misc": 5,
+            "pwn": 6,
+            "rev": 6,
+            "web": 4
+          },
+          "challenge_count": 30,
+          "date_end": "2024-01-21",
+          "date_start": "2024-01-20",
+          "name": "HKUSTFirebird 2024",
+          "refs": [
+            {
+              "title": "CTFtime event 2225",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2225/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/HKUSTFirebird/2024"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 30,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/hkustfirebird/2024",
+          "status": "completed"
+        }
+      }
+    }
+  ],
   "id": "hk",
   "name": "Hong Kong"
 }
