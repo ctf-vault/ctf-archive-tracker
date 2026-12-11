@@ -1,6 +1,250 @@
 {
   "country": "AT",
-  "events": [],
+  "events": [
+    {
+      "id": "balccon",
+      "name": "BalCCon",
+      "organizer": "WE_0WN_Y0U",
+      "url": "https://pwn.institute/",
+      "years": {
+        "2020": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 5
+          },
+          "challenge_count": 5,
+          "date_end": "2020-09-27",
+          "date_start": "2020-09-25",
+          "name": "BalCCon 2020",
+          "participant_count": 34,
+          "refs": [
+            {
+              "title": "CTFtime event 1100",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1100/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BalCCon/2020"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 5,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/balccon/2020",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "glacierctf",
+      "name": "GlacierCTF",
+      "organizer": "LosFuzzys",
+      "url": "https://glacierctf.com/",
+      "years": {
+        "2022": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 5,
+            "hardware": 1,
+            "pwn": 3,
+            "rev": 2,
+            "web": 3
+          },
+          "challenge_count": 14,
+          "date_end": "2022-11-26",
+          "date_start": "2022-11-25",
+          "name": "GlacierCTF 2022",
+          "participant_count": 95,
+          "refs": [
+            {
+              "title": "CTFtime event 1803",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1803/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/GlacierCTF/2022"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 14,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/glacierctf/2022",
+          "status": "completed"
+        },
+        "2023": {
+          "archived": true,
+          "category_counts": {
+            "blockchain": 4,
+            "crypto": 6,
+            "misc": 4,
+            "pwn": 7,
+            "rev": 4,
+            "web": 3
+          },
+          "challenge_count": 28,
+          "date_end": "2023-11-26",
+          "date_start": "2023-11-24",
+          "name": "GlacierCTF 2023",
+          "participant_count": 236,
+          "refs": [
+            {
+              "title": "CTFtime event 1992",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1992/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/GlacierCTF/2023"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 28,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/glacierctf/2023",
+          "status": "completed"
+        },
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "blockchain": 4,
+            "crypto": 3,
+            "misc": 6,
+            "pwn": 5,
+            "rev": 5,
+            "web": 3
+          },
+          "challenge_count": 26,
+          "date_end": "2024-11-23",
+          "date_start": "2024-11-22",
+          "name": "GlacierCTF 2024",
+          "participant_count": 226,
+          "refs": [
+            {
+              "title": "CTFtime event 2402",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2402/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/GlacierCTF/2024"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 26,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/glacierctf/2024",
+          "status": "completed"
+        },
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 6,
+            "misc": 9,
+            "pwn": 6,
+            "rev": 6,
+            "web": 5
+          },
+          "challenge_count": 32,
+          "date_end": "2025-11-23",
+          "date_start": "2025-11-22",
+          "name": "GlacierCTF 2025",
+          "participant_count": 119,
+          "refs": [
+            {
+              "title": "CTFtime event 2714",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2714/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/GlacierCTF/2025"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 32,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/glacierctf/2025",
+          "status": "completed"
+        },
+        "2026": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 7,
+            "misc": 7,
+            "osint": 2,
+            "pwn": 8,
+            "rev": 3,
+            "web": 3
+          },
+          "challenge_count": 30,
+          "date_end": "2026-11-21",
+          "date_start": "2026-11-20",
+          "name": "GlacierCTF 2026",
+          "participant_count": 247,
+          "refs": [
+            {
+              "title": "CTFtime event 3337",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/3337/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/GlacierCTF/2026"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 30,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/glacierctf/2026",
+          "status": "completed"
+        }
+      }
+    }
+  ],
   "id": "at",
   "name": "Austria"
 }
