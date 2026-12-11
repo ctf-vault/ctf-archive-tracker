@@ -1,6 +1,134 @@
 {
   "country": "EG",
-  "events": [],
+  "events": [
+    {
+      "id": "0xl4ugh",
+      "name": "0xL4ugh",
+      "organizer": "0xL4ugh",
+      "url": "https://0xl4ugh.ctf.ae/",
+      "years": {
+        "2021": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 2
+          },
+          "challenge_count": 2,
+          "date_end": "2021-01-16",
+          "date_start": "2021-01-14",
+          "name": "0xL4ugh 2021",
+          "refs": [
+            {
+              "title": "CTFtime event 1248",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1248/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/0xL4ugh/2021"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 2,
+              "delivery": "onsite",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/0xl4ugh/2021",
+          "status": "completed"
+        },
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 8,
+            "forensics": 3,
+            "hardware": 1,
+            "misc": 7,
+            "mobile": 3,
+            "osint": 5,
+            "pwn": 5,
+            "rev": 9,
+            "web": 5
+          },
+          "challenge_count": 46,
+          "date_end": "2024-12-28",
+          "date_start": "2024-12-27",
+          "name": "0xL4ugh 2024",
+          "participant_count": 160,
+          "refs": [
+            {
+              "title": "CTFtime event 2587",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2587/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/0xL4ugh/2024"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 46,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/0xl4ugh/2024",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "arabsecuritycyberwargames",
+      "name": "ArabSecurityCyberWargames",
+      "organizer": "Arab Security Cyber Wargames",
+      "url": "https://www.ascyberwargames.com/ascwgs2023/",
+      "years": {
+        "2023": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 3,
+            "forensics": 4,
+            "rev": 4
+          },
+          "challenge_count": 11,
+          "date_end": "2023-08-05",
+          "date_start": "2023-08-04",
+          "name": "ArabSecurityCyberWargames 2023",
+          "participant_count": 67,
+          "refs": [
+            {
+              "title": "CTFtime event 2046",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2046/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/ArabSecurityCyberWargames/2023/Quals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 11,
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/arabsecuritycyberwargames/2023",
+          "status": "completed"
+        }
+      }
+    }
+  ],
   "id": "eg",
   "name": "Egypt"
 }
