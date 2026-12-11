@@ -1,6 +1,358 @@
 {
   "country": "GB",
-  "events": [],
+  "events": [
+    {
+      "id": "cyberapocalypse",
+      "name": "CyberApocalypse",
+      "organizer": "Hack The Box",
+      "url": "https://ctf.hackthebox.com/event/details/cyber-apocalypse-ctf-2025-tales-from-eldoria-2107",
+      "years": {
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "ai": 5,
+            "blockchain": 3,
+            "crypto": 6,
+            "forensics": 5,
+            "osint": 5,
+            "programming": 3,
+            "pwn": 7,
+            "rev": 7,
+            "web": 5
+          },
+          "challenge_count": 46,
+          "date_end": "2025-03-26",
+          "date_start": "2025-03-21",
+          "name": "CyberApocalypse 2025",
+          "participant_count": 207,
+          "refs": [
+            {
+              "title": "CTFtime event 2674",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2674/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/CyberApocalypse/2025"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 46,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/cyberapocalypse/2025",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "ractf",
+      "name": "RACTF",
+      "organizer": "RACTF Organisers",
+      "url": "https://ractf.co.uk/",
+      "years": {
+        "2020": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 3
+          },
+          "challenge_count": 3,
+          "date_end": "2020-06-09",
+          "date_start": "2020-06-05",
+          "name": "RACTF 2020",
+          "participant_count": 133,
+          "refs": [
+            {
+              "title": "CTFtime event 1051",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1051/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/RACTF/2020"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 3,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/ractf/2020",
+          "status": "completed"
+        },
+        "2021": {
+          "archived": true,
+          "category_counts": {
+            "pwn": 3,
+            "rev": 5,
+            "web": 3
+          },
+          "challenge_count": 11,
+          "date_end": "2021-08-16",
+          "date_start": "2021-08-13",
+          "name": "RACTF 2021",
+          "participant_count": 144,
+          "refs": [
+            {
+              "title": "CTFtime event 1354",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1354/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/RACTF/2021"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 11,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/ractf/2021",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "ramunchers",
+      "name": "RAMunchers",
+      "organizer": "R0073R5",
+      "url": "https://ctf.ramunchers.com/",
+      "years": {
+        "2026": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 5,
+            "forensics": 2,
+            "misc": 3,
+            "osint": 4,
+            "pwn": 5,
+            "rev": 3
+          },
+          "challenge_count": 22,
+          "date_end": "2026-05-13",
+          "date_start": "2026-05-10",
+          "name": "RAMunchers 2026",
+          "participant_count": 23,
+          "refs": [
+            {
+              "title": "CTFtime event 3283",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/3283/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/RAMunchers/2026"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 22,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/ramunchers/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "rarctf",
+      "name": "RaRCTF",
+      "organizer": "The WINRaRs",
+      "url": "https://ctf.rars.win/",
+      "years": {
+        "2021": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 11,
+            "pwn": 10,
+            "rev": 10,
+            "web": 7
+          },
+          "challenge_count": 38,
+          "date_end": "2021-08-09",
+          "date_start": "2021-08-06",
+          "name": "RaRCTF 2021",
+          "participant_count": 122,
+          "refs": [
+            {
+              "title": "CTFtime event 1342",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1342/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/RaRCTF/2021"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 38,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/rarctf/2021",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "stacksmash",
+      "name": "StackSmash",
+      "organizer": "Hack The Box",
+      "url": "http://ctf.hackthebox.com/",
+      "years": {
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "pwn": 5
+          },
+          "challenge_count": 5,
+          "date_end": "2025-07-27",
+          "date_start": "2025-07-25",
+          "name": "StackSmash 2025",
+          "participant_count": 81,
+          "refs": [
+            {
+              "title": "CTFtime event 2841",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2841/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/StackSmash/2025"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 5,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/stacksmash/2025",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "talldwarfhostinghostingtakeover",
+      "name": "TallDwarfHostingHostingTakeover",
+      "organizer": "TallDwarf Hosting",
+      "url": "https://ctf.talldwarfhosting.com/",
+      "years": {
+        "2026": {
+          "archived": true,
+          "category_counts": {
+            "forensics": 5,
+            "misc": 2,
+            "osint": 2
+          },
+          "challenge_count": 9,
+          "date_end": "2026-08-23",
+          "date_start": "2026-08-22",
+          "name": "TallDwarfHostingHostingTakeover 2026",
+          "participant_count": 17,
+          "refs": [
+            {
+              "title": "CTFtime event 3394",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/3394/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/TallDwarfHostingHostingTakeover/2026"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 9,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/talldwarfhostinghostingtakeover/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "union",
+      "name": "Union",
+      "organizer": "the cr0wn",
+      "url": "https://ctf.cr0wn.uk/",
+      "years": {
+        "2021": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 5,
+            "pwn": 3,
+            "rev": 4,
+            "web": 1
+          },
+          "challenge_count": 13,
+          "date_end": "2021-02-21",
+          "date_start": "2021-02-19",
+          "name": "Union 2021",
+          "participant_count": 124,
+          "refs": [
+            {
+              "title": "CTFtime event 1246",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1246/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Union/2021"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 13,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/union/2021",
+          "status": "completed"
+        }
+      }
+    }
+  ],
   "id": "gb",
   "name": "United Kingdom"
 }
