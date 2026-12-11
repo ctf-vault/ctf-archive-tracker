@@ -1,6 +1,367 @@
 {
   "country": "NL",
-  "events": [],
+  "events": [
+    {
+      "id": "braekerctf",
+      "name": "BraekerCTF",
+      "organizer": "Braeker",
+      "url": "https://github.com/spipm/BraekerCTF_2024_public",
+      "years": {
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 4,
+            "misc": 3,
+            "rev": 6,
+            "web": 3
+          },
+          "challenge_count": 16,
+          "date_end": "2024-02-24",
+          "date_start": "2024-02-23",
+          "name": "BraekerCTF 2024",
+          "participant_count": 226,
+          "refs": [
+            {
+              "title": "CTFtime event 2181",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2181/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BraekerCTF/2024"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 16,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/braekerctf/2024",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "ctrl-space",
+      "name": "Ctrl+Space",
+      "organizer": "ESA",
+      "url": "https://ctrl-space.gg/",
+      "years": {
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 7,
+            "misc": 3,
+            "pwn": 3,
+            "rev": 6,
+            "web": 1
+          },
+          "challenge_count": 20,
+          "date_end": "2025-09-21",
+          "date_start": "2025-09-20",
+          "name": "Ctrl+Space 2025",
+          "participant_count": 56,
+          "refs": [
+            {
+              "title": "CTFtime event 2872",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2872/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Ctrl+Space/2025/Quals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 20,
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/ctrl-space/2025",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "digitaloverdose",
+      "name": "DigitalOverdose",
+      "organizer": "Digital Overdose (Admins)",
+      "url": "https://digitaloverdose.ractf.cloud/",
+      "years": {
+        "2021": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 8,
+            "pwn": 3,
+            "rev": 6
+          },
+          "challenge_count": 17,
+          "date_end": "2021-10-10",
+          "date_start": "2021-10-08",
+          "name": "DigitalOverdose 2021",
+          "participant_count": 50,
+          "refs": [
+            {
+              "title": "CTFtime event 1459",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1459/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/DigitalOverdose/2021"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 17,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/digitaloverdose/2021",
+          "status": "completed"
+        },
+        "2022": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 10,
+            "rev": 3
+          },
+          "challenge_count": 13,
+          "date_end": "2022-05-01",
+          "date_start": "2022-04-29",
+          "name": "DigitalOverdose 2022",
+          "participant_count": 53,
+          "refs": [
+            {
+              "title": "CTFtime event 1623",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1623/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/DigitalOverdose/2022"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 13,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/digitaloverdose/2022",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "ebctf",
+      "name": "EBCTF",
+      "organizer": "Eindbazen",
+      "url": "https://ctf.mch2022.org/",
+      "years": {
+        "2022": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 6,
+            "pwn": 1,
+            "rev": 5,
+            "web": 1
+          },
+          "challenge_count": 13,
+          "date_end": "2022-07-26",
+          "date_start": "2022-07-22",
+          "name": "EBCTF 2022",
+          "participant_count": 18,
+          "refs": [
+            {
+              "title": "CTFtime event 1696",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1696/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/EBCTF/2022"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 13,
+              "delivery": "onsite",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/ebctf/2022",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "tasteless",
+      "name": "Tasteless",
+      "organizer": "Tasteless",
+      "url": "https://ctf.tasteless.eu/",
+      "years": {
+        "2020": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 5
+          },
+          "challenge_count": 5,
+          "date_end": "2020-10-05",
+          "date_start": "2020-10-03",
+          "name": "Tasteless 2020",
+          "participant_count": 153,
+          "refs": [
+            {
+              "title": "CTFtime event 1124",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1124/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Tasteless/2020"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 5,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/tasteless/2020",
+          "status": "completed"
+        },
+        "2021": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 1,
+            "pwn": 2,
+            "rev": 1,
+            "stego": 1
+          },
+          "challenge_count": 5,
+          "date_end": "2021-10-03",
+          "date_start": "2021-10-02",
+          "name": "Tasteless 2021",
+          "participant_count": 129,
+          "refs": [
+            {
+              "title": "CTFtime event 1326",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1326/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Tasteless/2021"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 5,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/tasteless/2021",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "why",
+      "name": "WHY",
+      "organizer": "Eindbazen",
+      "url": "https://ctf.why2025.org/",
+      "years": {
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 2,
+            "forensics": 4,
+            "misc": 5,
+            "network": 4,
+            "onsite": 3,
+            "pwn": 3,
+            "rev": 8,
+            "web": 2
+          },
+          "challenge_count": 31,
+          "date_end": "2025-08-11",
+          "date_start": "2025-03-21",
+          "name": "WHY 2025",
+          "participant_count": 225,
+          "refs": [
+            {
+              "title": "CTFtime event 2679",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2679/"
+            },
+            {
+              "title": "CTFtime event 2680",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2680/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/WHY/2025/Finals"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/WHY/2025/Quals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 3,
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 28,
+              "delivery": "online",
+              "id": "final",
+              "name": "Finals",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/why/2025",
+          "status": "completed"
+        }
+      }
+    }
+  ],
   "id": "nl",
   "name": "Netherlands"
 }
