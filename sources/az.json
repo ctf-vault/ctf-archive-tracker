@@ -1,6 +1,54 @@
 {
   "country": "AZ",
-  "events": [],
+  "events": [
+    {
+      "id": "novruzctf",
+      "name": "NovruzCTF",
+      "organizer": "QarabagTeam",
+      "url": "https://canyouhack.org/",
+      "years": {
+        "2026": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 1,
+            "forensics": 3,
+            "misc": 3,
+            "mobile": 4,
+            "osint": 1,
+            "rev": 5
+          },
+          "challenge_count": 17,
+          "date_end": "2026-03-29",
+          "date_start": "2026-03-28",
+          "name": "NovruzCTF 2026",
+          "participant_count": 44,
+          "refs": [
+            {
+              "title": "CTFtime event 3200",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/3200/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/NovruzCTF/2026"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 17,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/novruzctf/2026",
+          "status": "completed"
+        }
+      }
+    }
+  ],
   "id": "az",
   "name": "Azerbaijan"
 }
