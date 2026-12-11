@@ -1,6 +1,49 @@
 {
   "country": "HU",
-  "events": [],
+  "events": [
+    {
+      "id": "spamandflags",
+      "name": "SpamAndFlags",
+      "organizer": "!SpamAndHex",
+      "url": "https://spamandhex.com/ctf",
+      "years": {
+        "2020": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 7
+          },
+          "challenge_count": 7,
+          "date_end": "2020-05-10",
+          "date_start": "2020-05-08",
+          "name": "SpamAndFlags 2020",
+          "participant_count": 141,
+          "refs": [
+            {
+              "title": "CTFtime event 970",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/970/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/SpamAndFlags/2020/Quals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 7,
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/spamandflags/2020",
+          "status": "completed"
+        }
+      }
+    }
+  ],
   "id": "hu",
   "name": "Hungary"
 }
