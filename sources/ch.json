@@ -1,6 +1,453 @@
 {
   "country": "CH",
-  "events": [],
+  "events": [
+    {
+      "id": "hauntedpumpkin",
+      "name": "HauntedPumpkin",
+      "organizer": "OSINT Switzerland",
+      "url": "https://osintswitzerland.ch/events/haunted-pumpkin-ctf",
+      "years": {
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 11
+          },
+          "challenge_count": 11,
+          "date_end": "2025-11-01",
+          "date_start": "2025-10-31",
+          "name": "HauntedPumpkin 2025",
+          "participant_count": 86,
+          "refs": [
+            {
+              "title": "CTFtime event 2918",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2918/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/HauntedPumpkin/2025"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 11,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/hauntedpumpkin/2025",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "insomnihack",
+      "name": "insomnihack",
+      "organizer": "Insomni'hack Team",
+      "url": "https://teaser.insomnihack.ch/",
+      "years": {
+        "2019": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 2
+          },
+          "challenge_count": 2,
+          "date_end": "2019-01-20",
+          "date_start": "2019-01-19",
+          "name": "insomnihack 2019",
+          "participant_count": 280,
+          "refs": [
+            {
+              "title": "CTFtime event 686",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/686/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/insomnihack/2019/Quals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 2,
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/insomnihack/2019",
+          "status": "completed"
+        },
+        "2022": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 1,
+            "pwn": 2,
+            "rev": 2,
+            "web": 1
+          },
+          "challenge_count": 6,
+          "date_end": "2022-01-30",
+          "date_start": "2022-01-29",
+          "name": "insomnihack 2022",
+          "participant_count": 187,
+          "refs": [
+            {
+              "title": "CTFtime event 1505",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1505/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/insomnihack/2022/Quals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 6,
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/insomnihack/2022",
+          "status": "completed"
+        },
+        "2023": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 2,
+            "hardware": 1,
+            "pwn": 2,
+            "rev": 3,
+            "web": 3
+          },
+          "challenge_count": 11,
+          "date_end": "2023-01-22",
+          "date_start": "2023-01-21",
+          "name": "insomnihack 2023",
+          "participant_count": 85,
+          "refs": [
+            {
+              "title": "CTFtime event 1831",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1831/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/insomnihack/2023/Quals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 11,
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/insomnihack/2023",
+          "status": "completed"
+        },
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "blockchain": 1,
+            "crypto": 1,
+            "misc": 3,
+            "mobile": 1,
+            "pwn": 2,
+            "rev": 3,
+            "web": 1
+          },
+          "challenge_count": 12,
+          "date_end": "2024-01-21",
+          "date_start": "2024-01-20",
+          "name": "insomnihack 2024",
+          "participant_count": 241,
+          "refs": [
+            {
+              "title": "CTFtime event 2139",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2139/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/insomnihack/2024/Quals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 12,
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/insomnihack/2024",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "lakectf",
+      "name": "LakeCTF",
+      "organizer": "polygl0ts",
+      "url": "https://lakectf.epfl.ch/",
+      "years": {
+        "2022": {
+          "archived": true,
+          "category_counts": {
+            "blockchain": 2,
+            "crypto": 5,
+            "pwn": 4,
+            "rev": 5,
+            "web": 2
+          },
+          "challenge_count": 18,
+          "date_end": "2022-09-25",
+          "date_start": "2022-09-24",
+          "name": "LakeCTF 2022",
+          "participant_count": 41,
+          "refs": [
+            {
+              "title": "CTFtime event 1728",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1728/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/LakeCTF/2022"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 18,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/lakectf/2022",
+          "status": "completed"
+        },
+        "2023": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 4,
+            "misc": 3,
+            "pwn": 4,
+            "rev": 4,
+            "web": 3
+          },
+          "challenge_count": 18,
+          "date_end": "2023-11-05",
+          "date_start": "2023-11-04",
+          "name": "LakeCTF 2023",
+          "participant_count": 79,
+          "refs": [
+            {
+              "title": "CTFtime event 2069",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2069/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/LakeCTF/2023/Quals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 18,
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/lakectf/2023",
+          "status": "completed"
+        },
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "blockchain": 2,
+            "crypto": 5,
+            "misc": 2,
+            "mobile": 1,
+            "pwn": 4,
+            "rev": 4,
+            "web": 3
+          },
+          "challenge_count": 21,
+          "date_end": "2024-12-08",
+          "date_start": "2024-12-07",
+          "name": "LakeCTF 2024",
+          "participant_count": 98,
+          "refs": [
+            {
+              "title": "CTFtime event 2502",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2502/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/LakeCTF/2024/Quals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 21,
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/lakectf/2024",
+          "status": "completed"
+        },
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 6,
+            "misc": 4,
+            "pwn": 5,
+            "rev": 4,
+            "web": 2
+          },
+          "challenge_count": 21,
+          "date_end": "2025-11-29",
+          "date_start": "2025-11-28",
+          "name": "LakeCTF 2025",
+          "participant_count": 222,
+          "refs": [
+            {
+              "title": "CTFtime event 2944",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2944/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/LakeCTF/2025/Quals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 21,
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/lakectf/2025",
+          "status": "completed"
+        },
+        "2026": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 4,
+            "pwn": 4,
+            "rev": 4,
+            "web": 2
+          },
+          "challenge_count": 14,
+          "date_end": "2026-11-28",
+          "date_start": "2026-11-27",
+          "name": "LakeCTF 2026",
+          "participant_count": 148,
+          "refs": [
+            {
+              "title": "CTFtime event 3474",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/3474/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/LakeCTF/2026/Quals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 14,
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/lakectf/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "themctf",
+      "name": "THEMCTF",
+      "organizer": "THEM?",
+      "url": "https://ctf.themctf.com/",
+      "years": {
+        "2026": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 10,
+            "forensics": 12,
+            "misc": 12,
+            "osint": 4,
+            "pwn": 8,
+            "rev": 12,
+            "web": 5
+          },
+          "challenge_count": 63,
+          "date_end": "2026-05-31",
+          "date_start": "2026-05-29",
+          "name": "THEMCTF 2026",
+          "participant_count": 284,
+          "refs": [
+            {
+              "title": "CTFtime event 3209",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/3209/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/THEMCTF/2026"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 63,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/themctf/2026",
+          "status": "completed"
+        }
+      }
+    }
+  ],
   "id": "ch",
   "name": "Switzerland"
 }
