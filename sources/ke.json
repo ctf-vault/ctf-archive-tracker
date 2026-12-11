@@ -1,6 +1,58 @@
 {
   "country": "KE",
-  "events": [],
+  "events": [
+    {
+      "id": "p3rf3ctr00t",
+      "name": "P3rf3ctr00t",
+      "organizer": "p3rf3ctr00t_ke",
+      "url": "https://ctf.perfectroot.wiki/",
+      "years": {
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "blockchain": 5,
+            "cloud": 1,
+            "crypto": 2,
+            "forensics": 17,
+            "malware": 2,
+            "misc": 1,
+            "mobile": 4,
+            "pwn": 5,
+            "rev": 2,
+            "web": 2
+          },
+          "challenge_count": 41,
+          "date_end": "2025-12-07",
+          "date_start": "2025-12-05",
+          "name": "P3rf3ctr00t 2025",
+          "participant_count": 70,
+          "refs": [
+            {
+              "title": "CTFtime event 3009",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/3009/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/P3rf3ctr00t/2025"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 41,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/p3rf3ctr00t/2025",
+          "status": "completed"
+        }
+      }
+    }
+  ],
   "id": "ke",
   "name": "Kenya"
 }
