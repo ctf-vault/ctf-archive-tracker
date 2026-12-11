@@ -1,6 +1,2515 @@
 {
   "country": "CN",
-  "events": [],
+  "events": [
+    {
+      "id": "0ctf",
+      "name": "0CTF",
+      "organizer": "0ops",
+      "url": "https://ctf.0ops.sjtu.cn/",
+      "years": {
+        "2017": {
+          "archived": true,
+          "category_counts": {
+            "pwn": 1
+          },
+          "challenge_count": 1,
+          "date_end": "2017-03-20",
+          "date_start": "2017-03-18",
+          "name": "0CTF 2017",
+          "participant_count": 266,
+          "refs": [
+            {
+              "title": "CTFtime event 402",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/402/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/0CTF/2017/Quals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 1,
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/0ctf/2017",
+          "status": "completed"
+        },
+        "2018": {
+          "archived": true,
+          "category_counts": {
+            "pwn": 14
+          },
+          "challenge_count": 14,
+          "date_end": "2018-05-27",
+          "date_start": "2018-03-31",
+          "name": "0CTF 2018",
+          "participant_count": 104,
+          "refs": [
+            {
+              "title": "CTFtime event 557",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/557/"
+            },
+            {
+              "title": "CTFtime event 558",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/558/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/0CTF/2018/Finals"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/0CTF/2018/Quals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 7,
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 7,
+              "delivery": "onsite",
+              "id": "final",
+              "name": "Finals",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/0ctf/2018",
+          "status": "completed"
+        },
+        "2019": {
+          "archived": true,
+          "category_counts": {
+            "pwn": 7
+          },
+          "challenge_count": 7,
+          "date_end": "2019-03-25",
+          "date_start": "2019-03-23",
+          "name": "0CTF 2019",
+          "participant_count": 216,
+          "refs": [
+            {
+              "title": "CTFtime event 736",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/736/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/0CTF/2019/Quals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 7,
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/0ctf/2019",
+          "status": "completed"
+        },
+        "2020": {
+          "archived": true,
+          "category_counts": {
+            "pwn": 11
+          },
+          "challenge_count": 11,
+          "date_end": "2020-06-29",
+          "date_start": "2020-06-27",
+          "name": "0CTF 2020",
+          "participant_count": 184,
+          "refs": [
+            {
+              "title": "CTFtime event 1026",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1026/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/0CTF/2020/Quals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 11,
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/0ctf/2020",
+          "status": "completed"
+        },
+        "2021": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 4,
+            "pwn": 12,
+            "rev": 4,
+            "web": 1
+          },
+          "challenge_count": 21,
+          "date_end": "2021-07-05",
+          "date_start": "2021-07-03",
+          "name": "0CTF 2021",
+          "participant_count": 99,
+          "refs": [
+            {
+              "title": "CTFtime event 1356",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1356/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/0CTF/2021/Quals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 21,
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/0ctf/2021",
+          "status": "completed"
+        },
+        "2022": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 4,
+            "pwn": 4,
+            "rev": 2,
+            "web": 3
+          },
+          "challenge_count": 13,
+          "date_end": "2022-09-19",
+          "date_start": "2022-09-17",
+          "name": "0CTF 2022",
+          "participant_count": 187,
+          "refs": [
+            {
+              "title": "CTFtime event 1717",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1717/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/0CTF/2022"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 13,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/0ctf/2022",
+          "status": "completed"
+        },
+        "2023": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 7,
+            "misc": 5,
+            "pwn": 5,
+            "rev": 8,
+            "web": 2
+          },
+          "challenge_count": 27,
+          "date_end": "2023-12-11",
+          "date_start": "2023-12-09",
+          "name": "0CTF 2023",
+          "participant_count": 206,
+          "refs": [
+            {
+              "title": "CTFtime event 2073",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2073/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/0CTF/2023"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 27,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/0ctf/2023",
+          "status": "completed"
+        },
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 4,
+            "misc": 1,
+            "pwn": 3,
+            "rev": 6,
+            "web": 3
+          },
+          "challenge_count": 17,
+          "date_end": "2024-12-23",
+          "date_start": "2024-12-21",
+          "name": "0CTF 2024",
+          "participant_count": 219,
+          "refs": [
+            {
+              "title": "CTFtime event 2448",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2448/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/0CTF/2024"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 17,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/0ctf/2024",
+          "status": "completed"
+        },
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 6,
+            "misc": 3,
+            "pwn": 5,
+            "rev": 4,
+            "web": 2
+          },
+          "challenge_count": 20,
+          "date_end": "2025-12-22",
+          "date_start": "2025-12-20",
+          "name": "0CTF 2025",
+          "participant_count": 169,
+          "refs": [
+            {
+              "title": "CTFtime event 2997",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2997/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/0CTF/2025"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 20,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/0ctf/2025",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "azureassassinalliance",
+      "name": "AzureAssassinAlliance",
+      "organizer": "欸欸欸",
+      "url": "http://actf2023.xctf.org.cn/",
+      "years": {
+        "2022": {
+          "archived": true,
+          "category_counts": {
+            "blockchain": 3,
+            "crypto": 6,
+            "pwn": 6,
+            "rev": 6,
+            "web": 5
+          },
+          "challenge_count": 26,
+          "date_end": "2022-06-27",
+          "date_start": "2022-06-25",
+          "name": "AzureAssassinAlliance 2022",
+          "participant_count": 33,
+          "refs": [
+            {
+              "title": "CTFtime event 1682",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1682/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/AzureAssassinAlliance/2022"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 26,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/azureassassinalliance/2022",
+          "status": "completed"
+        },
+        "2023": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 6,
+            "misc": 5,
+            "pwn": 5,
+            "rev": 6,
+            "web": 4
+          },
+          "challenge_count": 26,
+          "date_end": "2023-10-30",
+          "date_start": "2023-10-28",
+          "name": "AzureAssassinAlliance 2023",
+          "participant_count": 15,
+          "refs": [
+            {
+              "title": "CTFtime event 2104",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2104/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/AzureAssassinAlliance/2023"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 26,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/azureassassinalliance/2023",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "bctf",
+      "name": "BCTF",
+      "organizer": "blue-lotus",
+      "url": "http://bctf.xctf.org.cn/",
+      "years": {
+        "2018": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 6
+          },
+          "challenge_count": 6,
+          "date_end": "2018-11-28",
+          "date_start": "2018-11-27",
+          "name": "BCTF 2018",
+          "participant_count": 71,
+          "refs": [
+            {
+              "title": "CTFtime event 708",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/708/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BCTF/2018"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 6,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/bctf/2018",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "cryptoverse",
+      "name": "Cryptoverse",
+      "organizer": "Cryptoverse",
+      "url": "https://cryptoversectf.tk/",
+      "years": {
+        "2022": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 8,
+            "rev": 8
+          },
+          "challenge_count": 16,
+          "date_end": "2022-10-23",
+          "date_start": "2022-10-21",
+          "name": "Cryptoverse 2022",
+          "participant_count": 69,
+          "refs": [
+            {
+              "title": "CTFtime event 1735",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1735/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Cryptoverse/2022"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 16,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/cryptoverse/2022",
+          "status": "completed"
+        },
+        "2023": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 9,
+            "pwn": 2,
+            "rev": 6
+          },
+          "challenge_count": 17,
+          "date_end": "2023-05-08",
+          "date_start": "2023-05-06",
+          "name": "Cryptoverse 2023",
+          "participant_count": 92,
+          "refs": [
+            {
+              "title": "CTFtime event 1907",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1907/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Cryptoverse/2023"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 17,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/cryptoverse/2023",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "d3ctf",
+      "name": "D3CTF",
+      "organizer": "D^3CTF Organizers",
+      "url": "https://d3c.tf/",
+      "years": {
+        "2022": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 5,
+            "pwn": 6,
+            "rev": 5,
+            "web": 1
+          },
+          "challenge_count": 17,
+          "date_end": "2022-03-06",
+          "date_start": "2022-03-04",
+          "name": "D3CTF 2022",
+          "participant_count": 85,
+          "refs": [
+            {
+              "title": "CTFtime event 1554",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1554/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/D3CTF/2022"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 17,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/d3ctf/2022",
+          "status": "completed"
+        },
+        "2023": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 4,
+            "pwn": 3,
+            "rev": 6,
+            "web": 5
+          },
+          "challenge_count": 18,
+          "date_end": "2023-04-30",
+          "date_start": "2023-04-28",
+          "name": "D3CTF 2023",
+          "participant_count": 57,
+          "refs": [
+            {
+              "title": "CTFtime event 1885",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1885/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/D3CTF/2023"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 18,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/d3ctf/2023",
+          "status": "completed"
+        },
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 7,
+            "misc": 2,
+            "pwn": 5,
+            "rev": 5,
+            "web": 3
+          },
+          "challenge_count": 22,
+          "date_end": "2024-04-28",
+          "date_start": "2024-04-26",
+          "name": "D3CTF 2024",
+          "participant_count": 83,
+          "refs": [
+            {
+              "title": "CTFtime event 2276",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2276/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/D3CTF/2024"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 22,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/d3ctf/2024",
+          "status": "completed"
+        },
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 3,
+            "misc": 3,
+            "pwn": 4,
+            "rev": 5,
+            "web": 3
+          },
+          "challenge_count": 18,
+          "date_end": "2025-05-31",
+          "date_start": "2025-05-30",
+          "name": "D3CTF 2025",
+          "participant_count": 126,
+          "refs": [
+            {
+              "title": "CTFtime event 2770",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2770/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/D3CTF/2025"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 18,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/d3ctf/2025",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "de1ctf",
+      "name": "De1CTF",
+      "organizer": "De1ta",
+      "url": "https://de1ctf.de1ta.club/",
+      "years": {
+        "2019": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 6
+          },
+          "challenge_count": 6,
+          "date_end": "2019-08-05",
+          "date_start": "2019-08-03",
+          "name": "De1CTF 2019",
+          "participant_count": 91,
+          "refs": [
+            {
+              "title": "CTFtime event 843",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/843/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/De1CTF/2019"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 6,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/de1ctf/2019",
+          "status": "completed"
+        },
+        "2020": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 3
+          },
+          "challenge_count": 3,
+          "date_end": "2020-05-04",
+          "date_start": "2020-05-02",
+          "name": "De1CTF 2020",
+          "participant_count": 144,
+          "refs": [
+            {
+              "title": "CTFtime event 1033",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1033/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/De1CTF/2020"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 3,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/de1ctf/2020",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "gactf",
+      "name": "GACTF",
+      "organizer": "Polaris",
+      "url": "https://gactf2020.xctf.org.cn/",
+      "years": {
+        "2020": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 8
+          },
+          "challenge_count": 8,
+          "date_end": "2020-08-31",
+          "date_start": "2020-08-29",
+          "name": "GACTF 2020",
+          "participant_count": 40,
+          "refs": [
+            {
+              "title": "CTFtime event 1115",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1115/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/GACTF/2020"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 8,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/gactf/2020",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "l3hctf",
+      "name": "L3HCTF",
+      "organizer": "L3H Sec",
+      "url": "https://l3hctf2025.xctf.org.cn/",
+      "years": {
+        "2021": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 2,
+            "pwn": 4,
+            "rev": 6,
+            "web": 1
+          },
+          "challenge_count": 13,
+          "date_end": "2021-11-15",
+          "date_start": "2021-11-13",
+          "name": "L3HCTF 2021",
+          "refs": [
+            {
+              "title": "CTFtime event 1510",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1510/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/L3HCTF/2021"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 13,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/l3hctf/2021",
+          "status": "completed"
+        },
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 4,
+            "misc": 3,
+            "pwn": 4,
+            "rev": 7,
+            "web": 2
+          },
+          "challenge_count": 20,
+          "date_end": "2024-02-05",
+          "date_start": "2024-02-03",
+          "name": "L3HCTF 2024",
+          "participant_count": 63,
+          "refs": [
+            {
+              "title": "CTFtime event 2236",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2236/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/L3HCTF/2024"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 20,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/l3hctf/2024",
+          "status": "completed"
+        },
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 3,
+            "misc": 5,
+            "pwn": 3,
+            "rev": 7,
+            "web": 5
+          },
+          "challenge_count": 23,
+          "date_end": "2025-07-14",
+          "date_start": "2025-07-12",
+          "name": "L3HCTF 2025",
+          "participant_count": 63,
+          "refs": [
+            {
+              "title": "CTFtime event 2823",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2823/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/L3HCTF/2025"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 23,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/l3hctf/2025",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "lilacctf",
+      "name": "LilacCTF",
+      "organizer": "Lilac",
+      "url": "https://lilacctf2026.xctf.org.cn/",
+      "years": {
+        "2026": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 5,
+            "misc": 4,
+            "pwn": 6,
+            "rev": 6
+          },
+          "challenge_count": 21,
+          "date_end": "2026-01-26",
+          "date_start": "2026-01-24",
+          "name": "LilacCTF 2026",
+          "participant_count": 58,
+          "refs": [
+            {
+              "title": "CTFtime event 3071",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/3071/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/LilacCTF/2026"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 21,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/lilacctf/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "n1ctf",
+      "name": "N1CTF",
+      "organizer": "Nu1L",
+      "url": "https://ctf2025.nu1l.com/",
+      "years": {
+        "2018": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 5
+          },
+          "challenge_count": 5,
+          "date_end": "2018-03-12",
+          "date_start": "2018-03-10",
+          "name": "N1CTF 2018",
+          "participant_count": 119,
+          "refs": [
+            {
+              "title": "CTFtime event 584",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/584/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/N1CTF/2018"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 5,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/n1ctf/2018",
+          "status": "completed"
+        },
+        "2019": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 5
+          },
+          "challenge_count": 5,
+          "date_end": "2019-09-08",
+          "date_start": "2019-09-06",
+          "name": "N1CTF 2019",
+          "participant_count": 172,
+          "refs": [
+            {
+              "title": "CTFtime event 768",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/768/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/N1CTF/2019"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 5,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/n1ctf/2019",
+          "status": "completed"
+        },
+        "2020": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 6
+          },
+          "challenge_count": 6,
+          "date_end": "2020-10-19",
+          "date_start": "2020-10-17",
+          "name": "N1CTF 2020",
+          "participant_count": 98,
+          "refs": [
+            {
+              "title": "CTFtime event 1099",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1099/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/N1CTF/2020"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 6,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/n1ctf/2020",
+          "status": "completed"
+        },
+        "2021": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 6,
+            "pwn": 6,
+            "rev": 4,
+            "web": 1
+          },
+          "challenge_count": 17,
+          "date_end": "2021-11-22",
+          "date_start": "2021-11-20",
+          "name": "N1CTF 2021",
+          "participant_count": 128,
+          "refs": [
+            {
+              "title": "CTFtime event 1367",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1367/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/N1CTF/2021"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 17,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/n1ctf/2021",
+          "status": "completed"
+        },
+        "2022": {
+          "archived": true,
+          "category_counts": {
+            "blockchain": 3,
+            "crypto": 3,
+            "pwn": 7,
+            "rev": 5,
+            "web": 4
+          },
+          "challenge_count": 22,
+          "date_end": "2022-11-07",
+          "date_start": "2022-11-05",
+          "name": "N1CTF 2022",
+          "participant_count": 67,
+          "refs": [
+            {
+              "title": "CTFtime event 1759",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1759/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/N1CTF/2022"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 22,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/n1ctf/2022",
+          "status": "completed"
+        },
+        "2023": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 5,
+            "misc": 4,
+            "pwn": 7,
+            "rev": 7,
+            "web": 3
+          },
+          "challenge_count": 26,
+          "date_end": "2023-10-23",
+          "date_start": "2023-10-21",
+          "name": "N1CTF 2023",
+          "participant_count": 83,
+          "refs": [
+            {
+              "title": "CTFtime event 2062",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2062/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/N1CTF/2023"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 26,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/n1ctf/2023",
+          "status": "completed"
+        },
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 4,
+            "misc": 1,
+            "pwn": 4,
+            "rev": 5,
+            "web": 4
+          },
+          "challenge_count": 18,
+          "date_end": "2024-11-10",
+          "date_start": "2024-11-09",
+          "name": "N1CTF 2024",
+          "participant_count": 43,
+          "refs": [
+            {
+              "title": "CTFtime event 2459",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2459/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/N1CTF/2024"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 18,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/n1ctf/2024",
+          "status": "completed"
+        },
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 5,
+            "misc": 2,
+            "pwn": 5,
+            "rev": 3,
+            "web": 3
+          },
+          "challenge_count": 18,
+          "date_end": "2025-11-02",
+          "date_start": "2025-11-01",
+          "name": "N1CTF 2025",
+          "participant_count": 163,
+          "refs": [
+            {
+              "title": "CTFtime event 2795",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2795/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/N1CTF/2025"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 18,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/n1ctf/2025",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "nctf",
+      "name": "NCTF",
+      "organizer": "X1cT34m",
+      "url": "https://nctf.x1ct34m.com/games/2",
+      "years": {
+        "2026": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 4,
+            "misc": 1,
+            "pwn": 3,
+            "rev": 3,
+            "web": 1
+          },
+          "challenge_count": 12,
+          "date_end": "2026-04-05",
+          "date_start": "2026-04-04",
+          "name": "NCTF 2026",
+          "participant_count": 28,
+          "refs": [
+            {
+              "title": "CTFtime event 3206",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/3206/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/NCTF/2026"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 12,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/nctf/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "r3ctf",
+      "name": "R3CTF",
+      "organizer": "r3kapig",
+      "url": "https://ctf2026.r3kapig.com/",
+      "years": {
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "blockchain": 2,
+            "crypto": 6,
+            "forensics": 3,
+            "misc": 5,
+            "pwn": 9,
+            "rev": 4,
+            "web": 4
+          },
+          "challenge_count": 33,
+          "date_end": "2024-06-10",
+          "date_start": "2024-06-08",
+          "name": "R3CTF 2024",
+          "participant_count": 40,
+          "refs": [
+            {
+              "title": "CTFtime event 2273",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2273/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/R3CTF/2024"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 33,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/r3ctf/2024",
+          "status": "completed"
+        },
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "blockchain": 4,
+            "crypto": 6,
+            "forensics": 4,
+            "misc": 10,
+            "pwn": 4,
+            "rev": 5,
+            "web": 4
+          },
+          "challenge_count": 37,
+          "date_end": "2025-07-07",
+          "date_start": "2025-07-05",
+          "name": "R3CTF 2025",
+          "participant_count": 165,
+          "refs": [
+            {
+              "title": "CTFtime event 2731",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2731/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/R3CTF/2025"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 37,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/r3ctf/2025",
+          "status": "completed"
+        },
+        "2026": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 30
+          },
+          "challenge_count": 30,
+          "date_end": "2026-07-06",
+          "date_start": "2026-07-04",
+          "name": "R3CTF 2026",
+          "participant_count": 118,
+          "refs": [
+            {
+              "title": "CTFtime event 3149",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/3149/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/R3CTF/2026"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 30,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/r3ctf/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "rctf",
+      "name": "RCTF",
+      "organizer": "ROIS",
+      "url": "https://rctf2025.xctf.org.cn/",
+      "years": {
+        "2018": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 8
+          },
+          "challenge_count": 8,
+          "date_end": "2018-05-21",
+          "date_start": "2018-05-19",
+          "name": "RCTF 2018",
+          "participant_count": 100,
+          "refs": [
+            {
+              "title": "CTFtime event 624",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/624/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/RCTF/2018"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 8,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/rctf/2018",
+          "status": "completed"
+        },
+        "2019": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 5
+          },
+          "challenge_count": 5,
+          "date_end": "2019-05-20",
+          "date_start": "2019-05-18",
+          "name": "RCTF 2019",
+          "participant_count": 106,
+          "refs": [
+            {
+              "title": "CTFtime event 812",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/812/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/RCTF/2019"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 5,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/rctf/2019",
+          "status": "completed"
+        },
+        "2020": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 6
+          },
+          "challenge_count": 6,
+          "date_end": "2020-06-01",
+          "date_start": "2020-05-30",
+          "name": "RCTF 2020",
+          "participant_count": 78,
+          "refs": [
+            {
+              "title": "CTFtime event 1045",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1045/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/RCTF/2020"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 6,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/rctf/2020",
+          "status": "completed"
+        },
+        "2021": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 2,
+            "pwn": 8,
+            "rev": 5,
+            "web": 5
+          },
+          "challenge_count": 20,
+          "date_end": "2021-09-13",
+          "date_start": "2021-09-11",
+          "name": "RCTF 2021",
+          "participant_count": 57,
+          "refs": [
+            {
+              "title": "CTFtime event 1413",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1413/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/RCTF/2021"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 20,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/rctf/2021",
+          "status": "completed"
+        },
+        "2022": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 7,
+            "pwn": 9,
+            "rev": 7,
+            "web": 3
+          },
+          "challenge_count": 26,
+          "date_end": "2022-12-12",
+          "date_start": "2022-12-10",
+          "name": "RCTF 2022",
+          "participant_count": 42,
+          "refs": [
+            {
+              "title": "CTFtime event 1806",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1806/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/RCTF/2022"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 26,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/rctf/2022",
+          "status": "completed"
+        },
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 7,
+            "misc": 5,
+            "pwn": 6,
+            "rev": 6,
+            "web": 5
+          },
+          "challenge_count": 29,
+          "date_end": "2025-11-17",
+          "date_start": "2025-11-15",
+          "name": "RCTF 2025",
+          "participant_count": 28,
+          "refs": [
+            {
+              "title": "CTFtime event 2992",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2992/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/RCTF/2025"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 29,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/rctf/2025",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "realworld",
+      "name": "Real World",
+      "organizer": "Chaitin Tech",
+      "url": "https://realworldctf.com/",
+      "years": {
+        "2019": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 6
+          },
+          "challenge_count": 6,
+          "date_end": "2019-09-16",
+          "date_start": "2019-09-14",
+          "name": "Real World 2019",
+          "participant_count": 109,
+          "refs": [
+            {
+              "title": "CTFtime event 841",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/841/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/RealWorld/2019/Quals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 6,
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/realworld/2019",
+          "status": "completed"
+        },
+        "2021": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 4
+          },
+          "challenge_count": 4,
+          "date_end": "2021-01-11",
+          "date_start": "2021-01-09",
+          "name": "Real World 2021",
+          "participant_count": 158,
+          "refs": [
+            {
+              "title": "CTFtime event 1198",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1198/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/RealWorld/2021"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 4,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/realworld/2021",
+          "status": "completed"
+        },
+        "2022": {
+          "archived": true,
+          "category_counts": {
+            "pwn": 9,
+            "rev": 1,
+            "web": 2
+          },
+          "challenge_count": 12,
+          "date_end": "2022-01-23",
+          "date_start": "2022-01-21",
+          "name": "Real World 2022",
+          "participant_count": 170,
+          "refs": [
+            {
+              "title": "CTFtime event 1507",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1507/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/RealWorld/2022"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 12,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/realworld/2022",
+          "status": "completed"
+        },
+        "2023": {
+          "archived": true,
+          "category_counts": {
+            "blockchain": 1,
+            "crypto": 1,
+            "pwn": 8,
+            "rev": 1,
+            "web": 3
+          },
+          "challenge_count": 14,
+          "date_end": "2023-01-08",
+          "date_start": "2023-01-06",
+          "name": "Real World 2023",
+          "participant_count": 143,
+          "refs": [
+            {
+              "title": "CTFtime event 1797",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1797/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/RealWorld/2023"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 14,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/realworld/2023",
+          "status": "completed"
+        },
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "blockchain": 1,
+            "crypto": 1,
+            "forensics": 1,
+            "misc": 1,
+            "pwn": 10,
+            "web": 2
+          },
+          "challenge_count": 16,
+          "date_end": "2024-01-28",
+          "date_start": "2024-01-26",
+          "name": "Real World 2024",
+          "participant_count": 274,
+          "refs": [
+            {
+              "title": "CTFtime event 2172",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2172/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/RealWorld/2024"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 16,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/realworld/2024",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "sctf",
+      "name": "SCTF",
+      "organizer": "Syclover",
+      "url": "https://adworld.xctf.org.cn/contest/assess?hash=4124a446-65a9-11ef-a39a-000c297261bb",
+      "years": {
+        "2020": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 3
+          },
+          "challenge_count": 3,
+          "date_end": "2020-07-06",
+          "date_start": "2020-07-04",
+          "name": "SCTF 2020",
+          "participant_count": 40,
+          "refs": [
+            {
+              "title": "CTFtime event 1068",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1068/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/SCTF/2020"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 3,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/sctf/2020",
+          "status": "completed"
+        },
+        "2021": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 3,
+            "pwn": 5,
+            "rev": 5,
+            "web": 4
+          },
+          "challenge_count": 17,
+          "date_end": "2021-12-27",
+          "date_start": "2021-12-25",
+          "name": "SCTF 2021",
+          "participant_count": 36,
+          "refs": [
+            {
+              "title": "CTFtime event 1539",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1539/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/SCTF/2021"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 17,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/sctf/2021",
+          "status": "completed"
+        },
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 4,
+            "misc": 4,
+            "pwn": 6,
+            "rev": 6,
+            "web": 2
+          },
+          "challenge_count": 22,
+          "date_end": "2024-09-30",
+          "date_start": "2024-09-28",
+          "name": "SCTF 2024",
+          "participant_count": 20,
+          "refs": [
+            {
+              "title": "CTFtime event 2483",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2483/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/SCTF/2024"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 22,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/sctf/2024",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "starctf",
+      "name": "*CTF",
+      "organizer": "******",
+      "url": "http://starctf2023.xctf.org.cn/",
+      "years": {
+        "2018": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 11
+          },
+          "challenge_count": 11,
+          "date_end": "2018-04-23",
+          "date_start": "2018-04-21",
+          "name": "*CTF 2018",
+          "participant_count": 20,
+          "refs": [
+            {
+              "title": "CTFtime event 614",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/614/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/StarCTF/2018"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 11,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/starctf/2018",
+          "status": "completed"
+        },
+        "2019": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 115
+          },
+          "challenge_count": 115,
+          "date_end": "2019-04-29",
+          "date_start": "2019-04-27",
+          "name": "*CTF 2019",
+          "participant_count": 62,
+          "refs": [
+            {
+              "title": "CTFtime event 778",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/778/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/StarCTF/2019"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 115,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/starctf/2019",
+          "status": "completed"
+        },
+        "2021": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 1,
+            "pwn": 4,
+            "rev": 6,
+            "web": 3
+          },
+          "challenge_count": 14,
+          "date_end": "2021-01-18",
+          "date_start": "2021-01-16",
+          "name": "*CTF 2021",
+          "participant_count": 76,
+          "refs": [
+            {
+              "title": "CTFtime event 1242",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1242/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/StarCTF/2021"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 14,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/starctf/2021",
+          "status": "completed"
+        },
+        "2022": {
+          "archived": true,
+          "category_counts": {
+            "blockchain": 1,
+            "crypto": 4,
+            "pwn": 4,
+            "rev": 4,
+            "web": 2
+          },
+          "challenge_count": 15,
+          "date_end": "2022-04-17",
+          "date_start": "2022-04-16",
+          "name": "*CTF 2022",
+          "participant_count": 33,
+          "refs": [
+            {
+              "title": "CTFtime event 1609",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1609/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/StarCTF/2022"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 15,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/starctf/2022",
+          "status": "completed"
+        },
+        "2023": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 3,
+            "misc": 5,
+            "pwn": 3,
+            "rev": 5
+          },
+          "challenge_count": 16,
+          "date_end": "2023-07-30",
+          "date_start": "2023-07-29",
+          "name": "*CTF 2023",
+          "refs": [
+            {
+              "title": "CTFtime event 2045",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2045/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/StarCTF/2023"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 16,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/starctf/2023",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "susctf",
+      "name": "SUSCTF",
+      "organizer": "SUS",
+      "url": "https://suctf2025.xctf.org.cn/",
+      "years": {
+        "2022": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 4,
+            "pwn": 5,
+            "rev": 4,
+            "web": 2
+          },
+          "challenge_count": 15,
+          "date_end": "2022-02-28",
+          "date_start": "2022-02-26",
+          "name": "SUSCTF 2022",
+          "participant_count": 67,
+          "refs": [
+            {
+              "title": "CTFtime event 1566",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1566/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/SUSCTF/2022"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 15,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/susctf/2022",
+          "status": "completed"
+        },
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 6,
+            "misc": 10,
+            "pwn": 5,
+            "rev": 7,
+            "web": 4
+          },
+          "challenge_count": 32,
+          "date_end": "2025-01-13",
+          "date_start": "2025-01-11",
+          "name": "SUSCTF 2025",
+          "refs": [
+            {
+              "title": "CTFtime event 2620",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2620/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/SUSCTF/2025"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 32,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/susctf/2025",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "tpctf",
+      "name": "TPCTF",
+      "organizer": "TP-Link",
+      "url": "https://tpctf2025.xctf.org.cn/",
+      "years": {
+        "2023": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 6,
+            "misc": 2,
+            "pwn": 5,
+            "rev": 5,
+            "web": 6
+          },
+          "challenge_count": 24,
+          "date_end": "2023-11-27",
+          "date_start": "2023-11-25",
+          "name": "TPCTF 2023",
+          "participant_count": 24,
+          "refs": [
+            {
+              "title": "CTFtime event 2161",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2161/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/TPCTF/2023"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 24,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/tpctf/2023",
+          "status": "completed"
+        },
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 3,
+            "misc": 3,
+            "pwn": 3,
+            "rev": 7,
+            "web": 7
+          },
+          "challenge_count": 23,
+          "date_end": "2025-03-10",
+          "date_start": "2025-03-08",
+          "name": "TPCTF 2025",
+          "participant_count": 74,
+          "refs": [
+            {
+              "title": "CTFtime event 2645",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2645/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/TPCTF/2025"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 23,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/tpctf/2025",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "wmctf",
+      "name": "WMCTF",
+      "organizer": "W&M",
+      "url": "https://wmctf.wm-team.cn/",
+      "years": {
+        "2020": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 4
+          },
+          "challenge_count": 4,
+          "date_end": "2020-08-03",
+          "date_start": "2020-08-01",
+          "name": "WMCTF 2020",
+          "participant_count": 49,
+          "refs": [
+            {
+              "title": "CTFtime event 1094",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1094/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/WMCTF/2020"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 4,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/wmctf/2020",
+          "status": "completed"
+        },
+        "2023": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 4,
+            "misc": 1,
+            "pwn": 5,
+            "rev": 5,
+            "stego": 2,
+            "web": 2
+          },
+          "challenge_count": 19,
+          "date_end": "2023-08-21",
+          "date_start": "2023-08-19",
+          "name": "WMCTF 2023",
+          "participant_count": 37,
+          "refs": [
+            {
+              "title": "CTFtime event 2061",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2061/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/WMCTF/2023"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 19,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/wmctf/2023",
+          "status": "completed"
+        },
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "blockchain": 1,
+            "crypto": 6,
+            "misc": 2,
+            "pwn": 4,
+            "rev": 3,
+            "web": 5
+          },
+          "challenge_count": 21,
+          "date_end": "2024-09-09",
+          "date_start": "2024-09-07",
+          "name": "WMCTF 2024",
+          "participant_count": 40,
+          "refs": [
+            {
+              "title": "CTFtime event 2457",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2457/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/WMCTF/2024"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 21,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/wmctf/2024",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "xctf-dubhectf",
+      "name": "XCTF-DubheCTF",
+      "organizer": "天枢 Dubhe",
+      "url": "https://dubhectf2024.xctf.org.cn/",
+      "years": {
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 4,
+            "misc": 4,
+            "pwn": 6,
+            "rev": 7,
+            "web": 3
+          },
+          "challenge_count": 24,
+          "date_end": "2024-03-18",
+          "date_start": "2024-03-16",
+          "name": "XCTF-DubheCTF 2024",
+          "refs": [
+            {
+              "title": "CTFtime event 2279",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2279/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/XCTF-DubheCTF/2024"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 24,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/xctf-dubhectf/2024",
+          "status": "completed"
+        }
+      }
+    }
+  ],
   "id": "cn",
   "name": "China"
 }
