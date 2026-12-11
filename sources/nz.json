@@ -1,6 +1,95 @@
 {
   "country": "NZ",
-  "events": [],
+  "events": [
+    {
+      "id": "vuwctf",
+      "name": "VuwCTF",
+      "organizer": "VuwCTF",
+      "url": "https://2026.vuwctf.com/",
+      "years": {
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 2,
+            "forensics": 4,
+            "misc": 2,
+            "osint": 4,
+            "pwn": 5,
+            "rev": 7,
+            "web": 3
+          },
+          "challenge_count": 27,
+          "date_end": "2025-12-07",
+          "date_start": "2025-12-05",
+          "name": "VuwCTF 2025",
+          "participant_count": 42,
+          "refs": [
+            {
+              "title": "CTFtime event 3012",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/3012/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/VuwCTF/2025"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 27,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/vuwctf/2025",
+          "status": "completed"
+        },
+        "2026": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 5,
+            "forensics": 5,
+            "misc": 3,
+            "osint": 6,
+            "pwn": 3,
+            "rev": 6,
+            "web": 3
+          },
+          "challenge_count": 31,
+          "date_end": "2026-08-02",
+          "date_start": "2026-07-31",
+          "name": "VuwCTF 2026",
+          "participant_count": 44,
+          "refs": [
+            {
+              "title": "CTFtime event 3311",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/3311/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/VuwCTF/2026"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 31,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/vuwctf/2026",
+          "status": "completed"
+        }
+      }
+    }
+  ],
   "id": "nz",
   "name": "New Zealand"
 }
