@@ -1726,7 +1726,17 @@
           "status": "completed"
         },
         "2024": {
-          "archived": false,
+          "archived": true,
+          "category_counts": {
+            "blockchain": 5,
+            "crypto": 9,
+            "forensics": 3,
+            "misc": 4,
+            "pwn": 2,
+            "rev": 4,
+            "web": 8
+          },
+          "challenge_count": 35,
           "date_end": "2024-12-28",
           "date_start": "2024-12-28",
           "name": "Wargames.MY 2024",
@@ -1735,6 +1745,15 @@
               "title": "Wargames.MY 2024 site",
               "type": "official_website",
               "url": "https://wargames.my/2024/"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 35,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
             }
           ],
           "slug": "competitions/wargames-my/2024",
