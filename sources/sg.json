@@ -1,6 +1,443 @@
 {
   "country": "SG",
-  "events": [],
+  "events": [
+    {
+      "id": "brainhack-cddc",
+      "name": "BrainHack Cyber Defenders Discovery Camp (CDDC)",
+      "organizer": "Defence Science and Technology Agency (DSTA)",
+      "url": "https://www.dsta.gov.sg/brainhack",
+      "years": {}
+    },
+    {
+      "id": "crossctf",
+      "name": "CrossCTF",
+      "organizer": "NTU OffSec (in collaboration with NUS Greyhats and SMU Whitehats)",
+      "url": "https://crossctf.github.io/",
+      "years": {
+        "2018": {
+          "archived": false,
+          "date_end": "2018-06-17",
+          "date_start": "2018-05-19",
+          "name": "CrossCTF 2018",
+          "refs": [
+            {
+              "title": "CrossCTF 2018",
+              "type": "official_website",
+              "url": "https://crossctf.github.io/"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualifier",
+              "type": "qualification"
+            },
+            {
+              "delivery": "onsite",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/crossctf/2018",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "cyber-league",
+      "name": "Cyber League",
+      "organizer": "N0H4TS / Div0-N0H4TS",
+      "url": "https://cyberleague.co/",
+      "years": {
+        "2026": {
+          "archived": false,
+          "date_end": "2026-10-16",
+          "date_start": "2026-09-19",
+          "name": "Cyber League Season 3",
+          "refs": [
+            {
+              "title": "Cyber League (official site)",
+              "type": "official_website",
+              "url": "https://cyberleague.co/"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "major",
+              "name": "Major",
+              "type": "qualification"
+            },
+            {
+              "delivery": "onsite",
+              "id": "playoff",
+              "name": "Playoff",
+              "type": "semifinal"
+            },
+            {
+              "delivery": "onsite",
+              "id": "grand-finals",
+              "name": "Grand Finals",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/cyber-league/2026",
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "grey-cat-the-flag",
+      "name": "Grey Cat The Flag",
+      "organizer": "NUS Greyhats",
+      "url": "https://ctf.nusgreyhats.org",
+      "years": {
+        "2022": {
+          "archived": false,
+          "name": "Grey Cat The Flag 2022",
+          "refs": [
+            {
+              "title": "Grey Cat The Flag (past winners list includes 2022)",
+              "type": "official_website",
+              "url": "https://ctf.nusgreyhats.org/"
+            }
+          ],
+          "slug": "competitions/grey-cat-the-flag/2022",
+          "status": "completed"
+        },
+        "2023": {
+          "archived": false,
+          "name": "Grey Cat The Flag 2023",
+          "refs": [
+            {
+              "title": "Grey Cat The Flag (past winners list includes 2023)",
+              "type": "official_website",
+              "url": "https://ctf.nusgreyhats.org/"
+            }
+          ],
+          "slug": "competitions/grey-cat-the-flag/2023",
+          "status": "completed"
+        },
+        "2024": {
+          "archived": false,
+          "name": "Grey Cat The Flag 2024",
+          "refs": [
+            {
+              "title": "Grey Cat The Flag (past winners list includes 2024)",
+              "type": "official_website",
+              "url": "https://ctf.nusgreyhats.org/"
+            }
+          ],
+          "slug": "competitions/grey-cat-the-flag/2024",
+          "status": "completed"
+        },
+        "2025": {
+          "archived": false,
+          "name": "Grey Cat The Flag 2025",
+          "refs": [
+            {
+              "title": "Grey Cat The Flag (past winners list includes 2025)",
+              "type": "official_website",
+              "url": "https://ctf.nusgreyhats.org/"
+            }
+          ],
+          "slug": "competitions/grey-cat-the-flag/2025",
+          "status": "completed"
+        },
+        "2026": {
+          "archived": false,
+          "date_end": "2026-06-28",
+          "date_start": "2026-05-30",
+          "name": "Grey Cat The Flag 2026",
+          "refs": [
+            {
+              "title": "Grey Cat The Flag",
+              "type": "official_website",
+              "url": "https://ctf.nusgreyhats.org/"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "qualifiers",
+              "name": "Qualifiers",
+              "type": "qualification"
+            },
+            {
+              "delivery": "onsite",
+              "id": "finals",
+              "name": "Finals",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/grey-cat-the-flag/2026",
+          "status": "planned"
+        }
+      }
+    },
+    {
+      "id": "lag-and-crash",
+      "name": "Lag and Crash",
+      "url": "https://lagncra.sh/",
+      "years": {}
+    },
+    {
+      "id": "seetf",
+      "name": "SEETF",
+      "organizer": "Social Engineering Experts",
+      "url": "https://seetf.sg/",
+      "years": {
+        "2022": {
+          "archived": false,
+          "date_end": "2022-06-05",
+          "date_start": "2022-06-03",
+          "name": "SEETF 2022",
+          "refs": [
+            {
+              "title": "SEETF 2022 (CTFtime)",
+              "type": "other",
+              "url": "https://ctftime.org/event/1543"
+            },
+            {
+              "title": "SEETF 2022 Public Repository",
+              "type": "official_repository",
+              "url": "https://github.com/Social-Engineering-Experts/SEETF-2022-Public"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/seetf/2022",
+          "status": "completed"
+        },
+        "2023": {
+          "archived": false,
+          "date_end": "2023-06-12",
+          "date_start": "2023-06-10",
+          "name": "SEETF 2023",
+          "refs": [
+            {
+              "title": "SEETF 2023 (CTFtime)",
+              "type": "other",
+              "url": "https://ctftime.org/event/1828"
+            },
+            {
+              "title": "SEETF 2023 Public Repository",
+              "type": "official_repository",
+              "url": "https://github.com/Social-Engineering-Experts/SEETF-2023-Public"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/seetf/2023",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "stack-the-flags",
+      "name": "STACK the Flags",
+      "organizer": "GovTech Cyber Security Group",
+      "url": "https://ctf.tech.gov.sg",
+      "years": {
+        "2020": {
+          "archived": false,
+          "name": "STACK the Flags 2020",
+          "refs": [
+            {
+              "title": "STACK the Flags 2020 (GovTech Developer Portal)",
+              "type": "official_website",
+              "url": "https://developer.tech.gov.sg/communities/events/conferences/stack-the-flags-2020/overview.html"
+            },
+            {
+              "title": "GovTech TechNews: Over 1,400 registered for GovTech’s first ever STACK the Flags cybersecurity competition",
+              "type": "organizer_announcement",
+              "url": "https://www.tech.gov.sg/technews/capture-the-flag-competition"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "main",
+              "name": "Main CTF",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/stack-the-flags/2020",
+          "status": "completed"
+        },
+        "2022": {
+          "archived": false,
+          "date_end": "2022-12-04",
+          "date_start": "2022-12-02",
+          "name": "STACK the Flags 2022",
+          "refs": [
+            {
+              "title": "STACK The Flags 2022 Open (CTFtime)",
+              "type": "other",
+              "url": "https://ctftime.org/event/1802"
+            },
+            {
+              "title": "GovTech TechNews: Jaga the STACK – GovTech’s cybersecurity competition is back and bigger than ever!",
+              "type": "organizer_announcement",
+              "url": "https://www.tech.gov.sg/technews/jaga-the-stack"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "main",
+              "name": "Main CTF",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/stack-the-flags/2022",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "standcon-ctf",
+      "name": "STANDCON CTF",
+      "organizer": "N0H4TS / Div0-N0H4TS",
+      "url": "https://standcon.n0h4ts.com/",
+      "years": {
+        "2022": {
+          "archived": false,
+          "date_end": "2022-06-19",
+          "date_start": "2022-06-18",
+          "name": "STANDCON CTF 2022",
+          "refs": [
+            {
+              "title": "STANDCON CTF 2022 (CTFtime)",
+              "type": "other",
+              "url": "https://ctftime.org/event/1654"
+            },
+            {
+              "title": "STANDCON (official site)",
+              "type": "official_website",
+              "url": "https://standcon.n0h4ts.com/"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/standcon-ctf/2022",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "tisc",
+      "name": "TISC",
+      "organizer": "Centre for Strategic Infocomm Technologies (CSIT)",
+      "url": "https://www.csit.gov.sg/events/tisc",
+      "years": {
+        "2024": {
+          "archived": false,
+          "date_end": "2024-09-29",
+          "date_start": "2024-09-13",
+          "name": "TISC 2024",
+          "refs": [
+            {
+              "title": "TISC - CSIT",
+              "type": "official_website",
+              "url": "https://www.csit.gov.sg/events/tisc"
+            },
+            {
+              "title": "TISC 2024 - CSIT",
+              "type": "official_website",
+              "url": "https://www.csit.gov.sg/events/tisc/tisc-2024"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "main",
+              "name": "Main Challenge",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/tisc/2024",
+          "status": "completed"
+        },
+        "2025": {
+          "archived": false,
+          "date_end": "2025-09-28",
+          "date_start": "2025-09-12",
+          "name": "TISC 2025",
+          "refs": [
+            {
+              "title": "TISC - CSIT",
+              "type": "official_website",
+              "url": "https://www.csit.gov.sg/events/tisc"
+            },
+            {
+              "title": "TISC 2025 - CSIT",
+              "type": "official_website",
+              "url": "https://www.csit.gov.sg/events/tisc/tisc-2025"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "main",
+              "name": "Main Challenge",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/tisc/2025",
+          "status": "completed"
+        },
+        "2026": {
+          "archived": false,
+          "date_end": "2026-09-20",
+          "date_start": "2026-09-11",
+          "name": "TISC 2026",
+          "refs": [
+            {
+              "title": "TISC - CSIT",
+              "type": "official_website",
+              "url": "https://www.csit.gov.sg/events/tisc"
+            },
+            {
+              "title": "TISC 2026 - CSIT",
+              "type": "official_website",
+              "url": "https://www.csit.gov.sg/events/tisc/tisc-2026"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "main",
+              "name": "Main Challenge",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/tisc/2026",
+          "status": "planned"
+        }
+      }
+    }
+  ],
   "id": "sg",
   "name": "Singapore"
 }
