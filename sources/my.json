@@ -203,6 +203,41 @@
       }
     },
     {
+      "id": "berambeh-ctf",
+      "name": "BERAMBEH CTF",
+      "organizer": "rawSEC",
+      "years": {
+        "2024": {
+          "archived": false,
+          "date_end": "2024-10-30",
+          "date_start": "2024-10-30",
+          "name": "BERAMBEH CTF 2024",
+          "refs": [
+            {
+              "title": "Curtin Malaysia report on BERAMBEH CTF 2024",
+              "type": "other",
+              "url": "https://news.curtin.edu.my/news/curtin-malaysia-cybersecurity-students-dominate-berambeh-capture-the-flag-ctf-2024/"
+            },
+            {
+              "title": "rawSEC BERAMBEH CTF 2024 registration announcement",
+              "type": "organizer_announcement",
+              "url": "https://www.linkedin.com/posts/rawsec-my_berambeh-ctf-registration-is-now-open-activity-7247826032639049728-j0SI"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "onsite",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/berambeh-ctf/2024",
+          "status": "completed"
+        }
+      }
+    },
+    {
       "id": "curtin-malaysia-ctf",
       "name": "Curtin Malaysia CTF Hackathon",
       "organizer": "Curtin University Malaysia, Department of Electrical and Computer Engineering",
@@ -356,6 +391,36 @@
             }
           ],
           "slug": "competitions/cyberhunt/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "cybernexus-ctf",
+      "name": "CyberNexus CTF",
+      "organizer": "CyberNexus (CYNX)",
+      "years": {
+        "2025": {
+          "archived": false,
+          "date_end": "2025-08-28",
+          "date_start": "2025-08-28",
+          "name": "CyberNexus CTF 2025",
+          "refs": [
+            {
+              "title": "APU report on the CyberNexus CTF 2025",
+              "type": "other",
+              "url": "https://apu.edu.my/news/apu-cybersecurity-students-power-innovative-ctf-competition-through-cybernexus"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "hybrid",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/cybernexus-ctf/2025",
           "status": "completed"
         }
       }
@@ -1162,6 +1227,38 @@
       }
     },
     {
+      "id": "malaysia-day-ctf",
+      "name": "Malaysia Day Capture the Flag Cybersecurity Competition",
+      "organizer": "First Experts Sdn Bhd",
+      "years": {
+        "2025": {
+          "archived": false,
+          "name": "Malaysia Day 2025 Capture the Flag Cybersecurity Competition",
+          "refs": [
+            {
+              "title": "First Experts CTF programme page",
+              "type": "organizer_announcement",
+              "url": "https://firstexperts.net/capture-the-flag/"
+            },
+            {
+              "title": "First Experts special projects (2025 CTF prize-giving)",
+              "type": "organizer_announcement",
+              "url": "https://firstexperts.net/special-projects/"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/malaysia-day-ctf/2025",
+          "status": "completed"
+        }
+      }
+    },
+    {
       "id": "mncc-infosec",
       "name": "INFOSEC",
       "organizer": "Malaysian National Computer Confederation (MNCC)",
@@ -1184,6 +1281,59 @@
             }
           ],
           "slug": "competitions/mncc-infosec/2002",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "neraca-ctf",
+      "name": "NERaCA CTF",
+      "organizer": "rawSEC",
+      "years": {
+        "2023": {
+          "archived": false,
+          "date_end": "2023-06-11",
+          "date_start": "2023-06-11",
+          "name": "NERaCA 2023",
+          "refs": [
+            {
+              "title": "rawSEC NERaCA 2023 announcement (UUM, 11 June 2023)",
+              "type": "organizer_announcement",
+              "url": "https://www.facebook.com/rawsec.my/videos/to-all-northern-cybersecurity-people-see-you-there-soonnorthern-region-rawsec-cy/794606202380593/"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "onsite",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/neraca-ctf/2023",
+          "status": "completed"
+        },
+        "2025": {
+          "archived": false,
+          "date_end": "2025-11-02",
+          "date_start": "2025-11-02",
+          "name": "NERaCA 3.0 CTF Competition x CYRES USM",
+          "refs": [
+            {
+              "title": "UUM Today report on NERaCA 3.0 at USM",
+              "type": "other",
+              "url": "https://uumtoday.com/education/team-shawarma-army-triumphs-at-neraca-3-0-ctf-competition-x-cyres-usm/"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "onsite",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/neraca-ctf/2025",
           "status": "completed"
         }
       }
@@ -1247,6 +1397,94 @@
             }
           ],
           "slug": "competitions/nexsec/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "petronas-inter-university-ctf",
+      "name": "PETRONAS Inter-University CTF Challenge",
+      "organizer": "PETRONAS",
+      "years": {
+        "2023": {
+          "archived": false,
+          "date_end": "2023-10-10",
+          "date_start": "2023-10-09",
+          "name": "PETRONAS Inter-University Capture the Flag Challenge 2023",
+          "refs": [
+            {
+              "title": "MCC news, October 2023 (PETRONAS Inter-University CTF)",
+              "type": "other",
+              "url": "https://cybercamp.my/news/2023/october"
+            },
+            {
+              "title": "APU report on PETRONAS CTF 2023",
+              "type": "other",
+              "url": "https://www.apu.edu.my/news/apu-cyber-security-teams-top-charts-petronas-ctf-2023"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "onsite",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/petronas-inter-university-ctf/2023",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "pwc-hack-a-day",
+      "name": "PwC Malaysia Hack A Day",
+      "organizer": "PwC Malaysia",
+      "years": {
+        "2023": {
+          "archived": false,
+          "date_end": "2023-11-07",
+          "date_start": "2023-11-07",
+          "name": "Hack A Day 2023",
+          "refs": [
+            {
+              "title": "PwC Malaysia Hack A Day 2023 event highlights",
+              "type": "official_website",
+              "url": "https://www.pwc.com/my/en/events/2023/hack-a-day/event-highlights.html"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "onsite",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/pwc-hack-a-day/2023",
+          "status": "completed"
+        },
+        "2024": {
+          "archived": false,
+          "date_end": "2024-11-11",
+          "date_start": "2024-11-11",
+          "name": "Hack A Day 2024",
+          "refs": [
+            {
+              "title": "PwC Malaysia 2024 CTF press release",
+              "type": "official_website",
+              "url": "https://www.pwc.com/my/en/media/press-releases/2024/20241111-pwc-malaysia-capture-the-flag-competition.html"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "onsite",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/pwc-hack-a-day/2024",
           "status": "completed"
         }
       }
@@ -1521,6 +1759,36 @@
             }
           ],
           "slug": "competitions/umcs-ctf/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "umcyberhunt-ctf",
+      "name": "UMCyberHunt CTF",
+      "organizer": "GDG on Campus Universiti Malaya",
+      "years": {
+        "2025": {
+          "archived": false,
+          "date_end": "2025-04-22",
+          "date_start": "2025-04-21",
+          "name": "UMCyberHunt CTF 2025",
+          "refs": [
+            {
+              "title": "GDG on Campus UM UMCyberHunt event page",
+              "type": "organizer_announcement",
+              "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-universiti-malaya-kuala-lumpur-malaysia-presents-umcyberhunt-capture-the-flag/"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/umcyberhunt-ctf/2025",
           "status": "completed"
         }
       }
