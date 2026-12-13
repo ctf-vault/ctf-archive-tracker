@@ -1,6 +1,1215 @@
 {
   "country": "VN",
-  "events": [],
+  "events": [
+    {
+      "id": "cscv",
+      "name": "Cuộc thi Sinh viên An ninh mạng",
+      "organizer": "National Cyber Security Association (NCA)",
+      "url": "https://cscv.vn/",
+      "years": {
+        "2025": {
+          "archived": false,
+          "date_end": "2025-11-15",
+          "date_start": "2025-10-18",
+          "name": "Cuộc thi Sinh viên An ninh mạng 2025",
+          "refs": [
+            {
+              "title": "Học viện Công nghệ Bưu chính Viễn thông vô địch Cuộc thi Sinh viên An ninh mạng 2025",
+              "type": "other",
+              "url": "https://baochinhphu.vn/hoc-vien-cong-nghe-buu-chinh-vien-thong-vo-dich-cuoc-thi-sinh-vien-an-ninh-mang-2025-102251116113517967.htm"
+            },
+            {
+              "title": "Khai mạc vòng sơ khảo Cuộc thi Sinh viên An ninh mạng 2025",
+              "type": "organizer_announcement",
+              "url": "https://bocongan.gov.vn/bai-viet/khai-mac-vong-so-khao-cuoc-thi-sinh-vien-an-ninh-mang-2025-1760856222"
+            },
+            {
+              "title": "Phát động Cuộc thi Sinh viên An ninh mạng 2025",
+              "type": "organizer_announcement",
+              "url": "https://bocongan.gov.vn/bai-viet/phat-dong-cuoc-thi-sinh-vien-an-ninh-mang-2025-an-ninh-du-lieu-va-bao-ve-du-lieu-ca-nhan-1760081518"
+            },
+            {
+              "title": "Cuộc thi Sinh viên An ninh Mạng 2025",
+              "type": "organizer_announcement",
+              "url": "https://nc.uit.edu.vn/hoat-dong/cuoc-thi-sinh-vien-an-ninh-mang-2025.html"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "preliminary",
+              "name": "Preliminary",
+              "type": "preliminary"
+            },
+            {
+              "delivery": "onsite",
+              "division_id": "bang-a",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            },
+            {
+              "delivery": "online",
+              "division_id": "bang-b",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/cscv/2025",
+          "status": "completed"
+        },
+        "2026": {
+          "archived": false,
+          "date_end": "2026-10-16",
+          "date_start": "2026-09-25",
+          "name": "Cuộc thi Sinh viên An ninh mạng 2026",
+          "refs": [
+            {
+              "title": "Cuộc thi Sinh viên An ninh mạng official site",
+              "type": "official_website",
+              "url": "https://cscv.vn/"
+            },
+            {
+              "title": "334 đội thi tham dự Cuộc thi sinh viên An ninh mạng năm 2026",
+              "type": "other",
+              "url": "https://laodong.vn/cong-nghe/334-doi-thi-tham-du-cuoc-thi-sinh-vien-an-ninh-mang-nam-2026-1772393.ldo"
+            },
+            {
+              "title": "Sinh viên Học viện Công nghệ bưu chính viễn thông giành giải nhất “Sinh viên an ninh mạng 2026”",
+              "type": "other",
+              "url": "https://tuoitre.vn/sinh-vien-hoc-vien-cong-nghe-buu-chinh-vien-thong-gianh-giai-nhat-sinh-vien-an-ninh-mang-2026-100261016190918206.htm"
+            },
+            {
+              "title": "67 đội tuyển tranh tài tại vòng Chung khảo Cuộc thi “Sinh viên an ninh mạng 2026”",
+              "type": "organizer_announcement",
+              "url": "https://www.bocongan.gov.vn/bai-viet/67-doi-tuyen-tranh-tai-tai-vong-chung-khao-cuoc-thi-sinh-vien-an-ninh-mang-2026-1792121809"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "preliminary",
+              "name": "Preliminary",
+              "type": "preliminary"
+            },
+            {
+              "delivery": "onsite",
+              "division_id": "bang-a",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            },
+            {
+              "delivery": "online",
+              "division_id": "bang-b",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/cscv/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "digital-dragons-ctf",
+      "name": "Digital Dragons: The Cybersecurity Challenge",
+      "organizer": "Vietnam–Korea University of Information and Communication Technology (VKU) and Evvo Labs",
+      "url": "https://digitaldragonsctf.com/",
+      "years": {
+        "2023": {
+          "archived": false,
+          "date_end": "2023-09-16",
+          "date_start": "2023-08-07",
+          "name": "Digital Dragons: The Cybersecurity Challenge 2023",
+          "refs": [
+            {
+              "title": "Digital Dragons Challenge - cuộc thi tìm kiếm tài năng an toàn thông tin toàn quốc lần đầu được tổ chức",
+              "type": "other",
+              "url": "https://tapchidongnama.vn/digital-dragons-challenge-cuoc-thi-tim-kiem-tai-nang-an-toan-thong-tin-toan-quoc-lan-dau-duoc-to-chuc/"
+            },
+            {
+              "title": "Kick off the Cybersecurity Challenge DDC 2023",
+              "type": "organizer_announcement",
+              "url": "https://vku.udn.vn/kick-off-the-cybersecurity-challenge-ddc-2023/"
+            },
+            {
+              "title": "Vòng chung kết cuộc thi An toàn thông tin Việt Nam Digital Dragons 2023",
+              "type": "organizer_announcement",
+              "url": "https://vku.udn.vn/vi/vong-chung-ket-cuoc-thi-an-toan-thong-tin-viet-nam-digital-dragons-the-cybersecurity-challenge-2023/"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "qualifier-1",
+              "name": "Qualifier Round 1",
+              "type": "qualification"
+            },
+            {
+              "delivery": "online",
+              "id": "qualifier-2",
+              "name": "Qualifier Round 2",
+              "type": "qualification"
+            },
+            {
+              "delivery": "online",
+              "id": "qualifier-3",
+              "name": "Qualifier Round 3",
+              "type": "qualification"
+            },
+            {
+              "delivery": "onsite",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/digital-dragons-ctf/2023",
+          "status": "completed"
+        },
+        "2024": {
+          "archived": false,
+          "date_end": "2024-09-21",
+          "date_start": "2024-08-10",
+          "name": "Digital Dragons: The Cybersecurity Challenge 2024",
+          "refs": [
+            {
+              "title": "The final round of Digital Dragons: The Cybersecurity Challenge DDC 2024",
+              "type": "organizer_announcement",
+              "url": "https://vku.udn.vn/the-final-round-of-digital-dragons-the-cybersecurity-challenge-ddc-2024/"
+            },
+            {
+              "title": "Chung kết cuộc thi tìm kiếm tài năng an toàn thông tin Việt Nam DDC 2024 lần thứ 2",
+              "type": "organizer_announcement",
+              "url": "https://vku.udn.vn/vi/chung-ket-cuoc-thi-tim-kiem-tai-nang-an-toan-thong-tin-viet-nam-ddc-2024-lan-thu-2"
+            },
+            {
+              "title": "Khởi động cuộc thi An toàn thông tin toàn quốc DDC 2024 lần thứ 2",
+              "type": "organizer_announcement",
+              "url": "https://vku.udn.vn/vi/khoi-dong-cuoc-thi-an-toan-thong-tin-toan-quoc-ddc-2024-lan-thu-2"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "preliminary",
+              "name": "Preliminary",
+              "type": "preliminary"
+            },
+            {
+              "delivery": "online",
+              "id": "quarterfinal",
+              "name": "Quarter-final",
+              "type": "other"
+            },
+            {
+              "delivery": "onsite",
+              "id": "semifinal",
+              "name": "Semifinal",
+              "type": "semifinal"
+            },
+            {
+              "delivery": "onsite",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/digital-dragons-ctf/2024",
+          "status": "completed"
+        },
+        "2025": {
+          "archived": false,
+          "date_end": "2025-09-21",
+          "date_start": "2025-08-23",
+          "name": "Digital Dragons: The Cybersecurity Challenge 2025",
+          "refs": [
+            {
+              "title": "Evvo Labs & VKU Empower the Next Generation of Vietnamese Cybersecurity Talent at Digital Dragons Challenge 2025",
+              "type": "other",
+              "url": "https://evvolabs.vn/evvolabs-vku-empower-the-next-generation-of-vietnamese-cybersecurity-talent-at-digital-dragons-ctf-2025"
+            },
+            {
+              "title": "DDC 2025 – A Convergence of Intelligence, Passion, and Technological Prowess in Cybersecurity",
+              "type": "organizer_announcement",
+              "url": "https://vku.udn.vn/ddc-2025-a-convergence-of-intelligence-passion-and-technological-prowess-in-cybersecurity"
+            },
+            {
+              "title": "Digital Dragons: The Cybersecurity Challenge DDC 2025 officially kicks off at VKU",
+              "type": "organizer_announcement",
+              "url": "https://vku.udn.vn/digital-dragons-the-cybersecurity-challenge-ddc-2025-officially-kicks-off-at-vku"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualifier",
+              "type": "qualification"
+            },
+            {
+              "delivery": "onsite",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/digital-dragons-ctf/2025",
+          "status": "completed"
+        },
+        "2026": {
+          "archived": false,
+          "date_end": "2026-09-20",
+          "date_start": "2026-08-23",
+          "name": "Digital Dragons CTF 2026",
+          "refs": [
+            {
+              "title": "Digital Dragons CTF 2026 competition information",
+              "type": "official_website",
+              "url": "https://digitaldragonsctf.com/en/contest"
+            },
+            {
+              "title": "Sinh viên Đông Nam Á cùng tranh tài bảo vệ an ninh mạng tại DDC VKU 2026",
+              "type": "other",
+              "url": "https://tapchidongnama.vn/en/sinh-vien-dong-nam-a-cung-tranh-tai-bao-ve-an-ninh-mang-tai-ddc-vku-2026"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualifier",
+              "type": "qualification"
+            },
+            {
+              "delivery": "onsite",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/digital-dragons-ctf/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "hcmus-ctf",
+      "name": "HCMUS-CTF",
+      "organizer": "Computer Security Club, Faculty of Information Technology, University of Science (VNUHCM)",
+      "url": "https://ctf.blackpinker.com/",
+      "years": {
+        "2020": {
+          "archived": false,
+          "date_end": "2020-09-27",
+          "date_start": "2020-06-05",
+          "name": "HCMUS-CTF 2020",
+          "refs": [
+            {
+              "title": "HCMUS-CTF 2020: Phát triển niềm đam mê về An toàn thông tin cho sinh viên",
+              "type": "organizer_announcement",
+              "url": "https://hcmus.edu.vn/hcmus-ctf-2020-phat-trien-niem-dam-me-ve-an-toan-thong-tin-cho-sinh-vien-truong-dai-hoc-khoa-hoc-tu-nhien-dhqg-hcm/"
+            },
+            {
+              "title": "HCMUS-CTF 2020 qualification announcement",
+              "type": "other",
+              "url": "https://www.facebook.com/hcmus.compsec.club/posts/159111962480675"
+            },
+            {
+              "title": "HCMUS-CTF 2020 warm-up announcement",
+              "type": "organizer_announcement",
+              "url": "https://www.fit.hcmus.edu.vn/vn/Default.aspx?id=13054&tabid=292"
+            },
+            {
+              "title": "HCMUS-CTF 2020 - Sân chơi mới cho sinh viên Công nghệ thông tin",
+              "type": "organizer_announcement",
+              "url": "https://www.fit.hcmus.edu.vn/vn/Default.aspx?id=13304&tabid=292"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "warmup",
+              "name": "Warm-up",
+              "type": "warmup"
+            },
+            {
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/hcmus-ctf/2020",
+          "status": "completed"
+        },
+        "2021": {
+          "archived": false,
+          "date_end": "2021-06-06",
+          "date_start": "2021-05-21",
+          "name": "HCMUS-CTF 2021",
+          "refs": [
+            {
+              "title": "Chiến thắng thuyết phục, đội Not-UIT xuất sắc trở thành nhà Vô địch của HCMUS-CTF 2021",
+              "type": "organizer_announcement",
+              "url": "https://tuyensinh.uit.edu.vn/chien-thang-thuyet-phuc-doi-not-uit-xuat-sac-tro-thanh-nha-vo-dich-cua-hcmus-ctf-2021-quy-tu-68-doi-choi-tu-cac-truong-dai-hoc-dao-tao-hang-dau-cntt"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/hcmus-ctf/2021",
+          "status": "completed",
+          "writeups": [
+            {
+              "title": "HCMUS 2021 Group Round CTF Writeups",
+              "url": "https://pwnyniche.github.io/ctf/writeups/2021/05/24/hcmus-ctf.html"
+            }
+          ]
+        },
+        "2022": {
+          "archived": false,
+          "date_end": "2022-06-05",
+          "date_start": "2022-05-14",
+          "name": "HCMUS-CTF 2022",
+          "refs": [
+            {
+              "title": "Nhóm sinh viên UIT trở thành nhà vô địch cuộc thi An toàn thông tin HCMUS CTF 2022",
+              "type": "organizer_announcement",
+              "url": "https://tuyensinh.uit.edu.vn/nhom-sinh-vien-uit-tro-thanh-nha-vo-dich-cuoc-thi-toan-thong-tin-hcmus-ctf-2022"
+            },
+            {
+              "title": "Cuộc thi An toàn thông tin (ATTT) HCMUS-CTF 2022",
+              "type": "organizer_announcement",
+              "url": "https://www.fit.hcmus.edu.vn/vn/Default.aspx?id=14421&tabid=292"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/hcmus-ctf/2022",
+          "status": "completed"
+        },
+        "2023": {
+          "archived": false,
+          "date_end": "2023-05-21",
+          "date_start": "2023-05-06",
+          "name": "HCMUS-CTF 2023",
+          "refs": [
+            {
+              "title": "HCMUS CTF 2023 Qualifications — CTFtime",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1944"
+            },
+            {
+              "title": "UIT tiếp tục khẳng định vị thế với lần thứ 3 “thống trị” cuộc thi ATTT HCMUS-CTF",
+              "type": "organizer_announcement",
+              "url": "https://tuyensinh.uit.edu.vn/uit-tiep-tuc-khang-dinh-vi-voi-lan-thu-3-thong-tri-cuoc-thi-attt-hcmus-ctf"
+            },
+            {
+              "title": "Đăng ký dự thi HCMUS-CTF 2023",
+              "type": "organizer_announcement",
+              "url": "https://www.fit.hcmus.edu.vn/tin-tuc/d/dang-ky-du-thi-hcmus-ctf-2023"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "delivery": "onsite",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/hcmus-ctf/2023",
+          "status": "completed"
+        },
+        "2024": {
+          "archived": false,
+          "date_end": "2024-12-01",
+          "date_start": "2024-11-17",
+          "name": "HCMUS-CTF 2024",
+          "refs": [
+            {
+              "title": "Đăng ký tham gia thi đấu An toàn Thông tin trường ĐH Khoa học tự nhiên - HCMUS-CTF 2024",
+              "type": "organizer_announcement",
+              "url": "https://www.fit.hcmus.edu.vn/tin-tuc/d/dang-ky-tham-gia-thi-dau-an-toan-thong-tin-truong-dh-khoa-hoc-tu-nhien-hcmus-ctf-2024"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "delivery": "onsite",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/hcmus-ctf/2024",
+          "status": "completed"
+        },
+        "2025": {
+          "archived": false,
+          "date_end": "2025-08-10",
+          "date_start": "2025-07-19",
+          "name": "HCMUS-CTF 2025",
+          "refs": [
+            {
+              "title": "Chúc mừng đội tuyển FunSociety xuất sắc giành Giải nhất cuộc thi HCMUS-CTF 2025",
+              "type": "organizer_announcement",
+              "url": "https://nc.uit.edu.vn/hoat-dong/chuc-mung-doi-tuyen-funsociety-xuat-sac-gianh-giai-nhat-cuoc-thi-hcmus-ctf-2025.html"
+            },
+            {
+              "title": "[HCMUS-CTF 2025] - CHÍNH THỨC mở đăng ký",
+              "type": "other",
+              "url": "https://www.facebook.com/fit.hcmus.hoatdong/posts/-hcmus-ctf-2025-ch%C3%ADnh-th%E1%BB%A9c-m%E1%BB%9F-%C4%91%C4%83ng-k%C3%BDsau-th%E1%BB%9Di-gian-chu%E1%BA%A9n-b%E1%BB%8B-k%E1%BB%B9-l%C6%B0%E1%BB%A1ng-cu%E1%BB%99c-thi-hc/1228779729041854"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/hcmus-ctf/2025",
+          "status": "completed",
+          "writeups": [
+            {
+              "title": "HCMUS CTF 2025 write-up",
+              "url": "https://anpm2.github.io/posts/HCMUS-CTF_2025"
+            }
+          ]
+        },
+        "2026": {
+          "archived": false,
+          "date_end": "2026-06-14",
+          "date_start": "2026-05-23",
+          "name": "HCMUS-CTF 2026",
+          "refs": [
+            {
+              "title": "Chung kết HCMUS-CTF 2026: Khép lại mùa giải đầy kịch tính và ấn tượng",
+              "type": "organizer_announcement",
+              "url": "https://www.fit.hcmus.edu.vn/vn/Default.aspx?tabid=292&id=17442"
+            },
+            {
+              "title": "5 năm liên tiếp sinh viên UIT giữ vững vị trí dẫn đầu tại HCMUS-CTF",
+              "type": "organizer_announcement",
+              "url": "https://www.uit.edu.vn/bai-viet/5-nam-lien-tiep-sinh-vien-uit-giu-vung-vi-tri-dan-dau-tai-hcmus-ctf"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "delivery": "onsite",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/hcmus-ctf/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "isitdtu-ctf",
+      "name": "ISITDTU CTF",
+      "organizer": "ISITDTU",
+      "url": "https://ctf.isitdtu.com/",
+      "years": {
+        "2018": {
+          "archived": false,
+          "date_end": "2018-09-09",
+          "date_start": "2018-07-28",
+          "name": "ISITDTU CTF 2018",
+          "refs": [
+            {
+              "title": "ISITDTU CTF 2018 Quals — CTFtime",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/642"
+            },
+            {
+              "title": "ISITDTU CTF 2018 Finals — CTFtime",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/658"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "delivery": "onsite",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/isitdtu-ctf/2018",
+          "status": "completed"
+        },
+        "2019": {
+          "archived": false,
+          "date_end": "2019-08-11",
+          "date_start": "2019-06-29",
+          "name": "ISITDTU CTF 2019",
+          "refs": [
+            {
+              "title": "ISITDTU CTF 2019 Quals — CTFtime",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/803"
+            },
+            {
+              "title": "ISITDTU CTF 2019 Finals — CTFtime",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/804"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "delivery": "onsite",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/isitdtu-ctf/2019",
+          "status": "completed"
+        },
+        "2020": {
+          "archived": false,
+          "date_end": "2020-12-13",
+          "date_start": "2020-10-10",
+          "name": "ISITDTU CTF 2020",
+          "refs": [
+            {
+              "title": "ISITDTU CTF 2020 Quals — CTFtime",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1127"
+            },
+            {
+              "title": "ISITDTU CTF 2020 Finals — CTFtime",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1210"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "delivery": "onsite",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/isitdtu-ctf/2020",
+          "status": "completed"
+        },
+        "2021": {
+          "archived": false,
+          "date_end": "2021-12-25",
+          "date_start": "2021-11-27",
+          "name": "ISITDTU CTF 2021",
+          "refs": [
+            {
+              "title": "ISITDTU CTF 2021 Quals — CTFtime",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1464"
+            },
+            {
+              "title": "ISITDTU CTF 2021 Finals — CTFtime",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1537"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "delivery": "online",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/isitdtu-ctf/2021",
+          "status": "completed"
+        },
+        "2022": {
+          "archived": false,
+          "date_end": "2022-12-18",
+          "date_start": "2022-11-12",
+          "name": "ISITDTU CTF 2022",
+          "refs": [
+            {
+              "title": "ISITDTU CTF 2022 Quals — CTFtime",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1757"
+            },
+            {
+              "title": "ISITDTU CTF 2022 Finals — CTFtime",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1829"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "delivery": "onsite",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/isitdtu-ctf/2022",
+          "status": "completed"
+        },
+        "2023": {
+          "archived": false,
+          "date_end": "2023-12-10",
+          "date_start": "2023-10-14",
+          "name": "ISITDTU CTF 2023",
+          "refs": [
+            {
+              "title": "ISITDTU CTF 2023 Quals — CTFtime",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2080"
+            },
+            {
+              "title": "ISITDTU CTF 2023 Finals — CTFtime",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2090"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "delivery": "onsite",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/isitdtu-ctf/2023",
+          "status": "completed"
+        },
+        "2024": {
+          "archived": false,
+          "date_end": "2024-12-08",
+          "date_start": "2024-10-26",
+          "name": "ISITDTU CTF 2024",
+          "refs": [
+            {
+              "title": "ISITDTU CTF 2024 Quals — CTFtime",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2456"
+            },
+            {
+              "title": "ISITDTU CTF 2024 Finals — CTFtime",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2510"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "delivery": "onsite",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/isitdtu-ctf/2024",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "ptit-ctf",
+      "name": "PTIT CTF",
+      "organizer": "Posts and Telecommunications Institute of Technology (PTIT)",
+      "years": {
+        "2025": {
+          "archived": false,
+          "date_end": "2025-09-21",
+          "date_start": "2025-08-23",
+          "name": "PTIT CTF 2025",
+          "refs": [
+            {
+              "title": "Nâng kỹ năng thực hành cho sinh viên an toàn thông tin qua cuộc thi PTIT CTF — VietnamNet",
+              "type": "other",
+              "url": "https://vietnamnet.vn/nang-ky-nang-thuc-hanh-cho-sinh-vien-an-toan-thong-tin-qua-cuoc-thi-ptit-ctf-2449212.html"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "preliminary",
+              "name": "Preliminary",
+              "type": "preliminary"
+            },
+            {
+              "delivery": "onsite",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/ptit-ctf/2025",
+          "status": "completed"
+        },
+        "2026": {
+          "archived": false,
+          "date_end": "2026-09-13",
+          "date_start": "2026-08-22",
+          "name": "PTIT CTF 2026",
+          "refs": [
+            {
+              "title": "PTIT CTF 2026 introduces the practical Attack and Defense format — Vietnam.vn",
+              "type": "other",
+              "url": "https://www.vietnam.vn/en/ptit-ctf-2026-dua-the-thuc-thuc-chien-tan-cong-va-phong-thu-vao-san-choi-cap-truong"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "preliminary",
+              "name": "Preliminary",
+              "type": "preliminary"
+            },
+            {
+              "delivery": "onsite",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/ptit-ctf/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "svattt",
+      "name": "Sinh viên với An toàn thông tin",
+      "organizer": "Vietnam Information Security Association (VNISA)",
+      "url": "https://ascis.vnisa.org.vn/",
+      "years": {
+        "2023": {
+          "archived": false,
+          "date_end": "2023-11-11",
+          "date_start": "2023-10-07",
+          "name": "Sinh viên với An toàn thông tin ASEAN 2023",
+          "refs": [
+            {
+              "title": "Đội Galacticos đạt giải Nhất cuộc thi Sinh viên với An toàn thông tin ASEAN 2023",
+              "type": "other",
+              "url": "https://baoquangtri.vn/khoa-hoc-cong-nghe/202310/doi-galacticos-4869-dat-giai-nhat-cuoc-thi-sinh-vien-voi-an-toan-thong-tin-asean-2023-2213353"
+            },
+            {
+              "title": "10 nước ASEAN tham gia cuộc thi Sinh viên với An toàn thông tin ASEAN",
+              "type": "other",
+              "url": "https://congdankhuyenhoc.vn/print/10-nuoc-asean-tham-gia-cuoc-thi-sinh-vien-voi-an-toan-thong-tin-asean-179231023232015867.htm"
+            },
+            {
+              "title": "Đại học CNTT TP.HCM dẫn đầu thi Sinh viên với An toàn thông tin ASEAN 2023",
+              "type": "other",
+              "url": "https://vietnamnet.vn/dai-hoc-cntt-tp-hcm-dan-dau-thi-sinh-vien-voi-an-toan-thong-tin-asean-2023-2214458.html"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "preliminary",
+              "name": "Preliminary",
+              "type": "preliminary"
+            },
+            {
+              "delivery": "hybrid",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/svattt/2023",
+          "status": "completed"
+        },
+        "2024": {
+          "archived": false,
+          "date_end": "2024-10-19",
+          "date_start": "2024-10-05",
+          "name": "Sinh viên với An toàn thông tin ASEAN 2024",
+          "refs": [
+            {
+              "title": "Khởi động cuộc thi Sinh viên với An toàn thông tin ASEAN 2024",
+              "type": "other",
+              "url": "https://baochinhphu.vn/khoi-dong-cuoc-thi-sinh-vien-voi-an-toan-thong-tin-asean-2024-102240808074714645.htm"
+            },
+            {
+              "title": "83 đội vào thi chung khảo ‘Sinh viên với An toàn thông tin ASEAN 2024’",
+              "type": "other",
+              "url": "https://vietnamnet.vn/83-doi-vao-thi-chung-khao-sinh-vien-voi-an-toan-thong-tin-asean-2024-2329310.html"
+            },
+            {
+              "title": "Kỹ thuật mật mã giành giải Nhất Sinh viên với An toàn thông tin ASEAN 2024",
+              "type": "other",
+              "url": "https://vietnamnet.vn/ky-thuat-mat-ma-gianh-giai-nhat-sinh-vien-voi-an-toan-thong-tin-asean-2024-2333589.html"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "preliminary",
+              "name": "Preliminary",
+              "type": "preliminary"
+            },
+            {
+              "delivery": "hybrid",
+              "division_id": "bang-a",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            },
+            {
+              "delivery": "hybrid",
+              "division_id": "bang-b",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/svattt/2024",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "whitehat-contest",
+      "name": "WhiteHat Contest",
+      "organizer": "WhiteHat.vn",
+      "url": "https://wargame.whitehat.vn/Contests",
+      "years": {
+        "2015": {
+          "archived": false,
+          "date_end": "2015-07-25",
+          "date_start": "2015-07-25",
+          "name": "WhiteHat Contest 10",
+          "refs": [
+            {
+              "title": "WhiteHat Contest 10 — CTFtime",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/226"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "main",
+              "name": "WhiteHat Contest 10",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/whitehat-contest/2015",
+          "status": "completed"
+        },
+        "2016": {
+          "archived": false,
+          "date_end": "2016-09-11",
+          "date_start": "2016-06-25",
+          "name": "WhiteHat Contest 2016",
+          "refs": [
+            {
+              "title": "WhiteHat Contest 11 — CTFtime",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/329"
+            },
+            {
+              "title": "WhiteHat Contest 12 — CTFtime",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/357"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "contest-11",
+              "name": "WhiteHat Contest 11",
+              "type": "other"
+            },
+            {
+              "delivery": "online",
+              "id": "contest-12",
+              "name": "WhiteHat Contest 12",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/whitehat-contest/2016",
+          "status": "completed"
+        },
+        "2017": {
+          "archived": false,
+          "date_end": "2017-05-28",
+          "date_start": "2017-05-27",
+          "name": "WhiteHat Contest 13",
+          "refs": [
+            {
+              "title": "WhiteHat Contest 13 — CTFtime",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/468"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "main",
+              "name": "WhiteHat Contest 13",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/whitehat-contest/2017",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "whitehat-grand-prix",
+      "name": "WhiteHat Grand Prix",
+      "organizer": "WhiteHat.vn",
+      "url": "https://grandprix.whitehatvn.com/",
+      "years": {
+        "2015": {
+          "archived": false,
+          "date_end": "2015-12-19",
+          "date_start": "2015-10-24",
+          "name": "WhiteHat Grand Prix 2015",
+          "refs": [
+            {
+              "title": "WhiteHat Grand Prix – Qualification Round 2015 — CTFtime",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/246"
+            },
+            {
+              "title": "WhiteHat Grand Prix – Final Round 2015 — CTFtime",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/255"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualification Round",
+              "type": "qualification"
+            },
+            {
+              "delivery": "online",
+              "id": "final",
+              "name": "Final Round",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/whitehat-grand-prix/2015",
+          "status": "completed"
+        },
+        "2016": {
+          "archived": false,
+          "date_end": "2016-12-18",
+          "date_start": "2016-12-17",
+          "name": "WhiteHat Grand Prix 2016",
+          "refs": [
+            {
+              "title": "WhiteHat Grand Prix 2016 — CTFtime",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/398"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "main",
+              "name": "WhiteHat Grand Prix 2016",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/whitehat-grand-prix/2016",
+          "status": "completed"
+        },
+        "2017": {
+          "archived": false,
+          "date_end": "2017-12-17",
+          "date_start": "2017-12-16",
+          "name": "WhiteHat Grand Prix 2017",
+          "refs": [
+            {
+              "title": "WhiteHat Grand Prix 2017 — CTFtime",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/543"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "main",
+              "name": "WhiteHat Grand Prix 2017",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/whitehat-grand-prix/2017",
+          "status": "completed"
+        },
+        "2018": {
+          "archived": false,
+          "date_end": "2018-11-01",
+          "date_start": "2018-08-18",
+          "name": "WhiteHat Grand Prix 2018",
+          "refs": [
+            {
+              "title": "WhiteHat Grand Prix 2018 – Quals — CTFtime",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/656"
+            },
+            {
+              "title": "WhiteHat Grand Prix 2018 – Final Round — CTFtime",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/697"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualification Round",
+              "type": "qualification"
+            },
+            {
+              "delivery": "onsite",
+              "id": "final",
+              "name": "Final Round",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/whitehat-grand-prix/2018",
+          "status": "completed"
+        },
+        "2020": {
+          "archived": false,
+          "date_end": "2020-12-27",
+          "date_start": "2020-01-04",
+          "name": "WhiteHat Grand Prix 06",
+          "refs": [
+            {
+              "title": "WhiteHat Grand Prix 06 – Final Round — CTFtime",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1181"
+            },
+            {
+              "title": "WhiteHat Grand Prix 06 – Quals — CTFtime",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/942"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualification Round",
+              "type": "qualification"
+            },
+            {
+              "delivery": "online",
+              "id": "final",
+              "name": "Final Round",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/whitehat-grand-prix/2020",
+          "status": "completed"
+        }
+      }
+    }
+  ],
   "id": "vn",
   "name": "Vietnam"
 }
