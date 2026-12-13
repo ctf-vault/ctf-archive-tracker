@@ -7,6 +7,300 @@
       "organizer": "NULL Life",
       "url": "https://ctf.ekoparty.org/",
       "years": {
+        "2015": {
+          "archived": false,
+          "date_end": "2015-10-23",
+          "date_start": "2015-10-22",
+          "name": "EKOPARTY CTF 2015",
+          "participant_count": 81,
+          "refs": [
+            {
+              "title": "CTFtime event 247",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/247/"
+            },
+            {
+              "title": "NULL Life: EKOPARTY CTF 2015",
+              "type": "official_repository",
+              "url": "https://github.com/NULL-Life/ekoparty-ctf-2015"
+            },
+            {
+              "title": "NULL Life: EKOPARTY PRECTF 2015",
+              "type": "official_repository",
+              "url": "https://github.com/NULL-Life/ekoparty-prectf-2015"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/ekoparty/2015",
+          "status": "completed"
+        },
+        "2016": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 4
+          },
+          "challenge_count": 4,
+          "date_end": "2016-10-28",
+          "date_start": "2016-10-26",
+          "name": "EKOPARTY CTF 2016",
+          "participant_count": 131,
+          "refs": [
+            {
+              "title": "CTFtime event 342",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/342/"
+            },
+            {
+              "title": "NULL Life: EKOPARTY PRECTF 2016",
+              "type": "official_repository",
+              "url": "https://github.com/NULL-Life/ekoparty-prectf-2016"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 4,
+              "id": "prectf",
+              "name": "EKOPARTY PRECTF 2016",
+              "type": "preliminary"
+            },
+            {
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/ekoparty/2016",
+          "status": "completed"
+        },
+        "2017": {
+          "archived": false,
+          "date_end": "2017-09-17",
+          "date_start": "2017-09-16",
+          "name": "EKOPARTY CTF 2017",
+          "participant_count": 65,
+          "refs": [
+            {
+              "title": "CTFtime event 483",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/483/"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/ekoparty/2017",
+          "status": "completed"
+        },
+        "2018": {
+          "archived": false,
+          "date_start": "2018-09-26",
+          "name": "EKOPARTY CTF 2018",
+          "refs": [
+            {
+              "title": "CTFtime event 892 (2019), described as the fifth edition",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/892/"
+            },
+            {
+              "title": "EKOPARTY 2018 CTF page (archived)",
+              "type": "official_website",
+              "url": "https://web.archive.org/web/20180610001029/http://ekoparty.org/ctf.php"
+            },
+            {
+              "title": "EKOPARTY 2018 conference dates (archived)",
+              "type": "official_website",
+              "url": "https://web.archive.org/web/20180903101811/http://ekoparty.org/?lang=en_US"
+            },
+            {
+              "title": "EKOPARTY CTF 2018 site (archived)",
+              "type": "official_website",
+              "url": "https://web.archive.org/web/20181116093404/https://ctf.ekoparty.org/"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "prectf",
+              "name": "EKOPARTY PRECTF 2018",
+              "type": "preliminary"
+            },
+            {
+              "delivery": "onsite",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/ekoparty/2018",
+          "status": "completed"
+        },
+        "2019": {
+          "archived": false,
+          "date_end": "2019-09-27",
+          "date_start": "2019-09-25",
+          "name": "EKOPARTY CTF 2019",
+          "participant_count": 6,
+          "refs": [
+            {
+              "title": "CTFtime event 892",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/892/"
+            },
+            {
+              "title": "BFS Ekoparty 2019 Exploitation Challenge (source)",
+              "type": "third_party_archive",
+              "url": "https://gitlab.com/gavz/BFS-Eko2019"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "onsite",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/ekoparty/2019",
+          "status": "completed"
+        },
+        "2020": {
+          "archived": false,
+          "date_end": "2020-09-26",
+          "date_start": "2020-09-24",
+          "name": "EKOPARTY CTF 2020",
+          "participant_count": 81,
+          "refs": [
+            {
+              "title": "CTFtime event 1137",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1137/"
+            },
+            {
+              "title": "Main CTF 2024 announcement (main CTF credited to NullLife for the tenth consecutive year)",
+              "type": "official_website",
+              "url": "https://ekoparty.org/2024/10/09/main-ctf-2024/"
+            },
+            {
+              "title": "Mobile Hacking Space: EKOPARTY 2020 challenges",
+              "type": "third_party_archive",
+              "url": "https://github.com/mobilehackingspace/MHS-CTFEKO2020"
+            },
+            {
+              "title": "EKOPARTY 2020 pre-CTF scoreboard (archived)",
+              "type": "official_website",
+              "url": "https://web.archive.org/web/20200804172650/https://ctf.ekoparty.org/prectf-scoreboard"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "prectf",
+              "name": "EKOPARTY PRECTF 2020",
+              "type": "preliminary"
+            },
+            {
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/ekoparty/2020",
+          "status": "completed",
+          "writeups": [
+            {
+              "title": "Ekoparty 2020 PRE-CTF writeups (maurom)",
+              "url": "https://github.com/maurom/ekoparty-prectf-2020-writeups"
+            }
+          ]
+        },
+        "2022": {
+          "archived": false,
+          "date_end": "2022-11-04",
+          "date_start": "2022-11-02",
+          "name": "EKOPARTY CTF 2022",
+          "participant_count": 129,
+          "refs": [
+            {
+              "title": "CTFtime event 1790",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1790/"
+            },
+            {
+              "title": "EKO 2022 CTF challenge contracts",
+              "type": "third_party_archive",
+              "url": "https://github.com/pratraut/eko2022"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/ekoparty/2022",
+          "status": "completed",
+          "writeups": [
+            {
+              "title": "EKO 2022 CTF solutions with Ape and Vyper",
+              "url": "https://github.com/0xJCN/EKO-2022-CTF"
+            },
+            {
+              "title": "EKO 2022 CTF solutions",
+              "url": "https://github.com/juancito-dev/eko-2022-ctf-solutions"
+            }
+          ]
+        },
+        "2023": {
+          "archived": false,
+          "date_end": "2023-11-03",
+          "date_start": "2023-11-01",
+          "name": "EKOPARTY CTF 2023",
+          "participant_count": 128,
+          "refs": [
+            {
+              "title": "CTFtime event 2143",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2143/"
+            },
+            {
+              "title": "Kulkan Security: EKOPARTY 2023 challenge",
+              "type": "third_party_archive",
+              "url": "https://github.com/kulkansecurity/ctf-challenge-ekoparty-2023"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/ekoparty/2023",
+          "status": "completed",
+          "writeups": [
+            {
+              "title": "EKOPARTY 2023 CTF solution",
+              "url": "https://github.com/kevinbackhouse/ekoparty-2023-ctf"
+            }
+          ]
+        },
         "2024": {
           "archived": true,
           "category_counts": {
@@ -46,6 +340,182 @@
           ],
           "slug": "competitions/ekoparty/2024",
           "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "metared-argentina",
+      "name": "MetaRed Argentina",
+      "organizer": "CERTUNLP",
+      "url": "https://ctf.cert.unlp.edu.ar/",
+      "years": {
+        "2020": {
+          "archived": false,
+          "date_end": "2020-12-04",
+          "date_start": "2020-12-02",
+          "name": "CTF Metared UNLP.EDU.AR Stage",
+          "refs": [
+            {
+              "title": "CTFtime event 1204",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1204/"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/metared-argentina/2020",
+          "status": "completed"
+        },
+        "2021": {
+          "archived": false,
+          "date_end": "2021-11-18",
+          "date_start": "2021-11-17",
+          "name": "MetaRed International CTF 2021 - 4th Stage",
+          "participant_count": 62,
+          "refs": [
+            {
+              "title": "CTFtime event 1489",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1489/"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/metared-argentina/2021",
+          "status": "completed"
+        },
+        "2022": {
+          "archived": false,
+          "date_end": "2022-09-27",
+          "date_start": "2022-09-26",
+          "name": "MetaRed CTF Argentina 2022 - 1st Stage",
+          "participant_count": 44,
+          "refs": [
+            {
+              "title": "CTFtime event 1746",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1746/"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/metared-argentina/2022",
+          "status": "completed",
+          "writeups": [
+            {
+              "title": "MetaRed stage 1 2022 writeup",
+              "url": "https://github.com/nullcasa/ctf-metared-stage1-2022"
+            }
+          ]
+        },
+        "2023": {
+          "archived": false,
+          "date_end": "2023-10-26",
+          "date_start": "2023-10-25",
+          "name": "MetaRed CTF Argentina 2023 - 3rd Stage",
+          "participant_count": 38,
+          "refs": [
+            {
+              "title": "CTFtime event 2107",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2107/"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/metared-argentina/2023",
+          "status": "completed"
+        },
+        "2024": {
+          "archived": false,
+          "date_end": "2024-11-09",
+          "date_start": "2024-11-08",
+          "name": "MetaRed Argentina CERTUNLP 2024",
+          "participant_count": 30,
+          "refs": [
+            {
+              "title": "CTFtime event 2537",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2537/"
+            },
+            {
+              "title": "sajjadium CTF Archives: MetaRed 2024",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/MetaRed/2024"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/metared-argentina/2024",
+          "status": "completed"
+        },
+        "2025": {
+          "archived": false,
+          "date_end": "2025-12-05",
+          "date_start": "2025-12-04",
+          "name": "MetaRed Argentina 2025",
+          "participant_count": 95,
+          "refs": [
+            {
+              "title": "CTFtime event 3003",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/3003/"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/metared-argentina/2025",
+          "status": "completed",
+          "writeups": [
+            {
+              "title": "CERTUNLP MetaRed 2025 writeups (Chijiro31)",
+              "url": "https://github.com/Chijiro31/CERTUNLP-MetaRed-2025-CTF"
+            },
+            {
+              "title": "MetaRed Argentina 2025 writeup",
+              "url": "https://github.com/H13n7uHvy/H13n7uhvy"
+            },
+            {
+              "title": "CERTUNLP MetaRed 2025 writeups",
+              "url": "https://github.com/S31ZUR3/CERTUNLP-MetaRed-2025-CTF"
+            }
+          ]
         }
       }
     }
