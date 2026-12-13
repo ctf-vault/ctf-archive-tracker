@@ -8,7 +8,11 @@
       "url": "https://battleofhackers.com/",
       "years": {
         "2021": {
-          "archived": false,
+          "archived": true,
+          "category_counts": {
+            "rev": 6
+          },
+          "challenge_count": 6,
           "date_end": "2021-11-07",
           "date_start": "2021-11-06",
           "name": "Battle of Hackers 2021",
@@ -19,9 +23,23 @@
               "url": "https://apu.edu.my/news/apu-battle-hackers-2021-champion-and-3-teams-top-10"
             },
             {
+              "title": "Challenge materials repository",
+              "type": "third_party_archive",
+              "url": "https://github.com/FPandas/BOH-2021"
+            },
+            {
               "title": "Battle of Hackers 2021 announcement",
               "type": "other",
               "url": "https://www.instagram.com/p/CUzois9vKSD/"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 6,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
             }
           ],
           "slug": "competitions/apu-battle-of-hackers/2021",
@@ -496,26 +514,73 @@
           "status": "completed"
         },
         "2025": {
-          "archived": false,
+          "archived": true,
+          "category_counts": {
+            "ai": 2,
+            "forensics": 2,
+            "mobile": 5,
+            "osint": 4,
+            "pwn": 2,
+            "rev": 5,
+            "web": 9
+          },
+          "challenge_count": 29,
           "name": "Girls in CTF 2025",
           "refs": [
             {
               "title": "Girls in CTF 2025 page",
               "type": "official_website",
               "url": "https://girls-in-ctf.site/2025"
+            },
+            {
+              "title": "Challenge materials repository",
+              "type": "official_repository",
+              "url": "https://github.com/rehackxyz/GirlsInCTF"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 29,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
             }
           ],
           "slug": "competitions/girls-in-ctf/2025",
           "status": "completed"
         },
         "2026": {
-          "archived": false,
+          "archived": true,
+          "category_counts": {
+            "crypto": 5,
+            "forensics": 4,
+            "misc": 3,
+            "pwn": 1,
+            "rev": 8,
+            "web": 6
+          },
+          "challenge_count": 27,
           "name": "Girls in CTF 2026",
           "refs": [
             {
               "title": "Girls in CTF 2026 page",
               "type": "official_website",
               "url": "https://girls-in-ctf.site/2026"
+            },
+            {
+              "title": "Challenge materials repository",
+              "type": "official_repository",
+              "url": "https://github.com/rehackxyz/GirlsInCTF"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 27,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
             }
           ],
           "slug": "competitions/girls-in-ctf/2026",
@@ -904,7 +969,11 @@
           "status": "completed"
         },
         "2012": {
-          "archived": false,
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 3
+          },
+          "challenge_count": 3,
           "date_end": "2012-10-11",
           "date_start": "2012-10-10",
           "name": "HITB CTF 2012",
@@ -913,13 +982,31 @@
               "title": "HITBSecConf2012 Kuala Lumpur CTF page",
               "type": "official_website",
               "url": "https://archive.conference.hitb.org/hitbsecconf2012kul/event/capture-the-flag/index.html"
+            },
+            {
+              "title": "Challenge materials repository",
+              "type": "third_party_archive",
+              "url": "https://github.com/jbremer/hitbkul"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 3,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
             }
           ],
           "slug": "competitions/hitb/2012",
           "status": "completed"
         },
         "2013": {
-          "archived": false,
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 7
+          },
+          "challenge_count": 7,
           "date_end": "2013-10-15",
           "date_start": "2013-10-14",
           "name": "HITB CTF 2013",
@@ -928,13 +1015,31 @@
               "title": "HITBSecConf2013 Kuala Lumpur page",
               "type": "official_website",
               "url": "https://archive.conference.hitb.org/hitbsecconf2013kul/index.html_p=38.html"
+            },
+            {
+              "title": "Challenge materials repository",
+              "type": "third_party_archive",
+              "url": "https://github.com/y3dips/hitb2013kul"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 7,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
             }
           ],
           "slug": "competitions/hitb/2013",
           "status": "completed"
         },
         "2014": {
-          "archived": false,
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 11
+          },
+          "challenge_count": 11,
           "date_end": "2014-10-16",
           "date_start": "2014-10-15",
           "name": "HITB CTF 2014",
@@ -943,6 +1048,20 @@
               "title": "HITBSecConf2014 Kuala Lumpur CTF page",
               "type": "official_website",
               "url": "https://archive.conference.hitb.org/hitbsecconf2014kul/capture-the-flag/"
+            },
+            {
+              "title": "Challenge materials repository",
+              "type": "third_party_archive",
+              "url": "https://github.com/y3dips/HITB2014CTF"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 11,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
             }
           ],
           "slug": "competitions/hitb/2014",
@@ -1077,15 +1196,38 @@
           "status": "completed"
         },
         "2022": {
-          "archived": false,
+          "archived": true,
+          "category_counts": {
+            "crypto": 5,
+            "forensics": 14,
+            "misc": 3,
+            "pwn": 3,
+            "rev": 5,
+            "web": 6
+          },
+          "challenge_count": 36,
           "date_end": "2022-12-20",
           "date_start": "2022-12-19",
           "name": "iHack 2022",
           "refs": [
             {
+              "title": "Challenge materials repository",
+              "type": "official_repository",
+              "url": "https://github.com/netbytesec/UiTM-iHack2022-Qualification"
+            },
+            {
               "title": "iHack 2022 and Siber Siaga 2022 announcement (UiTM News)",
               "type": "official_website",
               "url": "https://news.uitm.edu.my/2022/12/understand-the-importance-of-cybersecurity-by-participating-in-ihack-2022-and-siber-siaga-2022/"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 36,
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
             }
           ],
           "slug": "competitions/i-hack/2022",
@@ -1555,15 +1697,39 @@
       "url": "https://reun10n.my/rectf/2025",
       "years": {
         "2025": {
-          "archived": false,
+          "archived": true,
+          "category_counts": {
+            "crypto": 4,
+            "forensics": 2,
+            "misc": 1,
+            "osint": 2,
+            "pwn": 3,
+            "rev": 3,
+            "web": 6
+          },
+          "challenge_count": 21,
           "date_end": "2025-12-28",
           "date_start": "2025-12-27",
           "name": "RE:UN10N CTF 2025",
           "refs": [
             {
+              "title": "Challenge materials repository",
+              "type": "official_repository",
+              "url": "https://github.com/rehackxyz/REUN10N"
+            },
+            {
               "title": "RE:UN10N CTF 2025 recap",
               "type": "official_website",
               "url": "https://reun10n.my/rectf/2025"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 21,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
             }
           ],
           "slug": "competitions/reun10n-ctf/2025",
@@ -1676,13 +1842,31 @@
       "url": "https://www.sunwaycybersecurityclub.org/sunctf",
       "years": {
         "2024": {
-          "archived": false,
+          "archived": true,
+          "category_counts": {
+            "crypto": 8,
+            "forensics": 18,
+            "misc": 5,
+            "osint": 7,
+            "rev": 5,
+            "web": 7
+          },
+          "challenge_count": 50,
           "name": "SUNCTF 2024",
           "refs": [
             {
               "title": "SUNCTF 2024 challenge repository",
               "type": "official_repository",
               "url": "https://github.com/Wowiee3/SunwayCTF-challs"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 50,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
             }
           ],
           "slug": "competitions/sunctf/2024",
@@ -1727,11 +1911,22 @@
       "url": "https://umcybersec.site/",
       "years": {
         "2025": {
-          "archived": false,
+          "archived": true,
+          "category_counts": {
+            "pwn": 1,
+            "stego": 2,
+            "web": 1
+          },
+          "challenge_count": 4,
           "date_end": "2025-05-18",
           "date_start": "2025-05-17",
           "name": "UMCS CTF 2025",
           "refs": [
+            {
+              "title": "Challenge materials repository",
+              "type": "official_repository",
+              "url": "https://github.com/umcybersec/umcs_preliminary"
+            },
             {
               "title": "UMCS 2025 site (archived)",
               "type": "third_party_archive",
@@ -1741,6 +1936,15 @@
               "title": "UMCS CTF 2025 report (APU)",
               "type": "other",
               "url": "https://www.apu.edu.my/news/apu-dominates-umcs-ctf-finals-2025-cyber-security-students-swept-all-top-3-awards"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 4,
+              "delivery": "online",
+              "id": "preliminary",
+              "name": "Preliminary",
+              "type": "preliminary"
             }
           ],
           "slug": "competitions/umcs-ctf/2025",
@@ -1769,7 +1973,14 @@
       "organizer": "GDG on Campus Universiti Malaya",
       "years": {
         "2025": {
-          "archived": false,
+          "archived": true,
+          "category_counts": {
+            "crypto": 5,
+            "forensics": 4,
+            "rev": 5,
+            "web": 2
+          },
+          "challenge_count": 16,
           "date_end": "2025-04-22",
           "date_start": "2025-04-21",
           "name": "UMCyberHunt CTF 2025",
@@ -1778,10 +1989,16 @@
               "title": "GDG on Campus UM UMCyberHunt event page",
               "type": "organizer_announcement",
               "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-universiti-malaya-kuala-lumpur-malaysia-presents-umcyberhunt-capture-the-flag/"
+            },
+            {
+              "title": "Challenge materials repository",
+              "type": "official_repository",
+              "url": "https://github.com/GDGoCUM/CyberhuntCTF_2025"
             }
           ],
           "rounds": [
             {
+              "challenge_count": 16,
               "delivery": "online",
               "id": "main",
               "name": "Main",
@@ -1916,52 +2133,140 @@
           "status": "completed"
         },
         "2018": {
-          "archived": false,
+          "archived": true,
+          "category_counts": {
+            "crypto": 2,
+            "forensics": 1,
+            "misc": 4,
+            "network": 1,
+            "pwn": 2,
+            "rev": 2,
+            "stego": 1,
+            "web": 2
+          },
+          "challenge_count": 15,
+          "date_end": "2018-12-08",
+          "date_start": "2018-12-08",
           "name": "Wargames.MY 2018",
           "refs": [
+            {
+              "title": "Challenge materials repository",
+              "type": "official_repository",
+              "url": "https://github.com/WargamesMY/2018"
+            },
             {
               "title": "Wargames.MY 2018 site (archived)",
               "type": "third_party_archive",
               "url": "https://web.archive.org/web/20190716065522/https://2018.wargames.my/"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 15,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
           "slug": "competitions/wargames-my/2018",
           "status": "completed"
         },
         "2019": {
-          "archived": false,
+          "archived": true,
+          "category_counts": {
+            "rev": 1,
+            "web": 1
+          },
+          "challenge_count": 2,
+          "date_end": "2019-12-15",
+          "date_start": "2019-12-14",
           "name": "Wargames.MY 2019",
           "refs": [
+            {
+              "title": "Challenge materials repository",
+              "type": "official_repository",
+              "url": "https://github.com/WargamesMY/2019"
+            },
             {
               "title": "Wargames.MY 2019 site",
               "type": "official_website",
               "url": "https://wargames.my/2019/"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 2,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
           "slug": "competitions/wargames-my/2019",
           "status": "completed"
         },
         "2020": {
-          "archived": false,
+          "archived": true,
+          "category_counts": {
+            "web": 1
+          },
+          "challenge_count": 1,
+          "date_end": "2020-12-06",
+          "date_start": "2020-12-05",
           "name": "Wargames.MY 2020",
           "refs": [
+            {
+              "title": "Challenge materials repository",
+              "type": "official_repository",
+              "url": "https://github.com/WargamesMY/2020"
+            },
             {
               "title": "Wargames.MY 2020 site",
               "type": "official_website",
               "url": "https://wargames.my/2020/"
             }
           ],
+          "rounds": [
+            {
+              "challenge_count": 1,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
           "slug": "competitions/wargames-my/2020",
           "status": "completed"
         },
         "2021": {
-          "archived": false,
+          "archived": true,
+          "category_counts": {
+            "misc": 1
+          },
+          "challenge_count": 1,
+          "date_end": "2021-12-11",
+          "date_start": "2021-12-10",
           "name": "Wargames.MY 2021",
           "refs": [
+            {
+              "title": "Challenge materials repository",
+              "type": "official_repository",
+              "url": "https://github.com/WargamesMY/2021"
+            },
             {
               "title": "Wargames.MY 2021 site",
               "type": "official_website",
               "url": "https://wargames.my/2021/"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 1,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
             }
           ],
           "slug": "competitions/wargames-my/2021",
