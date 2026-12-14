@@ -311,6 +311,46 @@
       "organizer": "BambooFox (交大網路安全策進會, NYCU Cyber Security Club)",
       "url": "https://ctf.bamboofox.tw/",
       "years": {
+        "2018": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 5,
+            "misc": 1,
+            "programming": 2,
+            "pwn": 4,
+            "web": 5
+          },
+          "challenge_count": 17,
+          "name": "BambooFox CTF 2018",
+          "refs": [
+            {
+              "title": "CTFtime debug-level probe of events 440-700 found no separately listed 2018 BambooFox event",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/ctf/394"
+            },
+            {
+              "title": "bamboofox/CTF-PlayStation BAMBOOFOX-CTF-2018 (organizer GitHub org; challenge service sources and bundled flags)",
+              "type": "official_repository",
+              "url": "https://github.com/bamboofox/CTF-PlayStation/tree/8e2a2100d9c0109732bb3eb32533e9f2a01c1bc6/BAMBOOFOX-CTF-2018"
+            },
+            {
+              "title": "oalieno/MYCTF-Challenge README (author notes for the 2018 baby-lea and toddler-notakto challenges)",
+              "type": "other",
+              "url": "https://github.com/oalieno/MYCTF-Challenge"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 17,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/bamboofox-ctf/2018",
+          "status": "completed"
+        },
         "2019": {
           "archived": false,
           "date_end": "2020-01-01",
