@@ -51,6 +51,47 @@
       "organizer": "N0H4TS / Div0-N0H4TS",
       "url": "https://cyberleague.co/",
       "years": {
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "cloud": 2,
+            "crypto": 3,
+            "forensics": 4,
+            "misc": 3,
+            "osint": 1,
+            "pwn": 4,
+            "rev": 1,
+            "web": 2
+          },
+          "challenge_count": 20,
+          "date_end": "2025-01-12",
+          "date_start": "2025-01-11",
+          "name": "CyberLeague 2025",
+          "participant_count": 62,
+          "refs": [
+            {
+              "title": "CTFtime event 2530",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2530/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/CyberLeague/2025"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 20,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/cyber-league/2025",
+          "status": "completed"
+        },
         "2026": {
           "archived": false,
           "date_end": "2026-10-16",
@@ -97,12 +138,13 @@
         "2022": {
           "archived": true,
           "category_counts": {
-            "crypto": 7,
-            "pwn": 5,
-            "rev": 6,
-            "web": 2
+            "crypto": 13,
+            "misc": 8,
+            "pwn": 10,
+            "rev": 17,
+            "web": 10
           },
-          "challenge_count": 20,
+          "challenge_count": 58,
           "name": "Grey Cat The Flag 2022",
           "refs": [
             {
@@ -123,7 +165,7 @@
           ],
           "rounds": [
             {
-              "challenge_count": 20,
+              "challenge_count": 58,
               "delivery": "online",
               "id": "main",
               "name": "Main",
@@ -137,11 +179,12 @@
           "archived": true,
           "category_counts": {
             "crypto": 9,
+            "misc": 4,
             "pwn": 7,
-            "rev": 4,
-            "web": 7
+            "rev": 5,
+            "web": 9
           },
-          "challenge_count": 27,
+          "challenge_count": 34,
           "name": "Grey Cat The Flag 2023",
           "refs": [
             {
@@ -162,7 +205,7 @@
           ],
           "rounds": [
             {
-              "challenge_count": 27,
+              "challenge_count": 34,
               "delivery": "online",
               "id": "qualification",
               "name": "Qualifiers",
@@ -177,13 +220,13 @@
           "category_counts": {
             "adventure": 5,
             "blockchain": 4,
-            "crypto": 6,
-            "misc": 8,
+            "crypto": 7,
+            "misc": 10,
             "pwn": 6,
-            "rev": 6,
-            "web": 5
+            "rev": 8,
+            "web": 6
           },
-          "challenge_count": 40,
+          "challenge_count": 46,
           "name": "Grey Cat The Flag 2024",
           "refs": [
             {
@@ -204,7 +247,7 @@
           ],
           "rounds": [
             {
-              "challenge_count": 40,
+              "challenge_count": 46,
               "delivery": "online",
               "id": "qualification",
               "name": "Qualifiers",
@@ -220,13 +263,13 @@
             "blockchain": 2,
             "crypto": 4,
             "forensics": 3,
-            "misc": 8,
-            "osint": 2,
+            "misc": 9,
+            "osint": 4,
             "pwn": 3,
             "rev": 4,
             "web": 4
           },
-          "challenge_count": 30,
+          "challenge_count": 33,
           "name": "Grey Cat The Flag 2025",
           "refs": [
             {
@@ -247,7 +290,7 @@
           ],
           "rounds": [
             {
-              "challenge_count": 30,
+              "challenge_count": 33,
               "delivery": "online",
               "id": "main",
               "name": "Main",
@@ -261,14 +304,14 @@
           "archived": true,
           "category_counts": {
             "ai": 4,
-            "crypto": 4,
+            "crypto": 5,
             "forensics": 5,
-            "misc": 5,
-            "pwn": 4,
-            "rev": 5,
-            "web": 4
+            "misc": 6,
+            "pwn": 5,
+            "rev": 7,
+            "web": 6
           },
-          "challenge_count": 31,
+          "challenge_count": 38,
           "date_end": "2026-06-28",
           "date_start": "2026-05-30",
           "name": "Grey Cat The Flag 2026",
@@ -291,7 +334,7 @@
           ],
           "rounds": [
             {
-              "challenge_count": 31,
+              "challenge_count": 38,
               "delivery": "online",
               "id": "qualification",
               "name": "Qualifiers",
@@ -321,6 +364,78 @@
       "organizer": "Interpoly",
       "url": "https://lagncra.sh/",
       "years": {
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 10,
+            "forensics": 12,
+            "misc": 8,
+            "osint": 3,
+            "pwn": 6,
+            "rev": 7,
+            "web": 5
+          },
+          "challenge_count": 51,
+          "name": "Lag and Crash 4.0",
+          "refs": [
+            {
+              "title": "Lag and Crash 4.0 challenge repository",
+              "type": "official_repository",
+              "url": "https://github.com/Lag-and-Crash/2024"
+            },
+            {
+              "title": "Lag and Crash 4.0 website (as referenced by repository)",
+              "type": "official_website",
+              "url": "https://lagncra.sh/"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 51,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/lag-and-crash/2024",
+          "status": "completed"
+        },
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 10,
+            "forensics": 9,
+            "misc": 11,
+            "osint": 10,
+            "pwn": 9,
+            "rev": 8,
+            "web": 9
+          },
+          "challenge_count": 66,
+          "name": "Lag and Crash 5.0",
+          "refs": [
+            {
+              "title": "Lag and Crash 5.0 public challenge repository",
+              "type": "official_repository",
+              "url": "https://github.com/Lag-and-Crash/2025-public"
+            },
+            {
+              "title": "Lag and Crash 5.0 website (as referenced by repository)",
+              "type": "official_website",
+              "url": "https://lagncra.sh"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 66,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/lag-and-crash/2025",
+          "status": "completed"
+        },
         "2026": {
           "archived": true,
           "category_counts": {
@@ -373,11 +488,15 @@
           "archived": true,
           "category_counts": {
             "crypto": 9,
+            "forensics": 3,
+            "misc": 6,
+            "osint": 5,
             "pwn": 7,
             "rev": 8,
-            "web": 8
+            "smart-contracts": 5,
+            "web": 12
           },
-          "challenge_count": 32,
+          "challenge_count": 55,
           "date_end": "2022-06-05",
           "date_start": "2022-06-03",
           "name": "SEETF 2022",
@@ -395,7 +514,7 @@
           ],
           "rounds": [
             {
-              "challenge_count": 32,
+              "challenge_count": 55,
               "delivery": "online",
               "id": "main",
               "name": "Main",
@@ -408,13 +527,14 @@
         "2023": {
           "archived": true,
           "category_counts": {
-            "blockchain": 4,
+            "blockchain": 7,
             "crypto": 12,
-            "pwn": 5,
-            "rev": 8,
-            "web": 12
+            "misc": 9,
+            "pwn": 6,
+            "rev": 16,
+            "web": 14
           },
-          "challenge_count": 41,
+          "challenge_count": 64,
           "date_end": "2023-06-12",
           "date_start": "2023-06-10",
           "name": "SEETF 2023",
@@ -432,7 +552,7 @@
           ],
           "rounds": [
             {
-              "challenge_count": 41,
+              "challenge_count": 64,
               "delivery": "online",
               "id": "main",
               "name": "Main",
