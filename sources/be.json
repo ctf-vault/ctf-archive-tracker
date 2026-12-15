@@ -1,6 +1,135 @@
 {
   "country": "BE",
-  "events": [],
+  "events": [
+    {
+      "id": "1337up",
+      "name": "1337UP",
+      "organizer": "Intigriti",
+      "url": "https://ctf.intigriti.io/",
+      "years": {
+        "2022": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 4,
+            "mobile": 1,
+            "pwn": 5,
+            "rev": 2,
+            "web": 3
+          },
+          "challenge_count": 15,
+          "date_end": "2022-03-12",
+          "date_start": "2022-03-11",
+          "name": "1337UP 2022",
+          "participant_count": 114,
+          "refs": [
+            {
+              "title": "CTFtime event 1597",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1597/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/1337UP/2022"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 15,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/1337up/2022",
+          "status": "completed"
+        },
+        "2023": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 6,
+            "game": 3,
+            "misc": 6,
+            "mobile": 1,
+            "pwn": 5,
+            "rev": 10,
+            "web": 2
+          },
+          "challenge_count": 33,
+          "date_end": "2023-11-18",
+          "date_start": "2023-11-17",
+          "name": "1337UP 2023",
+          "participant_count": 150,
+          "refs": [
+            {
+              "title": "CTFtime event 2134",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2134/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/1337UP/2023"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 33,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/1337up/2023",
+          "status": "completed"
+        },
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 5,
+            "forensics": 5,
+            "game": 5,
+            "misc": 6,
+            "mobile": 3,
+            "osint": 4,
+            "pwn": 8,
+            "rev": 4,
+            "web": 6
+          },
+          "challenge_count": 46,
+          "date_end": "2024-11-16",
+          "date_start": "2024-11-15",
+          "name": "1337UP 2024",
+          "participant_count": 209,
+          "refs": [
+            {
+              "title": "CTFtime event 2446",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2446/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/1337UP/2024"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 46,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/1337up/2024",
+          "status": "completed"
+        }
+      }
+    }
+  ],
   "id": "be",
   "name": "Belgium"
 }
