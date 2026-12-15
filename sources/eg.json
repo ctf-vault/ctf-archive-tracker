@@ -85,7 +85,7 @@
       }
     },
     {
-      "id": "arabsecuritycyberwargames",
+      "id": "arabsecurity-cyber-wargames",
       "name": "ArabSecurityCyberWargames",
       "organizer": "Arab Security Cyber Wargames",
       "url": "https://www.ascyberwargames.com/ascwgs2023/",
@@ -123,7 +123,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/arabsecuritycyberwargames/2023",
+          "slug": "competitions/arabsecurity-cyber-wargames/2023",
           "status": "completed"
         }
       }
