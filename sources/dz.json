@@ -2,7 +2,7 @@
   "country": "DZ",
   "events": [
     {
-      "id": "bsidesalgiers",
+      "id": "bsides-algiers",
       "name": "BSidesAlgiers",
       "organizer": "Sudo_root",
       "url": "https://bsides-algiers-2k25.shellmates.club/",
@@ -38,7 +38,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/bsidesalgiers/2020",
+          "slug": "competitions/bsides-algiers/2020",
           "status": "completed"
         },
         "2023": {
@@ -75,7 +75,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/bsidesalgiers/2023",
+          "slug": "competitions/bsides-algiers/2023",
           "status": "completed"
         },
         "2025": {
@@ -115,13 +115,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/bsidesalgiers/2025",
+          "slug": "competitions/bsides-algiers/2025",
           "status": "completed"
         }
       }
     },
     {
-      "id": "gdgalgiers",
+      "id": "gdg-algiers-ctf",
       "name": "GDGAlgiers",
       "organizer": "CyberErudites",
       "url": "https://ctf.gdgalgiers.com/",
@@ -161,13 +161,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/gdgalgiers/2022",
+          "slug": "competitions/gdg-algiers-ctf/2022",
           "status": "completed"
         }
       }
     },
     {
-      "id": "nexhunt",
+      "id": "nexhunt-ctf",
       "name": "NexHunt",
       "organizer": "Nexus Team",
       "url": "https://nexus-security.club/",
@@ -211,7 +211,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/nexhunt/2025",
+          "slug": "competitions/nexhunt-ctf/2025",
           "status": "completed"
         }
       }
