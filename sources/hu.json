@@ -2,7 +2,7 @@
   "country": "HU",
   "events": [
     {
-      "id": "spamandflags",
+      "id": "spam-and-flags",
       "name": "SpamAndFlags",
       "organizer": "!SpamAndHex",
       "url": "https://spamandhex.com/ctf",
@@ -38,7 +38,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/spamandflags/2020",
+          "slug": "competitions/spam-and-flags/2020",
           "status": "completed"
         }
       }
