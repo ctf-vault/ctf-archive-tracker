@@ -91,7 +91,7 @@
       }
     },
     {
-      "id": "newyear",
+      "id": "newyear-ctf",
       "name": "NewYear",
       "organizer": "Beavers0",
       "url": "http://ctf-spcs.mf.grsu.by/",
@@ -130,7 +130,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/newyear/2024",
+          "slug": "competitions/newyear-ctf/2024",
           "status": "completed"
         },
         "2026": {
@@ -169,7 +169,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/newyear/2026",
+          "slug": "competitions/newyear-ctf/2026",
           "status": "completed"
         }
       }
