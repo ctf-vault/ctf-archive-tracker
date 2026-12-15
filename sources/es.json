@@ -49,7 +49,7 @@
       }
     },
     {
-      "id": "thehackerconclave",
+      "id": "the-hacker-conclave",
       "name": "TheHackerConclave",
       "organizer": "C0nclav3",
       "url": "https://ctf.thehackerconclave.es/",
@@ -87,7 +87,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/thehackerconclave/2024",
+          "slug": "competitions/the-hacker-conclave/2024",
           "status": "completed"
         }
       }
