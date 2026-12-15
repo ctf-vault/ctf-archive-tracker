@@ -2,7 +2,7 @@
   "country": "CH",
   "events": [
     {
-      "id": "hauntedpumpkin",
+      "id": "haunted-pumpkin-ctf",
       "name": "HauntedPumpkin",
       "organizer": "OSINT Switzerland",
       "url": "https://osintswitzerland.ch/events/haunted-pumpkin-ctf",
@@ -38,7 +38,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/hauntedpumpkin/2025",
+          "slug": "competitions/haunted-pumpkin-ctf/2025",
           "status": "completed"
         }
       }
