@@ -825,7 +825,7 @@
       }
     },
     {
-      "id": "bsidesahmedabad",
+      "id": "bsides-ahmedabad-ctf",
       "name": "BSides Ahmedabad",
       "organizer": "zer0pts",
       "url": "https://score.bsidesahmedabad.in/",
@@ -861,7 +861,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/bsidesahmedabad/2020",
+          "slug": "competitions/bsides-ahmedabad-ctf/2020",
           "status": "completed"
         },
         "2021": {
@@ -898,13 +898,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/bsidesahmedabad/2021",
+          "slug": "competitions/bsides-ahmedabad-ctf/2021",
           "status": "completed"
         }
       }
     },
     {
-      "id": "bsidesdelhi",
+      "id": "bsides-delhi-ctf",
       "name": "BSides Delhi",
       "organizer": "c0d3_h4cki05_",
       "url": "https://ctf.bsidesdelhi.in/",
@@ -940,7 +940,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/bsidesdelhi/2018",
+          "slug": "competitions/bsides-delhi-ctf/2018",
           "status": "completed"
         },
         "2020": {
@@ -974,13 +974,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/bsidesdelhi/2020",
+          "slug": "competitions/bsides-delhi-ctf/2020",
           "status": "completed"
         }
       }
     },
     {
-      "id": "bsidesindore",
+      "id": "bsides-indore-ctf",
       "name": "BSides Indore",
       "organizer": "BSides Indore",
       "url": "http://ctf.bsidesindore.in/",
@@ -1018,13 +1018,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/bsidesindore/2023",
+          "slug": "competitions/bsides-indore-ctf/2023",
           "status": "completed"
         }
       }
     },
     {
-      "id": "bsidesmumbai",
+      "id": "bsides-mumbai-ctf",
       "name": "BSides Mumbai",
       "organizer": "DarkArmy",
       "url": "https://ctf.bsidesmumbai.in/",
@@ -1062,7 +1062,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/bsidesmumbai/2022",
+          "slug": "competitions/bsides-mumbai-ctf/2022",
           "status": "completed"
         },
         "2024": {
@@ -1099,7 +1099,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/bsidesmumbai/2024",
+          "slug": "competitions/bsides-mumbai-ctf/2024",
           "status": "completed"
         },
         "2025": {
@@ -1137,13 +1137,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/bsidesmumbai/2025",
+          "slug": "competitions/bsides-mumbai-ctf/2025",
           "status": "completed"
         }
       }
     },
     {
-      "id": "bsidesnoida",
+      "id": "bsides-noida-ctf",
       "name": "BSides Noida",
       "organizer": "DarkArmy",
       "url": "https://ctf.bsidesnoida.in/",
@@ -1182,7 +1182,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/bsidesnoida/2021",
+          "slug": "competitions/bsides-noida-ctf/2021",
           "status": "completed"
         }
       }
@@ -2418,7 +2418,7 @@
       }
     },
     {
-      "id": "grep",
+      "id": "grep-ctf",
       "name": "GREP",
       "organizer": "ckc9759",
       "url": "http://grep.ctf.eng.run/",
@@ -2456,7 +2456,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/grep/2023",
+          "slug": "competitions/grep-ctf/2023",
           "status": "completed"
         }
       }
@@ -2848,7 +2848,7 @@
       }
     },
     {
-      "id": "imf",
+      "id": "imf-ctf",
       "name": "IMF",
       "organizer": "IMFCTF",
       "url": "https://missionimpossiblectf2025.vercel.app/",
@@ -2887,7 +2887,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/imf/2025",
+          "slug": "competitions/imf-ctf/2025",
           "status": "completed"
         }
       }
@@ -3194,7 +3194,7 @@
       }
     },
     {
-      "id": "init",
+      "id": "init-ctf",
       "name": "InIt",
       "organizer": "Hackers_In_India",
       "url": "https://hackersinindia.com/init-ctf",
@@ -3234,13 +3234,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/init/2026",
+          "slug": "competitions/init-ctf/2026",
           "status": "completed"
         }
       }
     },
     {
-      "id": "iron",
+      "id": "iron-ctf",
       "name": "IRON",
       "organizer": "1nf1n1ty",
       "url": "https://ctf.1nf1n1ty.team/",
@@ -3283,13 +3283,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/iron/2024",
+          "slug": "competitions/iron-ctf/2024",
           "status": "completed"
         }
       }
     },
     {
-      "id": "jade",
+      "id": "jade-ctf",
       "name": "Jade",
       "organizer": "BIT CRIMINALS",
       "url": "https://jadectf.concetto.in/",
@@ -3328,13 +3328,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/jade/2022",
+          "slug": "competitions/jade-ctf/2022",
           "status": "completed"
         }
       }
     },
     {
-      "id": "kashi",
+      "id": "kashi-ctf",
       "name": "Kashi",
       "organizer": "Codefest",
       "url": "https://kashictf.iitbhucybersec.in/",
@@ -3375,7 +3375,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/kashi/2025",
+          "slug": "competitions/kashi-ctf/2025",
           "status": "completed"
         },
         "2026": {
@@ -3416,7 +3416,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/kashi/2026",
+          "slug": "competitions/kashi-ctf/2026",
           "status": "completed"
         }
       }
@@ -3855,7 +3855,7 @@
       }
     },
     {
-      "id": "nullconhackim",
+      "id": "nullcon-hackim",
       "name": "nullconHackIM",
       "organizer": "ENOFLAG",
       "url": "https://ctf.nullcon.net/",
@@ -3891,7 +3891,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/nullconhackim/2018",
+          "slug": "competitions/nullcon-hackim/2018",
           "status": "completed"
         },
         "2019": {
@@ -3925,7 +3925,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/nullconhackim/2019",
+          "slug": "competitions/nullcon-hackim/2019",
           "status": "completed"
         },
         "2022": {
@@ -3960,7 +3960,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/nullconhackim/2022",
+          "slug": "competitions/nullcon-hackim/2022",
           "status": "completed"
         },
         "2023": {
@@ -4035,7 +4035,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/nullconhackim/2025",
+          "slug": "competitions/nullcon-hackim/2025",
           "status": "completed"
         },
         "2026": {
@@ -4073,7 +4073,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/nullconhackim/2026",
+          "slug": "competitions/nullcon-hackim/2026",
           "status": "completed"
         }
       }
@@ -4920,7 +4920,7 @@
       }
     },
     {
-      "id": "tamil",
+      "id": "tamil-ctf",
       "name": "Tamil",
       "organizer": "Tamil CTF",
       "url": "https://ctf.tamilctf.com/",
@@ -4958,13 +4958,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/tamil/2021",
+          "slug": "competitions/tamil-ctf/2021",
           "status": "completed"
         }
       }
     },
     {
-      "id": "theodyssey",
+      "id": "the-odyssey-ctf",
       "name": "TheOdyssey",
       "organizer": "HackArmour",
       "url": "https://odyssey.hackrocks.com/",
@@ -5003,13 +5003,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/theodyssey/2023",
+          "slug": "competitions/the-odyssey-ctf/2023",
           "status": "completed"
         }
       }
     },
     {
-      "id": "traceathenaosint",
+      "id": "trace-athena-osint",
       "name": "TraceAthenaOSINT",
       "organizer": "Athena-CTF",
       "url": "https://trace.athena-ctf.com/",
@@ -5044,7 +5044,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/traceathenaosint/2026",
+          "slug": "competitions/trace-athena-osint/2026",
           "status": "completed"
         }
       }
