@@ -177,7 +177,7 @@
       }
     },
     {
-      "id": "hackforachange",
+      "id": "hack-for-a-change",
       "name": "HackForAChange",
       "organizer": "Hack for a Change",
       "url": "https://www.hackforachange.org/",
@@ -213,7 +213,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/hackforachange/2026",
+          "slug": "competitions/hack-for-a-change/2026",
           "status": "completed"
         }
       }
