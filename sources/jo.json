@@ -2,7 +2,7 @@
   "country": "JO",
   "events": [
     {
-      "id": "0xv01d",
+      "id": "0xv01d-ctf",
       "name": "0xV01D",
       "organizer": "OxV01D",
       "url": "https://0xv01d-ctf.xyz/",
@@ -53,7 +53,7 @@
       }
     },
     {
-      "id": "deadsec",
+      "id": "deadsec-ctf",
       "name": "DeadSec",
       "organizer": "DeadSec",
       "url": "https://www.deadsec.xyz/",
@@ -92,7 +92,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/deadsec/2023",
+          "slug": "competitions/deadsec-ctf/2023",
           "status": "completed"
         },
         "2024": {
@@ -129,7 +129,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/deadsec/2024",
+          "slug": "competitions/deadsec-ctf/2024",
           "status": "completed"
         },
         "2025": {
@@ -168,13 +168,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/deadsec/2025",
+          "slug": "competitions/deadsec-ctf/2025",
           "status": "completed"
         }
       }
     },
     {
-      "id": "pwnsec",
+      "id": "pwnsec-ctf",
       "name": "PwnSec",
       "organizer": "PwnSec",
       "url": "https://pwnsec.ctf.ae/",
@@ -216,7 +216,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/pwnsec/2024",
+          "slug": "competitions/pwnsec-ctf/2024",
           "status": "completed"
         },
         "2025": {
@@ -257,7 +257,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/pwnsec/2025",
+          "slug": "competitions/pwnsec-ctf/2025",
           "status": "completed"
         },
         "2026": {
@@ -294,13 +294,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/pwnsec/2026",
+          "slug": "competitions/pwnsec-ctf/2026",
           "status": "completed"
         }
       }
     },
     {
-      "id": "qnqsec",
+      "id": "qnqsec-ctf",
       "name": "QnQSec",
       "organizer": "QnQSec",
       "url": "https://ctf.qnqsec.team/",
@@ -345,7 +345,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/qnqsec/2025",
+          "slug": "competitions/qnqsec-ctf/2025",
           "status": "completed"
         }
       }
