@@ -51,7 +51,7 @@
       }
     },
     {
-      "id": "blackhatmea",
+      "id": "blackhat-mea-ctf",
       "name": "BlackhatMEA",
       "organizer": "SAFCSP",
       "url": "https://blackhatmea.com/capture-the-flag",
@@ -90,7 +90,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/blackhatmea/2022",
+          "slug": "competitions/blackhat-mea-ctf/2022",
           "status": "completed"
         }
       }
