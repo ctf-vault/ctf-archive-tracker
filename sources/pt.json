@@ -2,7 +2,7 @@
   "country": "PT",
   "events": [
     {
-      "id": "uacws",
+      "id": "ua-cws-ctf",
       "name": "UACWS",
       "organizer": "UAC",
       "url": "https://cybersecweek.ua.pt/",
@@ -40,7 +40,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/uacws/2022",
+          "slug": "competitions/ua-cws-ctf/2022",
           "status": "completed"
         }
       }
