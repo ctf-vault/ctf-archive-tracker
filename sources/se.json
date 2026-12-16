@@ -2,7 +2,7 @@
   "country": "SE",
   "events": [
     {
-      "id": "cratectf",
+      "id": "crate-ctf",
       "name": "CrateCTF",
       "organizer": "Crate-CTF",
       "url": "https://foi.se/cratectf",
@@ -43,7 +43,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/cratectf/2024",
+          "slug": "competitions/crate-ctf/2024",
           "status": "completed"
         },
         "2025": {
@@ -82,13 +82,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/cratectf/2025",
+          "slug": "competitions/crate-ctf/2025",
           "status": "completed"
         }
       }
     },
     {
-      "id": "midnightsun",
+      "id": "midnight-sun-ctf",
       "name": "MidnightSun",
       "organizer": "HackingForSoju",
       "url": "https://play.midnightsunctf.com/",
@@ -124,7 +124,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/midnightsun/2019",
+          "slug": "competitions/midnight-sun-ctf/2019",
           "status": "completed"
         },
         "2020": {
@@ -158,7 +158,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/midnightsun/2020",
+          "slug": "competitions/midnight-sun-ctf/2020",
           "status": "completed"
         },
         "2021": {
@@ -195,7 +195,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/midnightsun/2021",
+          "slug": "competitions/midnight-sun-ctf/2021",
           "status": "completed"
         },
         "2022": {
@@ -232,7 +232,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/midnightsun/2022",
+          "slug": "competitions/midnight-sun-ctf/2022",
           "status": "completed"
         },
         "2024": {
@@ -271,7 +271,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/midnightsun/2024",
+          "slug": "competitions/midnight-sun-ctf/2024",
           "status": "completed"
         },
         "2026": {
@@ -307,13 +307,13 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/midnightsun/2026",
+          "slug": "competitions/midnight-sun-ctf/2026",
           "status": "completed"
         }
       }
     },
     {
-      "id": "potluck",
+      "id": "potluck-ctf",
       "name": "Potluck",
       "organizer": "ZetaTwo",
       "url": "https://potluckctf.com/",
@@ -353,13 +353,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/potluck/2023",
+          "slug": "competitions/potluck-ctf/2023",
           "status": "completed"
         }
       }
     },
     {
-      "id": "sec-t",
+      "id": "sec-t-ctf",
       "name": "SEC-T",
       "organizer": "HackingForSoju",
       "url": "https://sect.ctf.rocks/",
@@ -395,13 +395,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/sec-t/2022",
+          "slug": "competitions/sec-t-ctf/2022",
           "status": "completed"
         }
       }
     },
     {
-      "id": "securityfest",
+      "id": "security-fest-ctf",
       "name": "Security Fest",
       "organizer": "HackingForSoju",
       "url": "https://securityfest.ctf.rocks/",
@@ -437,7 +437,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/securityfest/2018",
+          "slug": "competitions/security-fest-ctf/2018",
           "status": "completed"
         },
         "2022": {
@@ -474,7 +474,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/securityfest/2022",
+          "slug": "competitions/security-fest-ctf/2022",
           "status": "completed"
         }
       }
