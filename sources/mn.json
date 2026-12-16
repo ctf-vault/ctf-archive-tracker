@@ -2,7 +2,7 @@
   "country": "MN",
   "events": [
     {
-      "id": "haruulzangi",
+      "id": "haruul-zangi-ctf",
       "name": "Haruulzangi",
       "organizer": "haruulzangi-organizers",
       "url": "https://2026.haruulzangi.mn/",
@@ -43,13 +43,13 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/haruulzangi/2026",
+          "slug": "competitions/haruul-zangi-ctf/2026",
           "status": "completed"
         }
       }
     },
     {
-      "id": "must",
+      "id": "must-ctf",
       "name": "MUST",
       "organizer": "Computer&Communication Security Club",
       "url": "https://ctf.ccs-security.club/",
@@ -90,7 +90,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/must/2023",
+          "slug": "competitions/must-ctf/2023",
           "status": "completed"
         }
       }
