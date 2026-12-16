@@ -2,7 +2,7 @@
   "country": "PK",
   "events": [
     {
-      "id": "airoverflow",
+      "id": "airoverflow-ctf",
       "name": "AirOverflow",
       "organizer": "AirOverFlow",
       "url": "https://ctf.airoverflow.com/",
@@ -43,7 +43,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/airoverflow/2024",
+          "slug": "competitions/airoverflow-ctf/2024",
           "status": "completed"
         }
       }
