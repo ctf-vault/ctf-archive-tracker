@@ -2,7 +2,7 @@
   "country": "KZ",
   "events": [
     {
-      "id": "aitu",
+      "id": "aitu-ctf",
       "name": "AITU",
       "organizer": "FR13NDS TEAM",
       "url": "https://ctf.fr13nds.team/",
@@ -42,7 +42,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/aitu/2026",
+          "slug": "competitions/aitu-ctf/2026",
           "status": "completed"
         }
       }
