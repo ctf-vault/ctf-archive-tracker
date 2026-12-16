@@ -81,7 +81,7 @@
       }
     },
     {
-      "id": "hackzonetunisia",
+      "id": "hack-zone-tunisia",
       "name": "Hack Zone Tunisia",
       "organizer": "pow270",
       "url": "https://hackzone.online/",
@@ -117,7 +117,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/hackzonetunisia/2020",
+          "slug": "competitions/hack-zone-tunisia/2020",
           "status": "completed"
         }
       }
@@ -165,7 +165,7 @@
       }
     },
     {
-      "id": "securinets",
+      "id": "securinets-ctf",
       "name": "Securinets",
       "organizer": "Securinets",
       "url": "https://ctf.securinets.tn/",
@@ -201,7 +201,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/securinets/2019",
+          "slug": "competitions/securinets-ctf/2019",
           "status": "completed"
         },
         "2020": {
@@ -235,7 +235,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/securinets/2020",
+          "slug": "competitions/securinets-ctf/2020",
           "status": "completed"
         },
         "2021": {
@@ -272,7 +272,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/securinets/2021",
+          "slug": "competitions/securinets-ctf/2021",
           "status": "completed"
         },
         "2022": {
@@ -309,7 +309,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/securinets/2022",
+          "slug": "competitions/securinets-ctf/2022",
           "status": "completed"
         },
         "2023": {
@@ -347,7 +347,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/securinets/2023",
+          "slug": "competitions/securinets-ctf/2023",
           "status": "completed"
         },
         "2024": {
@@ -385,7 +385,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/securinets/2024",
+          "slug": "competitions/securinets-ctf/2024",
           "status": "completed"
         },
         "2025": {
@@ -424,7 +424,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/securinets/2025",
+          "slug": "competitions/securinets-ctf/2025",
           "status": "completed"
         },
         "2026": {
@@ -465,7 +465,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/securinets/2026",
+          "slug": "competitions/securinets-ctf/2026",
           "status": "completed"
         }
       }
