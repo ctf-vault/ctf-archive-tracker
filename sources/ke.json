@@ -2,7 +2,7 @@
   "country": "KE",
   "events": [
     {
-      "id": "p3rf3ctr00t",
+      "id": "p3rf3ctr00t-ctf",
       "name": "P3rf3ctr00t",
       "organizer": "p3rf3ctr00t_ke",
       "url": "https://ctf.perfectroot.wiki/",
@@ -47,7 +47,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/p3rf3ctr00t/2025",
+          "slug": "competitions/p3rf3ctr00t-ctf/2025",
           "status": "completed"
         }
       }
