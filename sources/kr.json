@@ -2,7 +2,7 @@
   "country": "KR",
   "events": [
     {
-      "id": "codegate",
+      "id": "codegate-ctf",
       "name": "Codegate",
       "organizer": "CODEGATE",
       "url": "http://ctf.codegate.org/",
@@ -55,7 +55,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/codegate/2018",
+          "slug": "competitions/codegate-ctf/2018",
           "status": "completed"
         },
         "2019": {
@@ -106,7 +106,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/codegate/2019",
+          "slug": "competitions/codegate-ctf/2019",
           "status": "completed"
         },
         "2022": {
@@ -160,7 +160,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/codegate/2022",
+          "slug": "competitions/codegate-ctf/2022",
           "status": "completed"
         },
         "2023": {
@@ -214,7 +214,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/codegate/2023",
+          "slug": "competitions/codegate-ctf/2023",
           "status": "completed"
         },
         "2024": {
@@ -263,7 +263,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/codegate/2024",
+          "slug": "competitions/codegate-ctf/2024",
           "status": "completed"
         },
         "2025": {
@@ -310,7 +310,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/codegate/2025",
+          "slug": "competitions/codegate-ctf/2025",
           "status": "completed"
         },
         "2026": {
@@ -358,13 +358,13 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/codegate/2026",
+          "slug": "competitions/codegate-ctf/2026",
           "status": "completed"
         }
       }
     },
     {
-      "id": "cykor",
+      "id": "cykor-ctf",
       "name": "CyKor",
       "organizer": "CyKOR",
       "url": "https://ctf.cykor.kr/",
@@ -405,13 +405,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/cykor/2025",
+          "slug": "competitions/cykor-ctf/2025",
           "status": "completed"
         }
       }
     },
     {
-      "id": "defenit",
+      "id": "defenit-ctf",
       "name": "Defenit",
       "organizer": "Defenit",
       "url": "https://ctf.defenit.kr/",
@@ -447,13 +447,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/defenit/2020",
+          "slug": "competitions/defenit-ctf/2020",
           "status": "completed"
         }
       }
     },
     {
-      "id": "dreamhack",
+      "id": "dreamhack-ctf",
       "name": "Dreamhack CTF",
       "organizer": "Dreamhack",
       "url": "https://dreamhack.io/ctf/656",
@@ -491,13 +491,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/dreamhack/2025",
+          "slug": "competitions/dreamhack-ctf/2025",
           "status": "completed"
         }
       }
     },
     {
-      "id": "dreamhackinvitational",
+      "id": "dreamhack-invitational-ctf",
       "name": "DreamhackInvitational",
       "organizer": "Theori",
       "url": "https://dreamhack.io/",
@@ -537,7 +537,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/dreamhackinvitational/2024",
+          "slug": "competitions/dreamhack-invitational-ctf/2024",
           "status": "completed"
         },
         "2025": {
@@ -573,13 +573,13 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/dreamhackinvitational/2025",
+          "slug": "competitions/dreamhack-invitational-ctf/2025",
           "status": "completed"
         }
       }
     },
     {
-      "id": "escape",
+      "id": "escape-ctf",
       "name": "ESCAPE",
       "organizer": "CYB3R_T3N4CI0US",
       "url": "https://ctf.t3n4ci0us.kr/",
@@ -619,13 +619,13 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/escape/2023",
+          "slug": "competitions/escape-ctf/2023",
           "status": "completed"
         }
       }
     },
     {
-      "id": "hackersplayground",
+      "id": "hackers-playground-ctf",
       "name": "Hacker's Playground",
       "organizer": "Samsung Research Security Team",
       "url": "https://playground.sstf.site/",
@@ -661,7 +661,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/hackersplayground/2020",
+          "slug": "competitions/hackers-playground-ctf/2020",
           "status": "completed"
         },
         "2021": {
@@ -697,7 +697,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/hackersplayground/2021",
+          "slug": "competitions/hackers-playground-ctf/2021",
           "status": "completed"
         },
         "2023": {
@@ -735,13 +735,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/hackersplayground/2023",
+          "slug": "competitions/hackers-playground-ctf/2023",
           "status": "completed"
         }
       }
     },
     {
-      "id": "hayyim",
+      "id": "hayyim-ctf",
       "name": "Hayyim",
       "organizer": "Hayyim Security",
       "url": "http://ctf.hayyimsecurity.com/",
@@ -779,13 +779,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/hayyim/2022",
+          "slug": "competitions/hayyim-ctf/2022",
           "status": "completed"
         }
       }
     },
     {
-      "id": "layer7",
+      "id": "layer7-ctf",
       "name": "Layer7",
       "organizer": "Layer7 CTF",
       "url": "http://ctf.layer7.kr/",
@@ -821,7 +821,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/layer7/2019",
+          "slug": "competitions/layer7-ctf/2019",
           "status": "completed"
         },
         "2020": {
@@ -855,13 +855,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/layer7/2020",
+          "slug": "competitions/layer7-ctf/2020",
           "status": "completed"
         }
       }
     },
     {
-      "id": "t3n4ci0us",
+      "id": "t3n4ci0us-ctf",
       "name": "T3N4CI0US",
       "organizer": "CYB3R_T3N4CI0US",
       "url": "https://ctf.h4ck1ng.me/",
@@ -898,7 +898,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/t3n4ci0us/2022",
+          "slug": "competitions/t3n4ci0us-ctf/2022",
           "status": "completed"
         }
       }
