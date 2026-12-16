@@ -81,7 +81,7 @@
       }
     },
     {
-      "id": "e0f",
+      "id": "e0f-ctf",
       "name": "E0F",
       "organizer": "Group 0x1A",
       "url": "https://ctf.e0f.team/",
@@ -117,7 +117,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/e0f/2026",
+          "slug": "competitions/e0f-ctf/2026",
           "status": "completed"
         }
       }
