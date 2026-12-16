@@ -2,7 +2,7 @@
   "country": "MA",
   "events": [
     {
-      "id": "akasec",
+      "id": "akasec-ctf",
       "name": "Akasec",
       "organizer": "1337 KH",
       "url": "https://ctf.akasec.club/",
@@ -44,13 +44,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/akasec/2024",
+          "slug": "competitions/akasec-ctf/2024",
           "status": "completed"
         }
       }
     },
     {
-      "id": "ofppt",
+      "id": "ofppt-ctf",
       "name": "OFPPT",
       "organizer": "yolocoders",
       "url": "https://www.ofppt-ctf.com/",
@@ -89,7 +89,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/ofppt/2022",
+          "slug": "competitions/ofppt-ctf/2022",
           "status": "completed"
         }
       }
