@@ -2,7 +2,7 @@
   "country": "NP",
   "events": [
     {
-      "id": "hackastra",
+      "id": "hackastra-ctf",
       "name": "HackAstra",
       "organizer": "Ethical HCK",
       "url": "https://ctf.hackastra.tech/",
@@ -43,7 +43,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/hackastra/2026",
+          "slug": "competitions/hackastra-ctf/2026",
           "status": "completed"
         }
       }
