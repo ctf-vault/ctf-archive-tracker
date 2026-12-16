@@ -4,20 +4,166 @@
     {
       "id": "crate-ctf",
       "name": "CrateCTF",
-      "organizer": "Crate-CTF",
+      "organizer": "Swedish Defence Research Agency (FOI)",
       "url": "https://foi.se/cratectf",
       "years": {
+        "2020": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 3,
+            "forensics": 1,
+            "misc": 2,
+            "pwn": 4,
+            "rev": 3,
+            "web": 1
+          },
+          "challenge_count": 14,
+          "name": "Crate-CTF 2020",
+          "refs": [
+            {
+              "title": "Official Crate-CTF challenge repository",
+              "type": "official_repository",
+              "url": "https://github.com/CrateOrg/crate-ctf/tree/5a73287ce3a64af87c5bbe073a3f6d5c80c45eab/2020"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 14,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/crate-ctf/2020",
+          "status": "completed",
+          "writeups": [
+            {
+              "title": "Crate-CTF 2020 facit (writeups, Swedish)",
+              "url": "https://github.com/CrateOrg/crate-ctf/blob/5a73287ce3a64af87c5bbe073a3f6d5c80c45eab/2020/facit.md"
+            }
+          ]
+        },
+        "2021": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 4,
+            "forensics": 5,
+            "misc": 3,
+            "pwn": 4,
+            "rev": 4,
+            "web": 4
+          },
+          "challenge_count": 24,
+          "name": "Crate-CTF 2021",
+          "refs": [
+            {
+              "title": "Official Crate-CTF challenge repository",
+              "type": "official_repository",
+              "url": "https://github.com/CrateOrg/crate-ctf/tree/5a73287ce3a64af87c5bbe073a3f6d5c80c45eab/2021"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 24,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/crate-ctf/2021",
+          "status": "completed",
+          "writeups": [
+            {
+              "title": "Crate-CTF 2021 facit (writeups, Swedish)",
+              "url": "https://github.com/CrateOrg/crate-ctf/blob/5a73287ce3a64af87c5bbe073a3f6d5c80c45eab/2021/facit.md"
+            }
+          ]
+        },
+        "2022": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 3,
+            "forensics": 5,
+            "misc": 6,
+            "pwn": 2,
+            "rev": 3,
+            "web": 3
+          },
+          "challenge_count": 22,
+          "name": "Crate-CTF 2022",
+          "refs": [
+            {
+              "title": "Official Crate-CTF challenge repository",
+              "type": "official_repository",
+              "url": "https://github.com/CrateOrg/crate-ctf/tree/5a73287ce3a64af87c5bbe073a3f6d5c80c45eab/2022"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 22,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/crate-ctf/2022",
+          "status": "completed",
+          "writeups": [
+            {
+              "title": "Crate-CTF 2022 facit (writeups, Swedish)",
+              "url": "https://github.com/CrateOrg/crate-ctf/blob/5a73287ce3a64af87c5bbe073a3f6d5c80c45eab/2022/facit.md"
+            }
+          ]
+        },
+        "2023": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 2,
+            "forensics": 4,
+            "misc": 6,
+            "osint": 1,
+            "pwn": 3,
+            "rev": 4,
+            "web": 4
+          },
+          "challenge_count": 24,
+          "name": "Crate-CTF 2023",
+          "refs": [
+            {
+              "title": "Official Crate-CTF challenge repository",
+              "type": "official_repository",
+              "url": "https://github.com/CrateOrg/crate-ctf/tree/5a73287ce3a64af87c5bbe073a3f6d5c80c45eab/2023"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 24,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/crate-ctf/2023",
+          "status": "completed",
+          "writeups": [
+            {
+              "title": "Crate-CTF 2023 facit (writeups, Swedish)",
+              "url": "https://github.com/CrateOrg/crate-ctf/blob/5a73287ce3a64af87c5bbe073a3f6d5c80c45eab/2023/facit.md"
+            }
+          ]
+        },
         "2024": {
           "archived": true,
           "category_counts": {
             "crypto": 4,
-            "forensics": 4,
-            "misc": 1,
-            "pwn": 3,
-            "rev": 3,
-            "web": 1
+            "forensics": 5,
+            "misc": 4,
+            "osint": 3,
+            "pwn": 5,
+            "rev": 5,
+            "web": 5
           },
-          "challenge_count": 16,
+          "challenge_count": 31,
           "date_end": "2024-11-16",
           "date_start": "2024-11-16",
           "name": "CrateCTF 2024",
@@ -29,6 +175,11 @@
               "url": "https://ctftime.org/event/2489/"
             },
             {
+              "title": "Official Crate-CTF challenge repository",
+              "type": "official_repository",
+              "url": "https://github.com/CrateOrg/crate-ctf/tree/5a73287ce3a64af87c5bbe073a3f6d5c80c45eab/2024"
+            },
+            {
               "title": "Archive directory",
               "type": "third_party_archive",
               "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/CrateCTF/2024"
@@ -36,7 +187,7 @@
           ],
           "rounds": [
             {
-              "challenge_count": 16,
+              "challenge_count": 31,
               "delivery": "online",
               "id": "main",
               "name": "Main",
@@ -44,19 +195,27 @@
             }
           ],
           "slug": "competitions/crate-ctf/2024",
-          "status": "completed"
+          "status": "completed",
+          "writeups": [
+            {
+              "title": "Crate-CTF 2024 facit (writeups, Swedish)",
+              "url": "https://github.com/CrateOrg/crate-ctf/blob/5a73287ce3a64af87c5bbe073a3f6d5c80c45eab/2024/facit.md"
+            }
+          ]
         },
         "2025": {
           "archived": true,
           "category_counts": {
             "crypto": 3,
             "forensics": 3,
-            "misc": 4,
-            "pwn": 7,
+            "misc": 8,
+            "network": 2,
+            "osint": 1,
+            "pwn": 9,
             "rev": 3,
-            "web": 1
+            "web": 5
           },
-          "challenge_count": 21,
+          "challenge_count": 34,
           "date_end": "2025-11-15",
           "date_start": "2025-11-15",
           "name": "CrateCTF 2025",
@@ -68,6 +227,11 @@
               "url": "https://ctftime.org/event/2838/"
             },
             {
+              "title": "Official Crate-CTF challenge repository",
+              "type": "official_repository",
+              "url": "https://github.com/CrateOrg/crate-ctf/tree/5a73287ce3a64af87c5bbe073a3f6d5c80c45eab/2025"
+            },
+            {
               "title": "Archive directory",
               "type": "third_party_archive",
               "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/CrateCTF/2025"
@@ -75,7 +239,7 @@
           ],
           "rounds": [
             {
-              "challenge_count": 21,
+              "challenge_count": 34,
               "delivery": "online",
               "id": "main",
               "name": "Main",
@@ -83,7 +247,13 @@
             }
           ],
           "slug": "competitions/crate-ctf/2025",
-          "status": "completed"
+          "status": "completed",
+          "writeups": [
+            {
+              "title": "Crate-CTF 2025 facit (writeups, Swedish)",
+              "url": "https://github.com/CrateOrg/crate-ctf/blob/5a73287ce3a64af87c5bbe073a3f6d5c80c45eab/2025/facit.md"
+            }
+          ]
         }
       }
     },
