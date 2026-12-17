@@ -3,16 +3,22 @@
   "events": [
     {
       "id": "castorsctf",
-      "name": "castors",
+      "name": "castors CTF",
       "organizer": "Cyber Castors",
       "url": "https://castorsctf20.ctfd.io/",
       "years": {
         "2020": {
           "archived": true,
           "category_counts": {
-            "uncategorized": 5
+            "crypto": 9,
+            "forensics": 3,
+            "misc": 4,
+            "programming": 5,
+            "pwn": 5,
+            "rev": 8,
+            "web": 6
           },
-          "challenge_count": 5,
+          "challenge_count": 40,
           "date_end": "2020-05-31",
           "date_start": "2020-05-29",
           "name": "castors 2020",
@@ -24,14 +30,14 @@
               "url": "https://ctftime.org/event/1063/"
             },
             {
-              "title": "Archive directory",
-              "type": "third_party_archive",
-              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/castorsCTF/2020"
+              "title": "Official challenge repository",
+              "type": "official_repository",
+              "url": "https://github.com/cyber-castors/castorsCTF20"
             }
           ],
           "rounds": [
             {
-              "challenge_count": 5,
+              "challenge_count": 40,
               "delivery": "online",
               "id": "main",
               "name": "Main",
