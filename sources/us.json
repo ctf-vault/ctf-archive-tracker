@@ -2,7 +2,7 @@
   "country": "US",
   "events": [
     {
-      "id": "4n0nym0us3",
+      "id": "4n0nym0us3-ctf",
       "name": "4N0NYM0US3",
       "organizer": "WyteHat",
       "url": "https://anony.xn--4z8h.fm/",
@@ -38,7 +38,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/4n0nym0us3/2023",
+          "slug": "competitions/4n0nym0us3-ctf/2023",
           "status": "completed"
         }
       }
@@ -437,7 +437,7 @@
       }
     },
     {
-      "id": "appsecvillage",
+      "id": "appsecvillage-ctf",
       "name": "AppSecVillage (CTF)2",
       "organizer": "AppSecVillage",
       "url": "http://appsec-village.ctfd.io/",
@@ -472,13 +472,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/appsecvillage/2020",
+          "slug": "competitions/appsecvillage-ctf/2020",
           "status": "completed"
         }
       }
     },
     {
-      "id": "aptoscodecollision",
+      "id": "aptoscodecollision-ctf",
       "name": "AptosCodeCollision",
       "organizer": "Aptos",
       "url": "https://ctf.aptosfoundation.org/",
@@ -516,13 +516,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/aptoscodecollision/2024",
+          "slug": "competitions/aptoscodecollision-ctf/2024",
           "status": "completed"
         }
       }
     },
     {
-      "id": "atcwintervibescommunity",
+      "id": "atcwintervibescommunity-ctf",
       "name": "ATC Winter Vibes Community CTF",
       "organizer": "ATC CTF Team",
       "url": "https://atcwintervibesctf.com/",
@@ -561,7 +561,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/atcwintervibescommunity/2026",
+          "slug": "competitions/atcwintervibescommunity-ctf/2026",
           "status": "completed"
         }
       }
@@ -609,7 +609,7 @@
       }
     },
     {
-      "id": "b01lers",
+      "id": "b01lers-ctf",
       "name": "b01lers",
       "organizer": "b01lers",
       "url": "https://b01lersc.tf/",
@@ -645,7 +645,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/b01lers/2020",
+          "slug": "competitions/b01lers-ctf/2020",
           "status": "completed"
         },
         "2021": {
@@ -682,7 +682,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/b01lers/2021",
+          "slug": "competitions/b01lers-ctf/2021",
           "status": "completed"
         },
         "2022": {
@@ -719,7 +719,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/b01lers/2022",
+          "slug": "competitions/b01lers-ctf/2022",
           "status": "completed"
         },
         "2023": {
@@ -756,7 +756,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/b01lers/2023",
+          "slug": "competitions/b01lers-ctf/2023",
           "status": "completed"
         },
         "2024": {
@@ -795,7 +795,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/b01lers/2024",
+          "slug": "competitions/b01lers-ctf/2024",
           "status": "completed"
         },
         "2025": {
@@ -834,7 +834,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/b01lers/2025",
+          "slug": "competitions/b01lers-ctf/2025",
           "status": "completed"
         },
         "2026": {
@@ -874,7 +874,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/b01lers/2026",
+          "slug": "competitions/b01lers-ctf/2026",
           "status": "completed"
         }
       }
@@ -1078,7 +1078,7 @@
       }
     },
     {
-      "id": "bearcat",
+      "id": "bearcat-ctf",
       "name": "Bearcat",
       "organizer": "Cyber@UC",
       "url": "https://bearcatctf.io/",
@@ -1120,7 +1120,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/bearcat/2024",
+          "slug": "competitions/bearcat-ctf/2024",
           "status": "completed"
         },
         "2025": {
@@ -1159,7 +1159,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/bearcat/2025",
+          "slug": "competitions/bearcat-ctf/2025",
           "status": "completed"
         },
         "2026": {
@@ -1198,7 +1198,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/bearcat/2026",
+          "slug": "competitions/bearcat-ctf/2026",
           "status": "completed"
         }
       }
@@ -1251,7 +1251,7 @@
       }
     },
     {
-      "id": "block",
+      "id": "block-ctf",
       "name": "Block",
       "organizer": "Square",
       "url": "https://2024.blockctf.com/",
@@ -1287,7 +1287,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/block/2020",
+          "slug": "competitions/block-ctf/2020",
           "status": "completed"
         },
         "2021": {
@@ -1324,7 +1324,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/block/2021",
+          "slug": "competitions/block-ctf/2021",
           "status": "completed"
         },
         "2022": {
@@ -1361,7 +1361,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/block/2022",
+          "slug": "competitions/block-ctf/2022",
           "status": "completed"
         },
         "2023": {
@@ -1398,7 +1398,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/block/2023",
+          "slug": "competitions/block-ctf/2023",
           "status": "completed"
         },
         "2024": {
@@ -1435,13 +1435,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/block/2024",
+          "slug": "competitions/block-ctf/2024",
           "status": "completed"
         }
       }
     },
     {
-      "id": "blockharbor",
+      "id": "blockharbor-ctf",
       "name": "BlockHarbor",
       "organizer": "bhctf",
       "url": "https://ctf.blockharbor.io/",
@@ -1479,7 +1479,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/blockharbor/2023",
+          "slug": "competitions/blockharbor-ctf/2023",
           "status": "completed"
         },
         "2024": {
@@ -1516,13 +1516,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/blockharbor/2024",
+          "slug": "competitions/blockharbor-ctf/2024",
           "status": "completed"
         }
       }
     },
     {
-      "id": "bluehens",
+      "id": "bluehens-ctf",
       "name": "BlueHens",
       "organizer": "Blue Hens",
       "url": "https://bluehens.ctfd.io/",
@@ -1593,7 +1593,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/bluehens/2021",
+          "slug": "competitions/bluehens-ctf/2021",
           "status": "completed"
         },
         "2023": {
@@ -1664,7 +1664,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/bluehens/2023",
+          "slug": "competitions/bluehens-ctf/2023",
           "status": "completed"
         },
         "2024": {
@@ -1738,7 +1738,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/bluehens/2024",
+          "slug": "competitions/bluehens-ctf/2024",
           "status": "completed"
         },
         "2026": {
@@ -1811,13 +1811,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/bluehens/2026",
+          "slug": "competitions/bluehens-ctf/2026",
           "status": "completed"
         }
       }
     },
     {
-      "id": "bluewater",
+      "id": "bluewater-ctf",
       "name": "BlueWater",
       "organizer": "Blue Water",
       "url": "https://bw.ctf.ing/",
@@ -1857,7 +1857,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/bluewater/2024",
+          "slug": "competitions/bluewater-ctf/2024",
           "status": "completed"
         }
       }
@@ -1955,7 +1955,7 @@
       }
     },
     {
-      "id": "bsidesbos",
+      "id": "bsidesbos-ctf",
       "name": "BSidesBOS",
       "organizer": "JohnHammond",
       "url": "https://bsidesbos.ctf.games/",
@@ -1991,13 +1991,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/bsidesbos/2020",
+          "slug": "competitions/bsidesbos-ctf/2020",
           "status": "completed"
         }
       }
     },
     {
-      "id": "bsidessf",
+      "id": "bsidessf-ctf",
       "name": "BSidesSF",
       "organizer": "BSidesSF",
       "url": "https://ctf.bsidessf.net/",
@@ -2033,7 +2033,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/bsidessf/2019",
+          "slug": "competitions/bsidessf-ctf/2019",
           "status": "completed"
         },
         "2020": {
@@ -2067,7 +2067,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/bsidessf/2020",
+          "slug": "competitions/bsidessf-ctf/2020",
           "status": "completed"
         },
         "2021": {
@@ -2102,7 +2102,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/bsidessf/2021",
+          "slug": "competitions/bsidessf-ctf/2021",
           "status": "completed"
         },
         "2022": {
@@ -2139,7 +2139,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/bsidessf/2022",
+          "slug": "competitions/bsidessf-ctf/2022",
           "status": "completed"
         },
         "2023": {
@@ -2176,7 +2176,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/bsidessf/2023",
+          "slug": "competitions/bsidessf-ctf/2023",
           "status": "completed"
         },
         "2024": {
@@ -2215,7 +2215,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/bsidessf/2024",
+          "slug": "competitions/bsidessf-ctf/2024",
           "status": "completed"
         },
         "2026": {
@@ -2254,7 +2254,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/bsidessf/2026",
+          "slug": "competitions/bsidessf-ctf/2026",
           "status": "completed"
         }
       }
@@ -2307,7 +2307,7 @@
       }
     },
     {
-      "id": "bucket",
+      "id": "bucket-ctf",
       "name": "Bucket",
       "organizer": "EmergencyBucket",
       "url": "https://ctf.ebucket.dev/",
@@ -2345,7 +2345,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/bucket/2023",
+          "slug": "competitions/bucket-ctf/2023",
           "status": "completed"
         }
       }
@@ -2752,7 +2752,7 @@
       }
     },
     {
-      "id": "chaff",
+      "id": "chaff-ctf",
       "name": "Chaff",
       "organizer": "NYU MESS Lab",
       "url": "https://chaffctf.com/",
@@ -2788,13 +2788,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/chaff/2021",
+          "slug": "competitions/chaff-ctf/2021",
           "status": "completed"
         }
       }
     },
     {
-      "id": "circlecitycon",
+      "id": "circlecitycon-ctf",
       "name": "CircleCityCon",
       "organizer": "b01lers",
       "url": "https://ctf.circlecitycon.com/",
@@ -2833,7 +2833,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/circlecitycon/2021",
+          "slug": "competitions/circlecitycon-ctf/2021",
           "status": "completed"
         }
       }
@@ -3037,7 +3037,7 @@
       }
     },
     {
-      "id": "csaw",
+      "id": "csaw-ctf",
       "name": "CSAW",
       "organizer": "NYUSEC",
       "url": "https://ctf.csaw.io/",
@@ -3073,7 +3073,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/csaw/2017",
+          "slug": "competitions/csaw-ctf/2017",
           "status": "completed"
         },
         "2018": {
@@ -3107,7 +3107,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/csaw/2018",
+          "slug": "competitions/csaw-ctf/2018",
           "status": "completed"
         },
         "2019": {
@@ -3141,7 +3141,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/csaw/2019",
+          "slug": "competitions/csaw-ctf/2019",
           "status": "completed"
         },
         "2020": {
@@ -3175,7 +3175,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/csaw/2020",
+          "slug": "competitions/csaw-ctf/2020",
           "status": "completed"
         },
         "2021": {
@@ -3213,7 +3213,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/csaw/2021",
+          "slug": "competitions/csaw-ctf/2021",
           "status": "completed"
         },
         "2022": {
@@ -3250,7 +3250,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/csaw/2022",
+          "slug": "competitions/csaw-ctf/2022",
           "status": "completed"
         },
         "2023": {
@@ -3290,7 +3290,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/csaw/2023",
+          "slug": "competitions/csaw-ctf/2023",
           "status": "completed"
         },
         "2024": {
@@ -3328,7 +3328,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/csaw/2024",
+          "slug": "competitions/csaw-ctf/2024",
           "status": "completed"
         }
       }
@@ -3429,7 +3429,7 @@
       }
     },
     {
-      "id": "cyberheroines",
+      "id": "cyberheroines-ctf",
       "name": "CyberHeroines",
       "organizer": "FITSEC",
       "url": "https://spaceheroes.ctfd.io/",
@@ -3469,13 +3469,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/cyberheroines/2023",
+          "slug": "competitions/cyberheroines-ctf/2023",
           "status": "completed"
         }
       }
     },
     {
-      "id": "cyberspace",
+      "id": "cyberspace-ctf",
       "name": "CyberSpace",
       "organizer": "CyberSpace",
       "url": "https://2024.csc.tf/",
@@ -3517,13 +3517,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/cyberspace/2024",
+          "slug": "competitions/cyberspace-ctf/2024",
           "status": "completed"
         }
       }
     },
     {
-      "id": "cyberyoddha",
+      "id": "cyberyoddha-ctf",
       "name": "CyberYoddha",
       "organizer": "CyberYoddha",
       "url": "https://cyberyoddha.baycyber.net/",
@@ -3559,7 +3559,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/cyberyoddha/2020",
+          "slug": "competitions/cyberyoddha-ctf/2020",
           "status": "completed"
         }
       }
@@ -3948,7 +3948,7 @@
       }
     },
     {
-      "id": "deadface",
+      "id": "deadface-ctf",
       "name": "DEADFACE",
       "organizer": "Cyber Hacktics",
       "url": "https://ctf.deadface.io/",
@@ -3990,7 +3990,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/deadface/2023",
+          "slug": "competitions/deadface-ctf/2023",
           "status": "completed"
         },
         "2024": {
@@ -4029,7 +4029,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/deadface/2024",
+          "slug": "competitions/deadface-ctf/2024",
           "status": "completed"
         },
         "2025": {
@@ -4070,7 +4070,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/deadface/2025",
+          "slug": "competitions/deadface-ctf/2025",
           "status": "completed"
         },
         "2026": {
@@ -4111,13 +4111,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/deadface/2026",
+          "slug": "competitions/deadface-ctf/2026",
           "status": "completed"
         }
       }
     },
     {
-      "id": "defcon",
+      "id": "defcon-ctf",
       "name": "DEFCON",
       "organizer": "Order of the Overflow",
       "url": "https://bbbirds.org/",
@@ -4153,7 +4153,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/defcon/2018",
+          "slug": "competitions/defcon-ctf/2018",
           "status": "completed"
         },
         "2019": {
@@ -4187,7 +4187,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/defcon/2019",
+          "slug": "competitions/defcon-ctf/2019",
           "status": "completed"
         },
         "2020": {
@@ -4221,7 +4221,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/defcon/2020",
+          "slug": "competitions/defcon-ctf/2020",
           "status": "completed"
         },
         "2021": {
@@ -4258,7 +4258,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/defcon/2021",
+          "slug": "competitions/defcon-ctf/2021",
           "status": "completed"
         },
         "2022": {
@@ -4292,7 +4292,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/defcon/2022",
+          "slug": "competitions/defcon-ctf/2022",
           "status": "completed"
         },
         "2024": {
@@ -4327,7 +4327,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/defcon/2024",
+          "slug": "competitions/defcon-ctf/2024",
           "status": "completed"
         },
         "2025": {
@@ -4361,7 +4361,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/defcon/2025",
+          "slug": "competitions/defcon-ctf/2025",
           "status": "completed"
         },
         "2026": {
@@ -4399,7 +4399,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/defcon/2026",
+          "slug": "competitions/defcon-ctf/2026",
           "status": "completed"
         }
       }
@@ -4680,7 +4680,7 @@
       }
     },
     {
-      "id": "freedom",
+      "id": "freedom-ctf",
       "name": "Freedom",
       "organizer": "Phalerovia",
       "url": "https://freedomctf.org/",
@@ -4719,13 +4719,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/freedom/2021",
+          "slug": "competitions/freedom-ctf/2021",
           "status": "completed"
         }
       }
     },
     {
-      "id": "glsc",
+      "id": "glsc-ctf",
       "name": "Great Lakes Security Conference",
       "organizer": "RedTeam@MTU",
       "url": "https://ctf.glsc.tech/",
@@ -4762,7 +4762,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/glsc/2021",
+          "slug": "competitions/glsc-ctf/2021",
           "status": "completed"
         }
       }
@@ -5071,7 +5071,7 @@
       }
     },
     {
-      "id": "hackasat",
+      "id": "hackasat-ctf",
       "name": "HackASat",
       "organizer": "Space Security Challenge Team",
       "url": "https://quals.2023.hackasat.com/",
@@ -5107,7 +5107,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/hackasat/2021",
+          "slug": "competitions/hackasat-ctf/2021",
           "status": "completed"
         },
         "2023": {
@@ -5141,13 +5141,13 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/hackasat/2023",
+          "slug": "competitions/hackasat-ctf/2023",
           "status": "completed"
         }
       }
     },
     {
-      "id": "hackpack",
+      "id": "hackpack-ctf",
       "name": "HackPack",
       "organizer": "hackpack",
       "url": "https://hackpack.club/ctf2024/",
@@ -5183,7 +5183,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/hackpack/2020",
+          "slug": "competitions/hackpack-ctf/2020",
           "status": "completed"
         },
         "2021": {
@@ -5218,7 +5218,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/hackpack/2021",
+          "slug": "competitions/hackpack-ctf/2021",
           "status": "completed"
         },
         "2022": {
@@ -5255,7 +5255,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/hackpack/2022",
+          "slug": "competitions/hackpack-ctf/2022",
           "status": "completed"
         },
         "2023": {
@@ -5291,7 +5291,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/hackpack/2023",
+          "slug": "competitions/hackpack-ctf/2023",
           "status": "completed"
         },
         "2024": {
@@ -5327,13 +5327,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/hackpack/2024",
+          "slug": "competitions/hackpack-ctf/2024",
           "status": "completed"
         }
       }
     },
     {
-      "id": "hackthevote",
+      "id": "hackthevote-ctf",
       "name": "Hack The Vote",
       "organizer": "RPISEC",
       "url": "http://hackthe.vote/",
@@ -5369,13 +5369,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/hackthevote/2020",
+          "slug": "competitions/hackthevote-ctf/2020",
           "status": "completed"
         }
       }
     },
     {
-      "id": "hacktivitycon",
+      "id": "hacktivitycon-ctf",
       "name": "HacktivityCon",
       "organizer": "JohnHammond",
       "url": "https://ctf.hacktivitycon.com/",
@@ -5411,7 +5411,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/hacktivitycon/2020",
+          "slug": "competitions/hacktivitycon-ctf/2020",
           "status": "completed"
         },
         "2021": {
@@ -5448,7 +5448,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/hacktivitycon/2021",
+          "slug": "competitions/hacktivitycon-ctf/2021",
           "status": "completed"
         }
       }
@@ -6224,7 +6224,7 @@
       }
     },
     {
-      "id": "killerqueen",
+      "id": "killerqueen-ctf",
       "name": "KillerQueen",
       "organizer": "Killer Queen",
       "url": "https://2021.killerqueenctf.org/",
@@ -6264,7 +6264,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/killerqueen/2021",
+          "slug": "competitions/killerqueen-ctf/2021",
           "status": "completed"
         }
       }
@@ -6399,7 +6399,7 @@
       }
     },
     {
-      "id": "la",
+      "id": "la-ctf",
       "name": "LA CTF",
       "organizer": "PBR | UCLA",
       "url": "https://lac.tf/",
@@ -6438,7 +6438,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/la/2023",
+          "slug": "competitions/la-ctf/2023",
           "status": "completed"
         },
         "2024": {
@@ -6476,7 +6476,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/la/2024",
+          "slug": "competitions/la-ctf/2024",
           "status": "completed"
         },
         "2025": {
@@ -6514,7 +6514,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/la/2025",
+          "slug": "competitions/la-ctf/2025",
           "status": "completed"
         },
         "2026": {
@@ -6552,13 +6552,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/la/2026",
+          "slug": "competitions/la-ctf/2026",
           "status": "completed"
         }
       }
     },
     {
-      "id": "lexingtoninformaticstournament",
+      "id": "lexington-informatics-tournament-ctf",
       "name": "LexingtonInformaticsTournament",
       "organizer": "LIT CTF",
       "url": "https://lit.lhsmathcs.org/",
@@ -6597,7 +6597,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/lexingtoninformaticstournament/2021",
+          "slug": "competitions/lexington-informatics-tournament-ctf/2021",
           "status": "completed"
         },
         "2022": {
@@ -6634,7 +6634,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/lexingtoninformaticstournament/2022",
+          "slug": "competitions/lexington-informatics-tournament-ctf/2022",
           "status": "completed"
         },
         "2023": {
@@ -6672,7 +6672,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/lexingtoninformaticstournament/2023",
+          "slug": "competitions/lexington-informatics-tournament-ctf/2023",
           "status": "completed"
         },
         "2024": {
@@ -6710,7 +6710,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/lexingtoninformaticstournament/2024",
+          "slug": "competitions/lexington-informatics-tournament-ctf/2024",
           "status": "completed"
         },
         "2025": {
@@ -6748,7 +6748,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/lexingtoninformaticstournament/2025",
+          "slug": "competitions/lexington-informatics-tournament-ctf/2025",
           "status": "completed"
         },
         "2026": {
@@ -6785,7 +6785,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/lexingtoninformaticstournament/2026",
+          "slug": "competitions/lexington-informatics-tournament-ctf/2026",
           "status": "completed"
         }
       }
@@ -6943,7 +6943,7 @@
       }
     },
     {
-      "id": "nahamcon",
+      "id": "nahamcon-ctf",
       "name": "NahamCon",
       "organizer": "JohnHammond",
       "url": "https://ctf.nahamcon.com/",
@@ -6979,7 +6979,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/nahamcon/2020",
+          "slug": "competitions/nahamcon-ctf/2020",
           "status": "completed"
         },
         "2021": {
@@ -7017,7 +7017,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/nahamcon/2021",
+          "slug": "competitions/nahamcon-ctf/2021",
           "status": "completed"
         },
         "2022": {
@@ -7092,7 +7092,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/nahamcon/2023",
+          "slug": "competitions/nahamcon-ctf/2023",
           "status": "completed"
         },
         "2024": {
@@ -7134,7 +7134,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/nahamcon/2024",
+          "slug": "competitions/nahamcon-ctf/2024",
           "status": "completed"
         },
         "2025": {
@@ -7174,7 +7174,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/nahamcon/2025",
+          "slug": "competitions/nahamcon-ctf/2025",
           "status": "completed"
         }
       }
@@ -7227,7 +7227,7 @@
       }
     },
     {
-      "id": "paradigm",
+      "id": "paradigm-ctf",
       "name": "Paradigm",
       "organizer": "paradigm.xyz",
       "url": "https://ctf.paradigm.xyz/",
@@ -7264,7 +7264,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/paradigm/2022",
+          "slug": "competitions/paradigm-ctf/2022",
           "status": "completed"
         },
         "2023": {
@@ -7300,7 +7300,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/paradigm/2023",
+          "slug": "competitions/paradigm-ctf/2023",
           "status": "completed"
         }
       }
@@ -7469,7 +7469,7 @@
       }
     },
     {
-      "id": "pbjar",
+      "id": "pbjar-ctf",
       "name": "PBjar",
       "organizer": "PeanutButter.jar",
       "url": "https://ctf.pbjar.net/",
@@ -7508,13 +7508,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/pbjar/2021",
+          "slug": "competitions/pbjar-ctf/2021",
           "status": "completed"
         }
       }
     },
     {
-      "id": "perfectblue",
+      "id": "perfectblue-ctf",
       "name": "perfectblue",
       "organizer": "perfect blue",
       "url": "https://ctf.perfect.blue/",
@@ -7550,7 +7550,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/perfectblue/2020",
+          "slug": "competitions/perfectblue-ctf/2020",
           "status": "completed"
         },
         "2021": {
@@ -7587,7 +7587,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/perfectblue/2021",
+          "slug": "competitions/perfectblue-ctf/2021",
           "status": "completed"
         },
         "2023": {
@@ -7624,7 +7624,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/perfectblue/2023",
+          "slug": "competitions/perfectblue-ctf/2023",
           "status": "completed"
         }
       }
@@ -8006,7 +8006,7 @@
       }
     },
     {
-      "id": "pointeroverflow",
+      "id": "pointeroverflow-ctf",
       "name": "PointerOverflow",
       "organizer": "UWSP Pointers",
       "url": "http://pointeroverflowctf.com/",
@@ -8046,7 +8046,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/pointeroverflow/2023",
+          "slug": "competitions/pointeroverflow-ctf/2023",
           "status": "completed"
         },
         "2024": {
@@ -8087,13 +8087,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/pointeroverflow/2024",
+          "slug": "competitions/pointeroverflow-ctf/2024",
           "status": "completed"
         }
       }
     },
     {
-      "id": "redpwn",
+      "id": "redpwn-ctf",
       "name": "redpwn",
       "organizer": "redpwn",
       "url": "https://hope.dicega.ng/",
@@ -8129,7 +8129,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/redpwn/2020",
+          "slug": "competitions/redpwn-ctf/2020",
           "status": "completed"
         },
         "2021": {
@@ -8166,7 +8166,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/redpwn/2021",
+          "slug": "competitions/redpwn-ctf/2021",
           "status": "completed"
         },
         "2022": {
@@ -8203,7 +8203,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/redpwn/2022",
+          "slug": "competitions/redpwn-ctf/2022",
           "status": "completed"
         }
       }
@@ -8251,7 +8251,7 @@
       }
     },
     {
-      "id": "ritsec",
+      "id": "ritsec-ctf",
       "name": "RITSEC",
       "organizer": "TeamContagion",
       "url": "https://ctfd.ritsec.club/",
@@ -8287,7 +8287,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/ritsec/2018",
+          "slug": "competitions/ritsec-ctf/2018",
           "status": "completed"
         },
         "2019": {
@@ -8321,7 +8321,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/ritsec/2019",
+          "slug": "competitions/ritsec-ctf/2019",
           "status": "completed"
         },
         "2021": {
@@ -8358,7 +8358,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/ritsec/2021",
+          "slug": "competitions/ritsec-ctf/2021",
           "status": "completed"
         },
         "2022": {
@@ -8394,7 +8394,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/ritsec/2022",
+          "slug": "competitions/ritsec-ctf/2022",
           "status": "completed"
         },
         "2023": {
@@ -8430,7 +8430,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/ritsec/2023",
+          "slug": "competitions/ritsec-ctf/2023",
           "status": "completed"
         },
         "2024": {
@@ -8468,7 +8468,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/ritsec/2024",
+          "slug": "competitions/ritsec-ctf/2024",
           "status": "completed"
         },
         "2025": {
@@ -8508,7 +8508,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/ritsec/2025",
+          "slug": "competitions/ritsec-ctf/2025",
           "status": "completed"
         },
         "2026": {
@@ -8547,13 +8547,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/ritsec/2026",
+          "slug": "competitions/ritsec-ctf/2026",
           "status": "completed"
         }
       }
     },
     {
-      "id": "rstcon",
+      "id": "rstcon-ctf",
       "name": "RSTCON",
       "organizer": "RSTCON",
       "url": "https://ctf.rstcon.org/",
@@ -8595,13 +8595,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/rstcon/2026",
+          "slug": "competitions/rstcon-ctf/2026",
           "status": "completed"
         }
       }
     },
     {
-      "id": "sandiego",
+      "id": "sandiego-ctf",
       "name": "SanDiego",
       "organizer": "3 Prongs And a Computer",
       "url": "https://sdc.tf/",
@@ -8639,7 +8639,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/sandiego/2023",
+          "slug": "competitions/sandiego-ctf/2023",
           "status": "completed"
         },
         "2024": {
@@ -8678,13 +8678,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/sandiego/2024",
+          "slug": "competitions/sandiego-ctf/2024",
           "status": "completed"
         }
       }
     },
     {
-      "id": "scarlet",
+      "id": "scarlet-ctf",
       "name": "Scarlet",
       "organizer": "holyc",
       "url": "http://ctf.rusec.club/",
@@ -8725,7 +8725,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/scarlet/2026",
+          "slug": "competitions/scarlet-ctf/2026",
           "status": "completed"
         }
       }
@@ -8914,7 +8914,7 @@
       }
     },
     {
-      "id": "spaceheroes",
+      "id": "spaceheroes-ctf",
       "name": "SpaceHeroes",
       "organizer": "FITSEC",
       "url": "https://spaceheroes.ctfd.io/",
@@ -8952,7 +8952,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/spaceheroes/2022",
+          "slug": "competitions/spaceheroes-ctf/2022",
           "status": "completed"
         },
         "2023": {
@@ -8988,7 +8988,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/spaceheroes/2023",
+          "slug": "competitions/spaceheroes-ctf/2023",
           "status": "completed"
         },
         "2024": {
@@ -9026,7 +9026,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/spaceheroes/2024",
+          "slug": "competitions/spaceheroes-ctf/2024",
           "status": "completed"
         }
       }
@@ -9243,7 +9243,7 @@
       }
     },
     {
-      "id": "squ1rrel",
+      "id": "squ1rrel-ctf",
       "name": "squ1rrel",
       "organizer": "squ1rrel",
       "url": "https://ctf.squ1rrel.dev/",
@@ -9283,7 +9283,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/squ1rrel/2024",
+          "slug": "competitions/squ1rrel-ctf/2024",
           "status": "completed"
         },
         "2025": {
@@ -9322,7 +9322,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/squ1rrel/2025",
+          "slug": "competitions/squ1rrel-ctf/2025",
           "status": "completed"
         },
         "2026": {
@@ -9360,13 +9360,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/squ1rrel/2026",
+          "slug": "competitions/squ1rrel-ctf/2026",
           "status": "completed"
         }
       }
     },
     {
-      "id": "summit",
+      "id": "summit-ctf",
       "name": "Summit",
       "organizer": "VTCC-Cyber",
       "url": "https://summitctf.org/",
@@ -9405,7 +9405,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/summit/2023",
+          "slug": "competitions/summit-ctf/2023",
           "status": "completed"
         }
       }
@@ -10138,7 +10138,7 @@
       }
     },
     {
-      "id": "tenable",
+      "id": "tenable-ctf",
       "name": "Tenable",
       "organizer": "TenableCTF",
       "url": "https://tenable.ctfd.io/",
@@ -10178,7 +10178,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/tenable/2021",
+          "slug": "competitions/tenable-ctf/2021",
           "status": "completed"
         },
         "2022": {
@@ -10213,13 +10213,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/tenable/2022",
+          "slug": "competitions/tenable-ctf/2022",
           "status": "completed"
         }
       }
     },
     {
-      "id": "texsaw",
+      "id": "texsaw-ctf",
       "name": "TexSAW",
       "organizer": "UTD TexSAW",
       "url": "https://texsaw.org/",
@@ -10256,7 +10256,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/texsaw/2023",
+          "slug": "competitions/texsaw-ctf/2023",
           "status": "completed"
         },
         "2024": {
@@ -10294,7 +10294,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/texsaw/2024",
+          "slug": "competitions/texsaw-ctf/2024",
           "status": "completed"
         },
         "2025": {
@@ -10333,7 +10333,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/texsaw/2025",
+          "slug": "competitions/texsaw-ctf/2025",
           "status": "completed"
         },
         "2026": {
@@ -10372,7 +10372,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/texsaw/2026",
+          "slug": "competitions/texsaw-ctf/2026",
           "status": "completed"
         }
       }
@@ -10611,7 +10611,7 @@
       }
     },
     {
-      "id": "trellixhax",
+      "id": "trellixhax-ctf",
       "name": "TrellixHAX",
       "organizer": "Trellix ATR",
       "url": "https://hax.trellix.com/",
@@ -10647,13 +10647,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/trellixhax/2023",
+          "slug": "competitions/trellixhax-ctf/2023",
           "status": "completed"
         }
       }
     },
     {
-      "id": "tu",
+      "id": "tu-ctf",
       "name": "TUCTF",
       "organizer": "ascii overflow",
       "url": "https://ctfd.tuctf.com/",
@@ -10689,7 +10689,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/tu/2018",
+          "slug": "competitions/tu-ctf/2018",
           "status": "completed"
         },
         "2022": {
@@ -10724,7 +10724,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/tu/2022",
+          "slug": "competitions/tu-ctf/2022",
           "status": "completed"
         },
         "2023": {
@@ -10764,7 +10764,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/tu/2023",
+          "slug": "competitions/tu-ctf/2023",
           "status": "completed"
         },
         "2024": {
@@ -10802,7 +10802,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/tu/2024",
+          "slug": "competitions/tu-ctf/2024",
           "status": "completed"
         },
         "2026": {
@@ -10841,13 +10841,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/tu/2026",
+          "slug": "competitions/tu-ctf/2026",
           "status": "completed"
         }
       }
     },
     {
-      "id": "typhooncon",
+      "id": "typhooncon-ctf",
       "name": "TyphoonCon",
       "organizer": "SSD Secure Disclosure",
       "url": "https://typhoonconctf-2023.ctfd.io/",
@@ -10884,7 +10884,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/typhooncon/2021",
+          "slug": "competitions/typhooncon-ctf/2021",
           "status": "completed"
         },
         "2022": {
@@ -10920,7 +10920,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/typhooncon/2022",
+          "slug": "competitions/typhooncon-ctf/2022",
           "status": "completed"
         },
         "2023": {
@@ -10956,7 +10956,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/typhooncon/2023",
+          "slug": "competitions/typhooncon-ctf/2023",
           "status": "completed"
         }
       }
@@ -11735,7 +11735,7 @@
       }
     },
     {
-      "id": "usc",
+      "id": "usc-ctf",
       "name": "USC",
       "organizer": "7r0j4npwn135",
       "url": "https://usc.ctfd.io/",
@@ -11776,7 +11776,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/usc/2024",
+          "slug": "competitions/usc-ctf/2024",
           "status": "completed"
         }
       }
@@ -12083,7 +12083,7 @@
       }
     },
     {
-      "id": "virseccon",
+      "id": "virseccon-ctf",
       "name": "VirSecCon",
       "organizer": "JohnHammond",
       "url": "https://justhacking.com/",
@@ -12118,7 +12118,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/virseccon/2020",
+          "slug": "competitions/virseccon-ctf/2020",
           "status": "completed"
         }
       }
