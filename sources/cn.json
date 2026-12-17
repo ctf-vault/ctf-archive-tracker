@@ -351,7 +351,7 @@
       }
     },
     {
-      "id": "azureassassinalliance",
+      "id": "azure-assassin-alliance-ctf",
       "name": "AzureAssassinAlliance",
       "organizer": "欸欸欸",
       "url": "http://actf2023.xctf.org.cn/",
@@ -391,7 +391,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/azureassassinalliance/2022",
+          "slug": "competitions/azure-assassin-alliance-ctf/2022",
           "status": "completed"
         },
         "2023": {
@@ -429,7 +429,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/azureassassinalliance/2023",
+          "slug": "competitions/azure-assassin-alliance-ctf/2023",
           "status": "completed"
         }
       }
@@ -477,7 +477,7 @@
       }
     },
     {
-      "id": "cryptoverse",
+      "id": "cryptoverse-ctf",
       "name": "Cryptoverse",
       "organizer": "Cryptoverse",
       "url": "https://cryptoversectf.tk/",
@@ -514,7 +514,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/cryptoverse/2022",
+          "slug": "competitions/cryptoverse-ctf/2022",
           "status": "completed"
         },
         "2023": {
@@ -550,7 +550,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/cryptoverse/2023",
+          "slug": "competitions/cryptoverse-ctf/2023",
           "status": "completed"
         }
       }
@@ -1686,7 +1686,7 @@
       }
     },
     {
-      "id": "realworld",
+      "id": "realworld-ctf",
       "name": "Real World",
       "organizer": "Chaitin Tech",
       "url": "https://realworldctf.com/",
@@ -1722,7 +1722,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/realworld/2019",
+          "slug": "competitions/realworld-ctf/2019",
           "status": "completed"
         },
         "2021": {
@@ -1756,7 +1756,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/realworld/2021",
+          "slug": "competitions/realworld-ctf/2021",
           "status": "completed"
         },
         "2022": {
@@ -1792,7 +1792,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/realworld/2022",
+          "slug": "competitions/realworld-ctf/2022",
           "status": "completed"
         },
         "2023": {
@@ -1830,7 +1830,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/realworld/2023",
+          "slug": "competitions/realworld-ctf/2023",
           "status": "completed"
         },
         "2024": {
@@ -1869,7 +1869,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/realworld/2024",
+          "slug": "competitions/realworld-ctf/2024",
           "status": "completed"
         }
       }
