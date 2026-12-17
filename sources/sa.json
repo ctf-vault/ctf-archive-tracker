@@ -2,7 +2,7 @@
   "country": "SA",
   "events": [
     {
-      "id": "0xfun",
+      "id": "0xfun-ctf",
       "name": "0xFUN",
       "organizer": "Bunkyowerstens",
       "url": "https://ctf.0xfun.org/",
@@ -45,7 +45,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/0xfun/2026",
+          "slug": "competitions/0xfun-ctf/2026",
           "status": "completed"
         }
       }
