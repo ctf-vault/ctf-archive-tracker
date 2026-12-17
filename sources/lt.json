@@ -2,7 +2,7 @@
   "country": "LT",
   "events": [
     {
-      "id": "infosec",
+      "id": "infosec-ctf",
       "name": "InfoSec",
       "organizer": "InfoSec CTFs",
       "url": "https://wearecommunity.io/events/information-security-ctf-2022",
@@ -41,7 +41,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/infosec/2022",
+          "slug": "competitions/infosec-ctf/2022",
           "status": "completed"
         }
       }
