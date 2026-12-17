@@ -2,7 +2,7 @@
   "country": "RU",
   "events": [
     {
-      "id": "aero",
+      "id": "aero-ctf",
       "name": "Aero",
       "organizer": "AeroCTF_devteam",
       "url": "https://aero.baby/",
@@ -38,7 +38,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/aero/2019",
+          "slug": "competitions/aero-ctf/2019",
           "status": "completed"
         },
         "2021": {
@@ -75,7 +75,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/aero/2021",
+          "slug": "competitions/aero-ctf/2021",
           "status": "completed"
         },
         "2022": {
@@ -112,13 +112,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/aero/2022",
+          "slug": "competitions/aero-ctf/2022",
           "status": "completed"
         }
       }
     },
     {
-      "id": "ai",
+      "id": "ai-ctf",
       "name": "AI",
       "organizer": "[TechnoPandas]",
       "url": "https://aictf.phdays.fun/",
@@ -156,13 +156,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/ai/2024",
+          "slug": "competitions/ai-ctf/2024",
           "status": "completed"
         }
       }
     },
     {
-      "id": "axiom",
+      "id": "axiom-ctf",
       "name": "Axiom",
       "organizer": "4x10m",
       "url": "https://ctf.4x10m.ru/",
@@ -204,13 +204,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/axiom/2026",
+          "slug": "competitions/axiom-ctf/2026",
           "status": "completed"
         }
       }
     },
     {
-      "id": "brics",
+      "id": "brics-ctf",
       "name": "BRICS+",
       "organizer": "ITMO FSIT",
       "url": "https://brics-ctf.com/",
@@ -251,7 +251,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/brics/2023",
+          "slug": "competitions/brics-ctf/2023",
           "status": "completed"
         },
         "2024": {
@@ -290,7 +290,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/brics/2024",
+          "slug": "competitions/brics-ctf/2024",
           "status": "completed"
         }
       }
@@ -452,7 +452,7 @@
       }
     },
     {
-      "id": "cybercoliseum",
+      "id": "cybercoliseum-ctf",
       "name": "Cybercoliseum",
       "organizer": "Codeby Games",
       "url": "https://cybercoliseum.codeby.games/en",
@@ -491,7 +491,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/cybercoliseum/2023",
+          "slug": "competitions/cybercoliseum-ctf/2023",
           "status": "completed"
         },
         "2024": {
@@ -531,7 +531,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/cybercoliseum/2024",
+          "slug": "competitions/cybercoliseum-ctf/2024",
           "status": "completed"
         }
       }
@@ -586,7 +586,7 @@
       }
     },
     {
-      "id": "cybrics",
+      "id": "cybrics-ctf",
       "name": "CyBRICS",
       "organizer": "SPbCTF",
       "url": "https://cybrics.net/",
@@ -622,7 +622,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/cybrics/2020",
+          "slug": "competitions/cybrics-ctf/2020",
           "status": "completed"
         },
         "2021": {
@@ -658,13 +658,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/cybrics/2021",
+          "slug": "competitions/cybrics-ctf/2021",
           "status": "completed"
         }
       }
     },
     {
-      "id": "duckerz",
+      "id": "duckerz-ctf",
       "name": "DUCKERZ",
       "organizer": "DUCKERZ",
       "url": "https://teams.duckerz.ru/",
@@ -708,7 +708,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/duckerz/2026",
+          "slug": "competitions/duckerz-ctf/2026",
           "status": "completed"
         }
       }
@@ -877,7 +877,7 @@
       }
     },
     {
-      "id": "kubstu",
+      "id": "kubstu-ctf",
       "name": "KubSTU",
       "organizer": "Capybaras",
       "url": "https://kubstu-ctf.ru/",
@@ -1156,7 +1156,7 @@
       }
     },
     {
-      "id": "mipt",
+      "id": "mipt-ctf",
       "name": "MIPT",
       "organizer": "L0stAx3s",
       "url": "https://miptctf.ru/",
@@ -1196,13 +1196,13 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/mipt/2026",
+          "slug": "competitions/mipt-ctf/2026",
           "status": "completed"
         }
       }
     },
     {
-      "id": "redshift-eclipse2",
+      "id": "redshift-eclipse2-ctf",
       "name": "RedShift.Eclipse2",
       "organizer": "o1d_bu7_go1d",
       "url": "https://quals.o1d-bu7-go1d.ru/",
@@ -1244,13 +1244,13 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/redshift-eclipse2/2024",
+          "slug": "competitions/redshift-eclipse2-ctf/2024",
           "status": "completed"
         }
       }
     },
     {
-      "id": "sas",
+      "id": "sas-ctf",
       "name": "SAS",
       "organizer": "SAS CREW",
       "url": "https://ctf.thesascon.com/",
@@ -1292,7 +1292,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/sas/2024",
+          "slug": "competitions/sas-ctf/2024",
           "status": "completed"
         },
         "2025": {
@@ -1331,7 +1331,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/sas/2025",
+          "slug": "competitions/sas-ctf/2025",
           "status": "completed"
         },
         "2026": {
@@ -1368,7 +1368,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/sas/2026",
+          "slug": "competitions/sas-ctf/2026",
           "status": "completed"
         }
       }
@@ -1450,7 +1450,7 @@
       }
     },
     {
-      "id": "taipanbyte",
+      "id": "taipanbyte-ctf",
       "name": "TaipanByte",
       "organizer": "TaipanByte",
       "url": "https://chart.taipanbyte.ru/",
@@ -1491,13 +1491,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/taipanbyte/2026",
+          "slug": "competitions/taipanbyte-ctf/2026",
           "status": "completed"
         }
       }
     },
     {
-      "id": "ugra",
+      "id": "ugra-ctf",
       "name": "Ugra",
       "organizer": "[team Team]",
       "url": "https://2025.ugractf.ru/quals",
@@ -1539,7 +1539,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/ugra/2024",
+          "slug": "competitions/ugra-ctf/2024",
           "status": "completed"
         },
         "2025": {
@@ -1578,7 +1578,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/ugra/2025",
+          "slug": "competitions/ugra-ctf/2025",
           "status": "completed"
         }
       }
