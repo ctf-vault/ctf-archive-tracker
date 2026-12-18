@@ -102,7 +102,7 @@
       }
     },
     {
-      "id": "adda",
+      "id": "adda-ctf",
       "name": "ADDA",
       "organizer": "ADDA CTF",
       "url": "https://ctf.adda.gov.ae/",
@@ -143,13 +143,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/adda/2022",
+          "slug": "competitions/adda-ctf/2022",
           "status": "completed"
         }
       }
     },
     {
-      "id": "adnoc-cyberaware-ai-hackathon",
+      "id": "adnoc-cyberaware-ai-hackathon-ctf",
       "name": "ADNOC CyberAware AI Hackathon",
       "organizer": "ADNOC with CyberElites and Exploit3rs, at ADIPEC",
       "url": "https://www.adipec.com/conferences/adnoc-cyberaware/",
@@ -205,13 +205,13 @@
               "type": "final"
             }
           ],
-          "slug": "competitions/adnoc-cyberaware-ai-hackathon/2026",
+          "slug": "competitions/adnoc-cyberaware-ai-hackathon-ctf/2026",
           "status": "completed"
         }
       }
     },
     {
-      "id": "adpoly-cybersecurity-hackathon",
+      "id": "adpoly-cybersecurity-hackathon-ctf",
       "name": "ADPoly Cybersecurity Hackathon",
       "organizer": "Abu Dhabi Polytechnic (ADPoly) with CyberGate Defense, sponsored by the UAE Cyber Security Council",
       "url": "https://adpoly.ac.ae/",
@@ -251,13 +251,13 @@
               "type": "final"
             }
           ],
-          "slug": "competitions/adpoly-cybersecurity-hackathon/2025",
+          "slug": "competitions/adpoly-cybersecurity-hackathon-ctf/2025",
           "status": "completed"
         }
       }
     },
     {
-      "id": "afkar-flag-hunters",
+      "id": "afkar-flag-hunters-ctf",
       "name": "Afkar Flag Hunters",
       "organizer": "Coding Club, IIT Delhi - Abu Dhabi",
       "url": "https://iitdabudhabi.ac.ae/afkar/flag-hunters/",
@@ -298,7 +298,7 @@
               "type": "final"
             }
           ],
-          "slug": "competitions/afkar-flag-hunters/2026",
+          "slug": "competitions/afkar-flag-hunters-ctf/2026",
           "status": "completed"
         }
       }
@@ -380,7 +380,7 @@
       }
     },
     {
-      "id": "csaw-mena",
+      "id": "csaw-mena-ctf",
       "name": "CSAW MENA",
       "organizer": "Center for Cyber Security, NYU Abu Dhabi (CCSAD)",
       "url": "https://sites.nyuad.nyu.edu/ccs-ad/",
@@ -431,7 +431,7 @@
               "type": "final"
             }
           ],
-          "slug": "competitions/csaw-mena/2025",
+          "slug": "competitions/csaw-mena-ctf/2025",
           "status": "completed"
         },
         "2026": {
@@ -480,7 +480,7 @@
               "type": "final"
             }
           ],
-          "slug": "competitions/csaw-mena/2026",
+          "slug": "competitions/csaw-mena-ctf/2026",
           "status": "completed"
         }
       }
@@ -623,7 +623,7 @@
       }
     },
     {
-      "id": "dubai-cyber-challenge",
+      "id": "dubai-cyber-challenge-ctf",
       "name": "Dubai Cyber Challenge",
       "organizer": "Dubai Electronic Security Center (DESC)",
       "url": "https://gisec.ae/dubai-cyber-challenge",
@@ -653,7 +653,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/dubai-cyber-challenge/2024",
+          "slug": "competitions/dubai-cyber-challenge-ctf/2024",
           "status": "completed"
         },
         "2025": {
@@ -673,7 +673,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/dubai-cyber-challenge/2025",
+          "slug": "competitions/dubai-cyber-challenge-ctf/2025",
           "status": "completed"
         }
       }
@@ -1445,7 +1445,7 @@
       }
     },
     {
-      "id": "root-the-night",
+      "id": "root-the-night-ctf",
       "name": "Root the Night",
       "organizer": "OffSec UAE Chapter",
       "url": "https://ctftime.org/event/3523/",
@@ -1480,7 +1480,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/root-the-night/2026",
+          "slug": "competitions/root-the-night-ctf/2026",
           "status": "planned"
         }
       }
@@ -1599,7 +1599,7 @@
       }
     },
     {
-      "id": "the-hacker-games",
+      "id": "the-hacker-games-ctf",
       "name": "The Hacker Games",
       "organizer": "Exploit3rs, Anxinsec Technology and Abu Dhabi University",
       "url": "https://www.exploit3rs.ae/events/adu-ctf-apr-2025",
@@ -1630,7 +1630,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/the-hacker-games/2025",
+          "slug": "competitions/the-hacker-games-ctf/2025",
           "status": "completed"
         }
       }
