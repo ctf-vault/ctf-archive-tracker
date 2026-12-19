@@ -50,7 +50,16 @@
       "organizer": "2600 Thailand",
       "years": {
         "2019": {
-          "archived": false,
+          "archived": true,
+          "category_counts": {
+            "crypto": 6,
+            "forensics": 5,
+            "misc": 6,
+            "pwn": 5,
+            "rev": 7,
+            "web": 5
+          },
+          "challenge_count": 34,
           "name": "STDiO CTF 2019",
           "refs": [
             {
@@ -66,11 +75,13 @@
           ],
           "rounds": [
             {
+              "challenge_count": 17,
               "id": "stdio-ctf-2019-qualification",
               "name": "Quantification Round",
               "type": "qualification"
             },
             {
+              "challenge_count": 17,
               "id": "stdio-ctf-2019-final",
               "name": "Final Round",
               "type": "final"
@@ -80,7 +91,16 @@
           "status": "unknown"
         },
         "2022": {
-          "archived": false,
+          "archived": true,
+          "category_counts": {
+            "crypto": 5,
+            "forensics": 2,
+            "misc": 5,
+            "pwn": 4,
+            "rev": 3,
+            "web": 3
+          },
+          "challenge_count": 22,
           "name": "STDiO CTF 2022",
           "refs": [
             {
@@ -96,6 +116,7 @@
           ],
           "rounds": [
             {
+              "challenge_count": 22,
               "id": "stdio-ctf-2022-main",
               "name": "Main",
               "type": "other"
@@ -105,7 +126,17 @@
           "status": "unknown"
         },
         "2023": {
-          "archived": false,
+          "archived": true,
+          "category_counts": {
+            "crypto": 4,
+            "forensics": 3,
+            "programming": 2,
+            "pwn": 4,
+            "rev": 4,
+            "system": 2,
+            "web": 4
+          },
+          "challenge_count": 23,
           "name": "STDiO CTF 2023",
           "refs": [
             {
@@ -121,6 +152,7 @@
           ],
           "rounds": [
             {
+              "challenge_count": 23,
               "id": "stdio-ctf-2023-main",
               "name": "Main",
               "type": "other"
@@ -130,7 +162,18 @@
           "status": "unknown"
         },
         "2024": {
-          "archived": false,
+          "archived": true,
+          "category_counts": {
+            "crypto": 4,
+            "forensics": 2,
+            "misc": 6,
+            "network": 3,
+            "pwn": 4,
+            "rev": 1,
+            "system": 3,
+            "web": 4
+          },
+          "challenge_count": 27,
           "name": "STDiO CTF 2024",
           "refs": [
             {
@@ -151,11 +194,13 @@
           ],
           "rounds": [
             {
+              "challenge_count": 11,
               "id": "stdio-ctf-2024-qualification",
               "name": "Qualification",
               "type": "qualification"
             },
             {
+              "challenge_count": 16,
               "id": "stdio-ctf-2024-final",
               "name": "Final",
               "type": "final"
@@ -165,7 +210,21 @@
           "status": "unknown"
         },
         "2025": {
-          "archived": false,
+          "archived": true,
+          "category_counts": {
+            "ai": 2,
+            "cloud": 2,
+            "crypto": 3,
+            "forensics": 5,
+            "misc": 1,
+            "mobile": 3,
+            "network": 1,
+            "pwn": 4,
+            "rev": 2,
+            "system": 2,
+            "web": 6
+          },
+          "challenge_count": 31,
           "date_end": "2025-11-09",
           "date_start": "2025-11-08",
           "name": "STDiO CTF 2025",
@@ -188,6 +247,7 @@
           ],
           "rounds": [
             {
+              "challenge_count": 31,
               "id": "stdio-ctf-2025-main",
               "name": "Main",
               "type": "other"
