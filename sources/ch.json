@@ -44,7 +44,7 @@
       }
     },
     {
-      "id": "insomnihack",
+      "id": "insomnihack-ctf",
       "name": "insomnihack",
       "organizer": "Insomni'hack Team",
       "url": "https://teaser.insomnihack.ch/",
@@ -80,7 +80,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/insomnihack/2019",
+          "slug": "competitions/insomnihack-ctf/2019",
           "status": "completed"
         },
         "2022": {
@@ -117,7 +117,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/insomnihack/2022",
+          "slug": "competitions/insomnihack-ctf/2022",
           "status": "completed"
         },
         "2023": {
@@ -155,7 +155,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/insomnihack/2023",
+          "slug": "competitions/insomnihack-ctf/2023",
           "status": "completed"
         },
         "2024": {
@@ -195,7 +195,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/insomnihack/2024",
+          "slug": "competitions/insomnihack-ctf/2024",
           "status": "completed"
         }
       }
