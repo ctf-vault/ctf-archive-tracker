@@ -2,7 +2,7 @@
   "country": "IL",
   "events": [
     {
-      "id": "bsidestlv",
+      "id": "bsides-tlv-ctf",
       "name": "BSidesTLV",
       "organizer": "BSidesTLV",
       "url": "https://bsidestlv.com/ctf/2023/",
@@ -38,7 +38,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/bsidestlv/2020",
+          "slug": "competitions/bsides-tlv-ctf/2020",
           "status": "completed"
         },
         "2021": {
@@ -73,7 +73,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/bsidestlv/2021",
+          "slug": "competitions/bsides-tlv-ctf/2021",
           "status": "completed"
         },
         "2022": {
@@ -111,7 +111,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/bsidestlv/2022",
+          "slug": "competitions/bsides-tlv-ctf/2022",
           "status": "completed"
         },
         "2023": {
@@ -151,13 +151,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/bsidestlv/2023",
+          "slug": "competitions/bsides-tlv-ctf/2023",
           "status": "completed"
         }
       }
     },
     {
-      "id": "cscml",
+      "id": "cscml-ctf",
       "name": "CSCML",
       "organizer": "CSCML",
       "url": "https://cscml.zenysec.com/",
@@ -193,7 +193,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/cscml/2020",
+          "slug": "competitions/cscml-ctf/2020",
           "status": "completed"
         }
       }
@@ -241,7 +241,7 @@
       }
     },
     {
-      "id": "ichsa",
+      "id": "ichsa-ctf",
       "name": "ICHSA",
       "organizer": "ICHSA",
       "url": "https://ichsa.ctf.today/",
@@ -280,13 +280,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/ichsa/2021",
+          "slug": "competitions/ichsa-ctf/2021",
           "status": "completed"
         }
       }
     },
     {
-      "id": "ingonyamazk",
+      "id": "ingonyama-zk-ctf",
       "name": "IngonyamaZK",
       "organizer": "Ingonyama",
       "url": "https://ctf.ingonyama.com/",
@@ -323,13 +323,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/ingonyamazk/2023",
+          "slug": "competitions/ingonyama-zk-ctf/2023",
           "status": "completed"
         }
       }
     },
     {
-      "id": "kipodafterfree",
+      "id": "kipod-after-free-ctf",
       "name": "KipodAfterFree",
       "organizer": "KipodAfterFree",
       "url": "https://ctf.kaf.sh/",
@@ -365,7 +365,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/kipodafterfree/2019",
+          "slug": "competitions/kipod-after-free-ctf/2019",
           "status": "completed"
         },
         "2020": {
@@ -399,7 +399,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/kipodafterfree/2020",
+          "slug": "competitions/kipod-after-free-ctf/2020",
           "status": "completed"
         }
       }
