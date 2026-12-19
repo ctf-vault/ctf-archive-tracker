@@ -478,7 +478,9 @@
     },
     {
       "id": "bluehat",
-      "name": "蓝帽杯 全国大学生网络安全技能大赛 CTF",
+      "name": "BlueHat Cup National College Cybersecurity Skills Competition",
+      "organizer": "QiAnXin",
+      "url": "https://www.qianxin.com/bluehatcup/2023",
       "years": {
         "2023": {
           "archived": true,
@@ -491,7 +493,9 @@
             "web": 2
           },
           "challenge_count": 9,
-          "name": "蓝帽杯 全国大学生网络安全技能大赛 CTF 2023",
+          "date_end": "2023-08-26",
+          "date_start": "2023-08-26",
+          "name": "BlueHat Cup National College Cybersecurity Skills Competition 2023",
           "refs": [],
           "rounds": [
             {
@@ -509,6 +513,7 @@
     {
       "id": "bytectf",
       "name": "ByteCTF",
+      "organizer": "ByteDance Security and Risk Control Department",
       "years": {
         "2022": {
           "archived": false,
@@ -528,7 +533,9 @@
     },
     {
       "id": "ccb-ciscn",
-      "name": "CISCN 全国大学生信息安全竞赛（创新实践能力赛） CTF",
+      "name": "CISCN / CCB National College Information Security Competition",
+      "organizer": "China Information Technology Security Evaluation Center; Steering Committee for Cyberspace Security Majors of Higher Education Institutions (MOE)",
+      "url": "https://www.ciscn.cn/",
       "years": {
         "2022": {
           "archived": true,
@@ -537,7 +544,7 @@
             "web": 1
           },
           "challenge_count": 3,
-          "name": "CISCN 全国大学生信息安全竞赛（创新实践能力赛） CTF 2022",
+          "name": "CISCN / CCB National College Information Security Competition 2022",
           "refs": [],
           "rounds": [
             {
@@ -562,7 +569,7 @@
             "web": 18
           },
           "challenge_count": 87,
-          "name": "CISCN 全国大学生信息安全竞赛（创新实践能力赛） CTF 2024",
+          "name": "CISCN / CCB National College Information Security Competition 2024",
           "refs": [],
           "rounds": [
             {
@@ -599,7 +606,7 @@
             "web": 24
           },
           "challenge_count": 57,
-          "name": "CISCN 全国大学生信息安全竞赛（创新实践能力赛） CTF 2025",
+          "name": "CISCN / CCB National College Information Security Competition 2025",
           "refs": [],
           "rounds": [
             {
@@ -633,7 +640,7 @@
             "web": 3
           },
           "challenge_count": 15,
-          "name": "CISCN 全国大学生信息安全竞赛（创新实践能力赛） CTF 2026",
+          "name": "CISCN / CCB National College Information Security Competition 2026",
           "refs": [],
           "rounds": [
             {
@@ -650,7 +657,7 @@
     },
     {
       "id": "ccsssc",
-      "name": "软件系统安全赛 CTF",
+      "name": "Software System Security Competition",
       "years": {
         "2026": {
           "archived": true,
@@ -658,7 +665,7 @@
             "uncategorized": 20
           },
           "challenge_count": 20,
-          "name": "软件系统安全赛 CTF 2026",
+          "name": "Software System Security Competition 2026",
           "refs": [],
           "rounds": [
             {
@@ -681,7 +688,7 @@
     },
     {
       "id": "chb",
-      "name": "楚慧杯 湖北省网络与数据安全实践能力竞赛 CTF",
+      "name": "Chuhui Cup Hubei Provincial Network and Data Security Practice Competition",
       "years": {
         "2024": {
           "archived": true,
@@ -693,7 +700,7 @@
             "rev": 3
           },
           "challenge_count": 15,
-          "name": "楚慧杯 湖北省网络与数据安全实践能力竞赛 CTF 2024",
+          "name": "Chuhui Cup Hubei Provincial Network and Data Security Practice Competition 2024",
           "refs": [],
           "rounds": [
             {
@@ -1023,7 +1030,7 @@
     },
     {
       "id": "dfjk",
-      "name": "巅峰极客 网络安全技能挑战赛 CTF",
+      "name": "Dianfeng Geek Cybersecurity Skills Challenge",
       "years": {
         "2024": {
           "archived": true,
@@ -1033,7 +1040,7 @@
             "web": 2
           },
           "challenge_count": 4,
-          "name": "巅峰极客 网络安全技能挑战赛 CTF 2024",
+          "name": "Dianfeng Geek Cybersecurity Skills Challenge 2024",
           "refs": [],
           "rounds": [
             {
@@ -1050,11 +1057,11 @@
     },
     {
       "id": "ds-contest",
-      "name": "数据安全大赛 CTF",
+      "name": "Data Security Competition",
       "years": {
         "2022": {
           "archived": false,
-          "name": "数据安全大赛 CTF 2022",
+          "name": "Data Security Competition 2022",
           "refs": [],
           "rounds": [
             {
@@ -1070,7 +1077,7 @@
     },
     {
       "id": "dynamic-misc",
-      "name": "三校联赛 CTF",
+      "name": "Three-University League CTF",
       "years": {
         "2022": {
           "archived": true,
@@ -1078,7 +1085,7 @@
             "misc": 2
           },
           "challenge_count": 2,
-          "name": "三校联赛 CTF 2022",
+          "name": "Three-University League CTF 2022",
           "refs": [],
           "rounds": [
             {
@@ -1095,7 +1102,7 @@
     },
     {
       "id": "energyctf",
-      "name": "能源网络安全大赛 CTF",
+      "name": "Energy Cybersecurity Competition",
       "years": {
         "2025": {
           "archived": true,
@@ -1107,7 +1114,7 @@
             "web": 9
           },
           "challenge_count": 31,
-          "name": "能源网络安全大赛 CTF 2025",
+          "name": "Energy Cybersecurity Competition 2025",
           "refs": [],
           "rounds": [
             {
@@ -1124,7 +1131,7 @@
     },
     {
       "id": "fjgys",
-      "name": "福建省第三届工业互联网创新大赛 CTF",
+      "name": "Fujian 3rd Industrial Internet Innovation Competition CTF",
       "years": {
         "2023": {
           "archived": true,
@@ -1134,7 +1141,7 @@
             "rev": 2
           },
           "challenge_count": 6,
-          "name": "福建省第三届工业互联网创新大赛 CTF 2023",
+          "name": "Fujian 3rd Industrial Internet Innovation Competition CTF 2023",
           "refs": [],
           "rounds": [
             {
@@ -1151,7 +1158,7 @@
     },
     {
       "id": "fjsdxssjan",
-      "name": "福建省大学生数据安全大赛 技能实践赛 CTF",
+      "name": "Fujian Provincial College Students Data Security Competition - Skills Practice Contest",
       "years": {
         "2023": {
           "archived": true,
@@ -1163,7 +1170,7 @@
             "web": 1
           },
           "challenge_count": 10,
-          "name": "福建省大学生数据安全大赛 技能实践赛 CTF 2023",
+          "name": "Fujian Provincial College Students Data Security Competition - Skills Practice Contest 2023",
           "refs": [],
           "rounds": [
             {
@@ -1222,7 +1229,7 @@
     },
     {
       "id": "gujianshan",
-      "name": "古剑山 全国大学生网络攻防大赛 CTF",
+      "name": "Gujianshan National College Network Attack-Defense Competition",
       "years": {
         "2025": {
           "archived": true,
@@ -1233,7 +1240,7 @@
             "rev": 5
           },
           "challenge_count": 17,
-          "name": "古剑山 全国大学生网络攻防大赛 CTF 2025",
+          "name": "Gujianshan National College Network Attack-Defense Competition 2025",
           "refs": [],
           "rounds": [
             {
@@ -1295,6 +1302,8 @@
     {
       "id": "hk-cert-ctf",
       "name": "HKCERT CTF",
+      "organizer": "Hong Kong Computer Emergency Response Team Coordination Centre (HKCERT)",
+      "url": "https://ctf.hkcert.org/",
       "years": {
         "2025": {
           "archived": true,
@@ -1306,8 +1315,16 @@
             "web": 11
           },
           "challenge_count": 51,
+          "date_end": "2025-12-21",
+          "date_start": "2025-12-19",
           "name": "HKCERT CTF 2025",
-          "refs": [],
+          "refs": [
+            {
+              "title": "CTFtime event 2998 (HKCERT CTF 2025 Qualifying Round)",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2998/"
+            }
+          ],
           "rounds": [
             {
               "challenge_count": 51,
@@ -1323,7 +1340,7 @@
     },
     {
       "id": "icgsc",
-      "name": "工业信息安全技能大赛 CTF",
+      "name": "Industrial Information Security Skills Competition",
       "years": {
         "2024": {
           "archived": true,
@@ -1334,7 +1351,7 @@
             "web": 2
           },
           "challenge_count": 6,
-          "name": "工业信息安全技能大赛 CTF 2024",
+          "name": "Industrial Information Security Skills Competition 2024",
           "refs": [],
           "rounds": [
             {
@@ -1353,7 +1370,7 @@
             "ai": 3
           },
           "challenge_count": 3,
-          "name": "工业信息安全技能大赛 CTF 2025",
+          "name": "Industrial Information Security Skills Competition 2025",
           "refs": [],
           "rounds": [
             {
@@ -1375,7 +1392,7 @@
             "rev": 4
           },
           "challenge_count": 16,
-          "name": "工业信息安全技能大赛 CTF 2026",
+          "name": "Industrial Information Security Skills Competition 2026",
           "refs": [],
           "rounds": [
             {
@@ -1392,7 +1409,9 @@
     },
     {
       "id": "iscc",
-      "name": "ISCC 信息安全与对抗技术竞赛 CTF",
+      "name": "ISCC Information Security and Countermeasures Contest",
+      "organizer": "Information System and Security & Countermeasures Experimental Center (ISCC), Beijing Institute of Technology",
+      "url": "https://www.isclab.org.cn/",
       "years": {
         "2023": {
           "archived": true,
@@ -1403,7 +1422,7 @@
             "rev": 2
           },
           "challenge_count": 11,
-          "name": "ISCC 信息安全与对抗技术竞赛 CTF 2023",
+          "name": "ISCC Information Security and Countermeasures Contest 2023",
           "refs": [],
           "rounds": [
             {
@@ -1426,7 +1445,7 @@
             "web": 10
           },
           "challenge_count": 48,
-          "name": "ISCC 信息安全与对抗技术竞赛 CTF 2024",
+          "name": "ISCC Information Security and Countermeasures Contest 2024",
           "refs": [],
           "rounds": [
             {
@@ -1441,7 +1460,7 @@
         },
         "2025": {
           "archived": false,
-          "name": "ISCC 信息安全与对抗技术竞赛 CTF 2025",
+          "name": "ISCC Information Security and Countermeasures Contest 2025",
           "refs": [],
           "rounds": [
             {
@@ -1457,7 +1476,7 @@
     },
     {
       "id": "jksn",
-      "name": "极客少年挑战赛 CTF",
+      "name": "Geek Youth Challenge",
       "years": {
         "2025": {
           "archived": true,
@@ -1469,7 +1488,9 @@
             "web": 14
           },
           "challenge_count": 58,
-          "name": "极客少年挑战赛 CTF 2025",
+          "date_end": "2025-08-29",
+          "date_start": "2025-07-19",
+          "name": "Geek Youth Challenge 2025",
           "refs": [],
           "rounds": [
             {
@@ -1494,7 +1515,7 @@
             "web": 1
           },
           "challenge_count": 1,
-          "name": "极客少年挑战赛 CTF 2026",
+          "name": "Geek Youth Challenge 2026",
           "refs": [],
           "rounds": [
             {
@@ -1511,7 +1532,7 @@
     },
     {
       "id": "jswa",
-      "name": "江苏省大学生网络空间安全知识技能大赛 CTF",
+      "name": "Jiangsu Provincial College Students Cyberspace Security Knowledge and Skills Competition",
       "years": {
         "2025": {
           "archived": true,
@@ -1523,7 +1544,7 @@
             "web": 1
           },
           "challenge_count": 10,
-          "name": "江苏省大学生网络空间安全知识技能大赛 CTF 2025",
+          "name": "Jiangsu Provincial College Students Cyberspace Security Knowledge and Skills Competition 2025",
           "refs": [],
           "rounds": [
             {
@@ -1660,7 +1681,8 @@
     },
     {
       "id": "lanqiaocup",
-      "name": "蓝桥杯 软件赛网络安全赛项 CTF",
+      "name": "Lanqiao Cup National Software and Information Technology Professionals Competition - Cybersecurity Category",
+      "url": "https://www.lanqiao.cn/",
       "years": {
         "2024": {
           "archived": true,
@@ -1669,7 +1691,7 @@
             "misc": 2
           },
           "challenge_count": 3,
-          "name": "蓝桥杯 软件赛网络安全赛项 CTF 2024",
+          "name": "Lanqiao Cup National Software and Information Technology Professionals Competition - Cybersecurity Category 2024",
           "refs": [],
           "rounds": [
             {
@@ -1692,7 +1714,7 @@
             "web": 5
           },
           "challenge_count": 13,
-          "name": "蓝桥杯 软件赛网络安全赛项 CTF 2025",
+          "name": "Lanqiao Cup National Software and Information Technology Professionals Competition - Cybersecurity Category 2025",
           "refs": [],
           "rounds": [
             {
@@ -1716,7 +1738,7 @@
             "web": 8
           },
           "challenge_count": 24,
-          "name": "蓝桥杯 软件赛网络安全赛项 CTF 2026",
+          "name": "Lanqiao Cup National Software and Information Technology Professionals Competition - Cybersecurity Category 2026",
           "refs": [],
           "rounds": [
             {
@@ -1784,7 +1806,7 @@
     },
     {
       "id": "longjiancup",
-      "name": "陇剑杯 网络安全大赛 CTF",
+      "name": "Longjian Cup Cybersecurity Competition",
       "years": {
         "2023": {
           "archived": true,
@@ -1792,7 +1814,7 @@
             "uncategorized": 6
           },
           "challenge_count": 6,
-          "name": "陇剑杯 网络安全大赛 CTF 2023",
+          "name": "Longjian Cup Cybersecurity Competition 2023",
           "refs": [],
           "rounds": [
             {
@@ -1815,7 +1837,7 @@
             "web": 4
           },
           "challenge_count": 28,
-          "name": "陇剑杯 网络安全大赛 CTF 2025",
+          "name": "Longjian Cup Cybersecurity Competition 2025",
           "refs": [],
           "rounds": [
             {
@@ -1832,11 +1854,11 @@
     },
     {
       "id": "mdb",
-      "name": "闽盾杯 CTF",
+      "name": "Mindun Cup CTF",
       "years": {
         "2022": {
           "archived": false,
-          "name": "闽盾杯 CTF 2022",
+          "name": "Mindun Cup CTF 2022",
           "refs": [],
           "rounds": [
             {
@@ -1852,7 +1874,8 @@
     },
     {
       "id": "meituan",
-      "name": "美团高校赛 CTF",
+      "name": "Meituan University CTF",
+      "organizer": "Meituan",
       "years": {
         "2022": {
           "archived": true,
@@ -1861,7 +1884,7 @@
             "web": 2
           },
           "challenge_count": 5,
-          "name": "美团高校赛 CTF 2022",
+          "name": "Meituan University CTF 2022",
           "refs": [],
           "rounds": [
             {
@@ -2177,7 +2200,7 @@
     },
     {
       "id": "nco",
-      "name": "NCO 国家队选拔 CTF",
+      "name": "NCO National Team Selection",
       "years": {
         "2026": {
           "archived": true,
@@ -2189,7 +2212,7 @@
             "web": 9
           },
           "challenge_count": 45,
-          "name": "NCO 国家队选拔 CTF 2026",
+          "name": "NCO National Team Selection 2026",
           "refs": [],
           "rounds": [
             {
@@ -2258,7 +2281,9 @@
     },
     {
       "id": "nest-ctf",
-      "name": "强网 拟态防御国际精英挑战赛 CTF",
+      "name": "Qiangwang Challenge on Cyber Mimic Defense",
+      "organizer": "LoveFromMimic",
+      "url": "https://nest.pmlabs.com.cn/",
       "years": {
         "2026": {
           "archived": true,
@@ -2270,8 +2295,16 @@
             "web": 4
           },
           "challenge_count": 24,
-          "name": "强网 拟态防御国际精英挑战赛 CTF 2026",
-          "refs": [],
+          "date_end": "2026-11-01",
+          "date_start": "2026-10-31",
+          "name": "Qiangwang Challenge on Cyber Mimic Defense 2026",
+          "refs": [
+            {
+              "title": "CTFtime event 3459 (2026 Qiangwang Challenge on Cyber Mimic Defense Qualification)",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/3459/"
+            }
+          ],
           "rounds": [
             {
               "challenge_count": 24,
@@ -2288,6 +2321,7 @@
     {
       "id": "newstar",
       "name": "NewStar CTF",
+      "url": "https://newstar.wiki/",
       "years": {
         "2024": {
           "archived": true,
@@ -2316,7 +2350,7 @@
     },
     {
       "id": "nisa",
-      "name": "NISA2023 CTF",
+      "name": "NISA 2023 CTF",
       "years": {
         "2023": {
           "archived": true,
@@ -2324,7 +2358,7 @@
             "uncategorized": 3
           },
           "challenge_count": 3,
-          "name": "NISA2023 CTF 2023",
+          "name": "NISA 2023 CTF 2023",
           "refs": [],
           "rounds": [
             {
@@ -2341,7 +2375,7 @@
     },
     {
       "id": "omctf",
-      "name": "高校网络安全管理运维赛 CTF",
+      "name": "University Network Security Management and Operations Competition (OMCTF)",
       "years": {
         "2024": {
           "archived": true,
@@ -2349,7 +2383,7 @@
             "uncategorized": 1
           },
           "challenge_count": 1,
-          "name": "高校网络安全管理运维赛 CTF 2024",
+          "name": "University Network Security Management and Operations Competition (OMCTF) 2024",
           "refs": [],
           "rounds": [
             {
@@ -2366,7 +2400,7 @@
     },
     {
       "id": "openharmony",
-      "name": "OpenHarmony CTF 专题赛",
+      "name": "OpenHarmony CTF Special Competition",
       "years": {
         "2025": {
           "archived": true,
@@ -2374,7 +2408,7 @@
             "uncategorized": 1
           },
           "challenge_count": 1,
-          "name": "OpenHarmony CTF 专题赛 2025",
+          "name": "OpenHarmony CTF Special Competition 2025",
           "refs": [],
           "rounds": [
             {
@@ -2391,7 +2425,7 @@
     },
     {
       "id": "pandacup",
-      "name": "熊猫杯 CTF",
+      "name": "Panda Cup CTF (Sichuan)",
       "years": {
         "2024": {
           "archived": true,
@@ -2399,7 +2433,7 @@
             "uncategorized": 1
           },
           "challenge_count": 1,
-          "name": "熊猫杯 CTF 2024",
+          "name": "Panda Cup CTF (Sichuan) 2024",
           "refs": [],
           "rounds": [
             {
@@ -2416,7 +2450,8 @@
     },
     {
       "id": "pengchengcup",
-      "name": "鹏城杯 联邦网络靶场协同攻防演练 CTF",
+      "name": "Pengcheng Cup Federated Cyber Range Cooperation Attack-Defense Exercise",
+      "url": "https://www.pcl.ac.cn/",
       "years": {
         "2024": {
           "archived": true,
@@ -2427,7 +2462,7 @@
             "web": 6
           },
           "challenge_count": 23,
-          "name": "鹏城杯 联邦网络靶场协同攻防演练 CTF 2024",
+          "name": "Pengcheng Cup Federated Cyber Range Cooperation Attack-Defense Exercise 2024",
           "refs": [],
           "rounds": [
             {
@@ -2450,7 +2485,7 @@
             "web": 5
           },
           "challenge_count": 33,
-          "name": "鹏城杯 联邦网络靶场协同攻防演练 CTF 2025",
+          "name": "Pengcheng Cup Federated Cyber Range Cooperation Attack-Defense Exercise 2025",
           "refs": [],
           "rounds": [
             {
@@ -2467,7 +2502,9 @@
     },
     {
       "id": "qwbs",
-      "name": "强网杯 全国网络安全挑战赛 CTF",
+      "name": "Qiangwang Cup National Cybersecurity Challenge",
+      "organizer": "Henan Cyberspace Administration; Henan Provincial Department of Education; Zhengzhou Municipal People's Government; PLA Information Engineering University; Zhengzhou University; Cyber Security Association of China",
+      "url": "https://www.qiangwangbei.com/",
       "years": {
         "2023": {
           "archived": true,
@@ -2479,7 +2516,7 @@
             "web": 3
           },
           "challenge_count": 44,
-          "name": "强网杯 全国网络安全挑战赛 CTF 2023",
+          "name": "Qiangwang Cup National Cybersecurity Challenge 2023",
           "refs": [],
           "rounds": [
             {
@@ -2502,7 +2539,7 @@
             "web": 5
           },
           "challenge_count": 31,
-          "name": "强网杯 全国网络安全挑战赛 CTF 2024",
+          "name": "Qiangwang Cup National Cybersecurity Challenge 2024",
           "refs": [],
           "rounds": [
             {
@@ -2526,7 +2563,7 @@
             "web": 8
           },
           "challenge_count": 39,
-          "name": "强网杯 全国网络安全挑战赛 CTF 2025",
+          "name": "Qiangwang Cup National Cybersecurity Challenge 2025",
           "refs": [],
           "rounds": [
             {
@@ -2555,7 +2592,7 @@
             "web": 11
           },
           "challenge_count": 61,
-          "name": "强网杯 全国网络安全挑战赛 CTF 2026",
+          "name": "Qiangwang Cup National Cybersecurity Challenge 2026",
           "refs": [],
           "rounds": [
             {
@@ -3228,7 +3265,7 @@
     },
     {
       "id": "sdnsisc",
-      "name": "山东省大学生网络安全技能大赛 CTF",
+      "name": "Shandong Provincial College Students Cybersecurity Skills Competition",
       "years": {
         "2025": {
           "archived": true,
@@ -3239,7 +3276,7 @@
             "web": 2
           },
           "challenge_count": 9,
-          "name": "山东省大学生网络安全技能大赛 CTF 2025",
+          "name": "Shandong Provincial College Students Cybersecurity Skills Competition 2025",
           "refs": [],
           "rounds": [
             {
@@ -3256,7 +3293,7 @@
     },
     {
       "id": "shangmicup",
-      "name": "熵密杯 密码应用安全挑战赛 CTF",
+      "name": "Shangmi Cup Cryptographic Application Security Challenge",
       "years": {
         "2024": {
           "archived": true,
@@ -3264,7 +3301,7 @@
             "uncategorized": 6
           },
           "challenge_count": 6,
-          "name": "熵密杯 密码应用安全挑战赛 CTF 2024",
+          "name": "Shangmi Cup Cryptographic Application Security Challenge 2024",
           "refs": [],
           "rounds": [
             {
@@ -3281,7 +3318,8 @@
     },
     {
       "id": "shenyang-car",
-      "name": "中国（沈阳）智能网联汽车大赛 天融信杯 信息安全攻防赛 CTF",
+      "name": "China (Shenyang) Intelligent Connected Vehicle Competition - Tianrongxin Cup Information Security Attack-Defense Contest",
+      "organizer": "Tianrongxin (Topsec)",
       "years": {
         "2023": {
           "archived": true,
@@ -3293,7 +3331,9 @@
             "web": 1
           },
           "challenge_count": 12,
-          "name": "中国（沈阳）智能网联汽车大赛 天融信杯 信息安全攻防赛 CTF 2023",
+          "date_end": "2023-07-09",
+          "date_start": "2023-07-09",
+          "name": "China (Shenyang) Intelligent Connected Vehicle Competition - Tianrongxin Cup Information Security Attack-Defense Contest 2023",
           "refs": [],
           "rounds": [
             {
@@ -3310,7 +3350,7 @@
     },
     {
       "id": "shuxincup",
-      "name": "数据安全大赛（数信杯） CTF",
+      "name": "Shuxin Cup Data Security Competition",
       "years": {
         "2024": {
           "archived": true,
@@ -3318,7 +3358,7 @@
             "uncategorized": 53
           },
           "challenge_count": 53,
-          "name": "数据安全大赛（数信杯） CTF 2024",
+          "name": "Shuxin Cup Data Security Competition 2024",
           "refs": [],
           "rounds": [
             {
@@ -3694,7 +3734,7 @@
     },
     {
       "id": "unclassified-single-challenge",
-      "name": "待归属单题仓库",
+      "name": "Unclassified Single-Challenge Repositories",
       "years": {
         "2023": {
           "archived": true,
@@ -3703,7 +3743,7 @@
             "uncategorized": 5
           },
           "challenge_count": 6,
-          "name": "待归属单题仓库 2023",
+          "name": "Unclassified Single-Challenge Repositories 2023",
           "refs": [],
           "rounds": [
             {
@@ -3721,6 +3761,8 @@
     {
       "id": "vnctf",
       "name": "VNCTF",
+      "organizer": "V&N Team",
+      "url": "https://vnteam.cn/vnctf/",
       "years": {
         "2024": {
           "archived": true,
@@ -3745,7 +3787,7 @@
     },
     {
       "id": "wbq",
-      "name": "湾区杯 网络安全大赛 CTF",
+      "name": "Wanqu Cup Cybersecurity Competition",
       "years": {
         "2025": {
           "archived": true,
@@ -3757,7 +3799,7 @@
             "web": 3
           },
           "challenge_count": 16,
-          "name": "湾区杯 网络安全大赛 CTF 2025",
+          "name": "Wanqu Cup Cybersecurity Competition 2025",
           "refs": [],
           "rounds": [
             {
@@ -3781,7 +3823,7 @@
             "web": 15
           },
           "challenge_count": 54,
-          "name": "湾区杯 网络安全大赛 CTF 2026",
+          "name": "Wanqu Cup Cybersecurity Competition 2026",
           "refs": [],
           "rounds": [
             {
@@ -3804,7 +3846,8 @@
     },
     {
       "id": "wdb",
-      "name": "网鼎杯 网络安全大赛 CTF",
+      "name": "Wangding Cup Cybersecurity Competition",
+      "url": "https://www.wangdingcup.com/",
       "years": {
         "2024": {
           "archived": true,
@@ -3817,7 +3860,7 @@
             "web": 2
           },
           "challenge_count": 34,
-          "name": "网鼎杯 网络安全大赛 CTF 2024",
+          "name": "Wangding Cup Cybersecurity Competition 2024",
           "refs": [],
           "rounds": [
             {
@@ -4005,7 +4048,7 @@
     },
     {
       "id": "xhlj",
-      "name": "西湖论剑·中国杭州网络安全技能大赛 CTF",
+      "name": "West Lake Lunjian Cyber Security Skills Competition",
       "years": {
         "2022": {
           "archived": true,
@@ -4015,7 +4058,7 @@
             "web": 3
           },
           "challenge_count": 11,
-          "name": "西湖论剑·中国杭州网络安全技能大赛 CTF 2022",
+          "name": "West Lake Lunjian Cyber Security Skills Competition 2022",
           "refs": [],
           "rounds": [
             {
@@ -4034,7 +4077,7 @@
             "uncategorized": 1
           },
           "challenge_count": 1,
-          "name": "西湖论剑·中国杭州网络安全技能大赛 CTF 2023",
+          "name": "West Lake Lunjian Cyber Security Skills Competition 2023",
           "refs": [],
           "rounds": [
             {
@@ -4051,7 +4094,7 @@
     },
     {
       "id": "ycb",
-      "name": "羊城杯 粤港澳大湾区网络安全大赛 CTF",
+      "name": "Yangcheng Cup Greater Bay Area Cybersecurity Competition",
       "years": {
         "2024": {
           "archived": true,
@@ -4065,7 +4108,7 @@
             "web": 5
           },
           "challenge_count": 31,
-          "name": "羊城杯 粤港澳大湾区网络安全大赛 CTF 2024",
+          "name": "Yangcheng Cup Greater Bay Area Cybersecurity Competition 2024",
           "refs": [],
           "rounds": [
             {
@@ -4088,7 +4131,7 @@
             "web": 6
           },
           "challenge_count": 25,
-          "name": "羊城杯 粤港澳大湾区网络安全大赛 CTF 2026",
+          "name": "Yangcheng Cup Greater Bay Area Cybersecurity Competition 2026",
           "refs": [],
           "rounds": [
             {
@@ -4105,7 +4148,8 @@
     },
     {
       "id": "zeekr",
-      "name": "极氪全球汽车网络安全挑战赛 CTF",
+      "name": "Zeekr Global Automotive Cybersecurity Challenge",
+      "organizer": "Zeekr (Geely)",
       "years": {
         "2026": {
           "archived": true,
@@ -4113,7 +4157,7 @@
             "uncategorized": 14
           },
           "challenge_count": 14,
-          "name": "极氪全球汽车网络安全挑战赛 CTF 2026",
+          "name": "Zeekr Global Automotive Cybersecurity Challenge 2026",
           "refs": [],
           "rounds": [
             {
@@ -4130,7 +4174,7 @@
     },
     {
       "id": "zjsdxs",
-      "name": "浙江省大学生网络与信息安全竞赛 CTF",
+      "name": "Zhejiang Provincial College Students Network and Information Security Competition",
       "years": {
         "2023": {
           "archived": true,
@@ -4141,7 +4185,7 @@
             "web": 1
           },
           "challenge_count": 11,
-          "name": "浙江省大学生网络与信息安全竞赛 CTF 2023",
+          "name": "Zhejiang Provincial College Students Network and Information Security Competition 2023",
           "refs": [],
           "rounds": [
             {
@@ -4165,7 +4209,7 @@
             "web": 5
           },
           "challenge_count": 37,
-          "name": "浙江省大学生网络与信息安全竞赛 CTF 2024",
+          "name": "Zhejiang Provincial College Students Network and Information Security Competition 2024",
           "refs": [],
           "rounds": [
             {
@@ -4196,7 +4240,7 @@
             "web": 4
           },
           "challenge_count": 25,
-          "name": "浙江省大学生网络与信息安全竞赛 CTF 2026",
+          "name": "Zhejiang Provincial College Students Network and Information Security Competition 2026",
           "refs": [],
           "rounds": [
             {
