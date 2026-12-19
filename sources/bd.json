@@ -2,7 +2,7 @@
   "country": "BD",
   "events": [
     {
-      "id": "bdsec",
+      "id": "bdsec-ctf",
       "name": "BDSec",
       "organizer": "Knight Squad",
       "url": "https://2026.bdsec-ctf.com/",
@@ -41,7 +41,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/bdsec/2022",
+          "slug": "competitions/bdsec-ctf/2022",
           "status": "completed"
         },
         "2023": {
@@ -79,7 +79,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/bdsec/2023",
+          "slug": "competitions/bdsec-ctf/2023",
           "status": "completed"
         },
         "2025": {
@@ -119,7 +119,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/bdsec/2025",
+          "slug": "competitions/bdsec-ctf/2025",
           "status": "completed"
         },
         "2026": {
@@ -156,13 +156,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/bdsec/2026",
+          "slug": "competitions/bdsec-ctf/2026",
           "status": "completed"
         }
       }
     },
     {
-      "id": "hicybercon",
+      "id": "hicybercon-ctf",
       "name": "HICyberCon",
       "organizer": "HiddenInvestigations",
       "url": "https://ctf.hiddeninvestigations.net/",
@@ -208,7 +208,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/hicybercon/2026",
+          "slug": "competitions/hicybercon-ctf/2026",
           "status": "completed"
         }
       }
