@@ -2,7 +2,132 @@
   "country": "VN",
   "events": [
     {
-      "id": "cscv",
+      "id": "bkisc-ctf",
+      "name": "BKISC",
+      "organizer": "BK-ISC",
+      "url": "https://ctf.bkisc.com/",
+      "years": {
+        "2026": {
+          "archived": true,
+          "category_counts": {
+            "blockchain": 1,
+            "crypto": 6,
+            "forensics": 5,
+            "misc": 4,
+            "osint": 1,
+            "pwn": 8,
+            "rev": 5,
+            "web": 5
+          },
+          "challenge_count": 35,
+          "date_end": "2026-05-10",
+          "date_start": "2026-05-09",
+          "name": "BKISC 2026",
+          "participant_count": 79,
+          "refs": [
+            {
+              "title": "CTFtime event 2927",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2927/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BKISC/2026"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 35,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/bkisc-ctf/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "blaze-ctf",
+      "name": "Blaze",
+      "organizer": "HackersWhoBlaze",
+      "url": "https://ctf.420blaze.in/",
+      "years": {
+        "2018": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 6
+          },
+          "challenge_count": 6,
+          "date_end": "2018-04-25",
+          "date_start": "2018-04-20",
+          "name": "Blaze 2018",
+          "participant_count": 72,
+          "refs": [
+            {
+              "title": "CTFtime event 591",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/591/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Blaze/2018"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 6,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/blaze-ctf/2018",
+          "status": "completed"
+        },
+        "2019": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 3
+          },
+          "challenge_count": 3,
+          "date_end": "2019-04-25",
+          "date_start": "2019-04-20",
+          "name": "Blaze 2019",
+          "participant_count": 63,
+          "refs": [
+            {
+              "title": "CTFtime event 790",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/790/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Blaze/2019"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 3,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/blaze-ctf/2019",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "cscv-ctf",
       "name": "Cuộc thi Sinh viên An ninh mạng",
       "organizer": "National Cyber Security Association (NCA)",
       "url": "https://cscv.vn/",
@@ -56,7 +181,7 @@
               "type": "final"
             }
           ],
-          "slug": "competitions/cscv/2025",
+          "slug": "competitions/cscv-ctf/2025",
           "status": "completed"
         },
         "2026": {
@@ -108,7 +233,7 @@
               "type": "final"
             }
           ],
-          "slug": "competitions/cscv/2026",
+          "slug": "competitions/cscv-ctf/2026",
           "status": "completed"
         }
       }
@@ -418,7 +543,14 @@
           "status": "completed"
         },
         "2023": {
-          "archived": false,
+          "archived": true,
+          "category_counts": {
+            "crypto": 6,
+            "pwn": 4,
+            "rev": 2,
+            "web": 1
+          },
+          "challenge_count": 13,
           "date_end": "2023-05-21",
           "date_start": "2023-05-06",
           "name": "HCMUS-CTF 2023",
@@ -427,6 +559,11 @@
               "title": "HCMUS CTF 2023 Qualifications — CTFtime",
               "type": "third_party_archive",
               "url": "https://ctftime.org/event/1944"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/HCMUS/2023"
             },
             {
               "title": "UIT tiếp tục khẳng định vị thế với lần thứ 3 “thống trị” cuộc thi ATTT HCMUS-CTF",
@@ -441,6 +578,7 @@
           ],
           "rounds": [
             {
+              "challenge_count": 13,
               "delivery": "online",
               "id": "qualification",
               "name": "Qualification",
@@ -567,10 +705,15 @@
       "url": "https://ctf.isitdtu.com/",
       "years": {
         "2018": {
-          "archived": false,
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 5
+          },
+          "challenge_count": 5,
           "date_end": "2018-09-09",
           "date_start": "2018-07-28",
           "name": "ISITDTU CTF 2018",
+          "participant_count": 72,
           "refs": [
             {
               "title": "ISITDTU CTF 2018 Quals — CTFtime",
@@ -581,13 +724,19 @@
               "title": "ISITDTU CTF 2018 Finals — CTFtime",
               "type": "third_party_archive",
               "url": "https://ctftime.org/event/658"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/ISITDTU/2018/Quals"
             }
           ],
           "rounds": [
             {
+              "challenge_count": 5,
               "delivery": "online",
               "id": "qualification",
-              "name": "Qualification",
+              "name": "Qualifiers",
               "type": "qualification"
             },
             {
@@ -601,10 +750,15 @@
           "status": "completed"
         },
         "2019": {
-          "archived": false,
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 5
+          },
+          "challenge_count": 5,
           "date_end": "2019-08-11",
           "date_start": "2019-06-29",
           "name": "ISITDTU CTF 2019",
+          "participant_count": 145,
           "refs": [
             {
               "title": "ISITDTU CTF 2019 Quals — CTFtime",
@@ -615,13 +769,19 @@
               "title": "ISITDTU CTF 2019 Finals — CTFtime",
               "type": "third_party_archive",
               "url": "https://ctftime.org/event/804"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/ISITDTU/2019/Quals"
             }
           ],
           "rounds": [
             {
+              "challenge_count": 5,
               "delivery": "online",
               "id": "qualification",
-              "name": "Qualification",
+              "name": "Qualifiers",
               "type": "qualification"
             },
             {
@@ -669,10 +829,18 @@
           "status": "completed"
         },
         "2021": {
-          "archived": false,
+          "archived": true,
+          "category_counts": {
+            "crypto": 3,
+            "pwn": 4,
+            "rev": 2,
+            "web": 2
+          },
+          "challenge_count": 11,
           "date_end": "2021-12-25",
           "date_start": "2021-11-27",
           "name": "ISITDTU CTF 2021",
+          "participant_count": 41,
           "refs": [
             {
               "title": "ISITDTU CTF 2021 Quals — CTFtime",
@@ -683,13 +851,19 @@
               "title": "ISITDTU CTF 2021 Finals — CTFtime",
               "type": "third_party_archive",
               "url": "https://ctftime.org/event/1537"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/ISITDTU/2021/Quals"
             }
           ],
           "rounds": [
             {
+              "challenge_count": 11,
               "delivery": "online",
               "id": "qualification",
-              "name": "Qualification",
+              "name": "Qualifiers",
               "type": "qualification"
             },
             {
@@ -703,10 +877,18 @@
           "status": "completed"
         },
         "2022": {
-          "archived": false,
+          "archived": true,
+          "category_counts": {
+            "crypto": 3,
+            "pwn": 2,
+            "rev": 3,
+            "web": 4
+          },
+          "challenge_count": 12,
           "date_end": "2022-12-18",
           "date_start": "2022-11-12",
           "name": "ISITDTU CTF 2022",
+          "participant_count": 92,
           "refs": [
             {
               "title": "ISITDTU CTF 2022 Quals — CTFtime",
@@ -717,13 +899,19 @@
               "title": "ISITDTU CTF 2022 Finals — CTFtime",
               "type": "third_party_archive",
               "url": "https://ctftime.org/event/1829"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/ISITDTU/2022/Quals"
             }
           ],
           "rounds": [
             {
+              "challenge_count": 12,
               "delivery": "online",
               "id": "qualification",
-              "name": "Qualification",
+              "name": "Qualifiers",
               "type": "qualification"
             },
             {
@@ -737,10 +925,19 @@
           "status": "completed"
         },
         "2023": {
-          "archived": false,
+          "archived": true,
+          "category_counts": {
+            "crypto": 5,
+            "misc": 2,
+            "pwn": 6,
+            "rev": 6,
+            "web": 7
+          },
+          "challenge_count": 26,
           "date_end": "2023-12-10",
           "date_start": "2023-10-14",
           "name": "ISITDTU CTF 2023",
+          "participant_count": 45,
           "refs": [
             {
               "title": "ISITDTU CTF 2023 Quals — CTFtime",
@@ -751,13 +948,19 @@
               "title": "ISITDTU CTF 2023 Finals — CTFtime",
               "type": "third_party_archive",
               "url": "https://ctftime.org/event/2090"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/ISITDTU/2023/Quals"
             }
           ],
           "rounds": [
             {
+              "challenge_count": 26,
               "delivery": "online",
               "id": "qualification",
-              "name": "Qualification",
+              "name": "Qualifiers",
               "type": "qualification"
             },
             {
@@ -771,10 +974,19 @@
           "status": "completed"
         },
         "2024": {
-          "archived": false,
+          "archived": true,
+          "category_counts": {
+            "crypto": 5,
+            "forensics": 5,
+            "pwn": 4,
+            "rev": 6,
+            "web": 5
+          },
+          "challenge_count": 25,
           "date_end": "2024-12-08",
           "date_start": "2024-10-26",
           "name": "ISITDTU CTF 2024",
+          "participant_count": 81,
           "refs": [
             {
               "title": "ISITDTU CTF 2024 Quals — CTFtime",
@@ -785,13 +997,19 @@
               "title": "ISITDTU CTF 2024 Finals — CTFtime",
               "type": "third_party_archive",
               "url": "https://ctftime.org/event/2510"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/ISITDTU/2024/Quals"
             }
           ],
           "rounds": [
             {
+              "challenge_count": 25,
               "delivery": "online",
               "id": "qualification",
-              "name": "Qualification",
+              "name": "Qualifiers",
               "type": "qualification"
             },
             {
@@ -802,6 +1020,142 @@
             }
           ],
           "slug": "competitions/isitdtu-ctf/2024",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "lyknctf",
+      "name": "LYKNCTF",
+      "organizer": "FolodyCTF",
+      "url": "https://ctf.itzdenkii.me/",
+      "years": {
+        "2026": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 7,
+            "forensics": 9,
+            "misc": 4,
+            "osint": 11,
+            "pwn": 7,
+            "rev": 10,
+            "web": 1
+          },
+          "challenge_count": 49,
+          "date_end": "2026-07-08",
+          "date_start": "2026-07-06",
+          "name": "LYKNCTF 2026",
+          "participant_count": 112,
+          "refs": [
+            {
+              "title": "CTFtime event 3280",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/3280/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/LYKNCTF/2026"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 49,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/lyknctf/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "meepwn-ctf",
+      "name": "MeePwn",
+      "organizer": "MeePwn",
+      "url": "https://ctf.meepwn.team/",
+      "years": {
+        "2018": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 5
+          },
+          "challenge_count": 5,
+          "date_end": "2018-07-15",
+          "date_start": "2018-07-13",
+          "name": "MeePwn 2018",
+          "participant_count": 157,
+          "refs": [
+            {
+              "title": "CTFtime event 625",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/625/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/MeePwn/2018/Quals"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 5,
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualifiers",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/meepwn-ctf/2018",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "n0v4ctf",
+      "name": "N0v4CTF",
+      "organizer": "NovaRun",
+      "url": "https://n0v4ctf.devs.surf/",
+      "years": {
+        "2026": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 7,
+            "forensics": 4,
+            "osint": 3,
+            "pwn": 6,
+            "rev": 4
+          },
+          "challenge_count": 24,
+          "date_end": "2026-11-28",
+          "date_start": "2026-11-27",
+          "name": "N0v4CTF 2026",
+          "participant_count": 107,
+          "refs": [
+            {
+              "title": "CTFtime event 3512",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/3512/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/N0v4CTF/2026"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 24,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/n0v4ctf/2026",
           "status": "completed"
         }
       }
@@ -872,7 +1226,7 @@
       }
     },
     {
-      "id": "svattt",
+      "id": "svattt-ctf",
       "name": "Sinh viên với An toàn thông tin",
       "organizer": "Vietnam Information Security Association (VNISA)",
       "url": "https://ascis.vnisa.org.vn/",
@@ -913,7 +1267,7 @@
               "type": "final"
             }
           ],
-          "slug": "competitions/svattt/2023",
+          "slug": "competitions/svattt-ctf/2023",
           "status": "completed"
         },
         "2024": {
@@ -960,13 +1314,417 @@
               "type": "final"
             }
           ],
-          "slug": "competitions/svattt/2024",
+          "slug": "competitions/svattt-ctf/2024",
           "status": "completed"
         }
       }
     },
     {
-      "id": "whitehat-contest",
+      "id": "tetctf",
+      "name": "TetCTF",
+      "organizer": "TetCTF",
+      "url": "https://ctf.hackemall.live/",
+      "years": {
+        "2020": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 5
+          },
+          "challenge_count": 5,
+          "date_end": "2020-01-06",
+          "date_start": "2019-12-31",
+          "name": "TetCTF 2020",
+          "participant_count": 75,
+          "refs": [
+            {
+              "title": "CTFtime event 955",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/955/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/TetCTF/2020"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 5,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/tetctf/2020",
+          "status": "completed"
+        },
+        "2021": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 5
+          },
+          "challenge_count": 5,
+          "date_end": "2021-01-03",
+          "date_start": "2021-01-01",
+          "name": "TetCTF 2021",
+          "participant_count": 89,
+          "refs": [
+            {
+              "title": "CTFtime event 1213",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1213/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/TetCTF/2021"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 5,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/tetctf/2021",
+          "status": "completed"
+        },
+        "2022": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 4,
+            "pwn": 4,
+            "rev": 3,
+            "web": 3
+          },
+          "challenge_count": 14,
+          "date_end": "2022-01-02",
+          "date_start": "2022-01-01",
+          "name": "TetCTF 2022",
+          "participant_count": 82,
+          "refs": [
+            {
+              "title": "CTFtime event 1540",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1540/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/TetCTF/2022"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 14,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/tetctf/2022",
+          "status": "completed"
+        },
+        "2023": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 6,
+            "pwn": 4,
+            "web": 5
+          },
+          "challenge_count": 15,
+          "date_end": "2023-01-03",
+          "date_start": "2023-01-01",
+          "name": "TetCTF 2023",
+          "participant_count": 58,
+          "refs": [
+            {
+              "title": "CTFtime event 1842",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1842/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/TetCTF/2023"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 15,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/tetctf/2023",
+          "status": "completed"
+        },
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 4,
+            "misc": 1,
+            "pwn": 3,
+            "rev": 3,
+            "web": 1
+          },
+          "challenge_count": 12,
+          "date_end": "2024-01-29",
+          "date_start": "2024-01-27",
+          "name": "TetCTF 2024",
+          "participant_count": 155,
+          "refs": [
+            {
+              "title": "CTFtime event 2212",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2212/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/TetCTF/2024"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 12,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/tetctf/2024",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "v1t-ctf",
+      "name": "V1T",
+      "organizer": "R4wr",
+      "url": "https://ctf.v1t.site/",
+      "years": {
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 7,
+            "forensics": 4,
+            "misc": 7,
+            "osint": 5,
+            "pwn": 5,
+            "rev": 6
+          },
+          "challenge_count": 34,
+          "date_end": "2025-11-02",
+          "date_start": "2025-10-31",
+          "name": "V1T 2025",
+          "participant_count": 194,
+          "refs": [
+            {
+              "title": "CTFtime event 2920",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2920/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/V1T/2025"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 34,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/v1t-ctf/2025",
+          "status": "completed"
+        },
+        "2026": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 7,
+            "forensics": 8,
+            "hardware": 3,
+            "misc": 10,
+            "osint": 7,
+            "pwn": 3,
+            "rev": 10,
+            "web": 4
+          },
+          "challenge_count": 52,
+          "date_end": "2026-06-28",
+          "date_start": "2026-06-27",
+          "name": "V1T 2026",
+          "participant_count": 242,
+          "refs": [
+            {
+              "title": "CTFtime event 3249",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/3249/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/V1T/2026"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 52,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/v1t-ctf/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "viettel-mates-ctf",
+      "name": "Viettel Mates",
+      "organizer": "PiggyBird",
+      "url": "https://matesctf.org/play/",
+      "years": {
+        "2018": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 3
+          },
+          "challenge_count": 3,
+          "date_end": "2018-06-17",
+          "date_start": "2018-06-16",
+          "name": "Viettel Mates 2018",
+          "participant_count": 123,
+          "refs": [
+            {
+              "title": "CTFtime event 629",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/629/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/ViettelMates/2018"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 3,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/viettel-mates-ctf/2018",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "wannagame-championship-ctf",
+      "name": "WannaGameChampionship",
+      "organizer": "Wanna.One",
+      "url": "https://ctf.cnsc.com.vn/",
+      "years": {
+        "2023": {
+          "archived": true,
+          "category_counts": {
+            "blockchain": 3,
+            "crypto": 4,
+            "forensics": 2,
+            "pwn": 2,
+            "rev": 4,
+            "web": 5
+          },
+          "challenge_count": 20,
+          "date_end": "2023-12-04",
+          "date_start": "2023-12-02",
+          "name": "WannaGameChampionship 2023",
+          "participant_count": 21,
+          "refs": [
+            {
+              "title": "CTFtime event 2146",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2146/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/WannaGameChampionship/2023"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 20,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/wannagame-championship-ctf/2023",
+          "status": "completed"
+        },
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "blockchain": 4,
+            "crypto": 5,
+            "forensics": 3,
+            "misc": 1,
+            "pwn": 5,
+            "rev": 5,
+            "web": 7
+          },
+          "challenge_count": 30,
+          "date_end": "2025-12-08",
+          "date_start": "2025-12-06",
+          "name": "WannaGameChampionship 2025",
+          "participant_count": 111,
+          "refs": [
+            {
+              "title": "CTFtime event 2898",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2898/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/WannaGameChampionship/2025"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 30,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/wannagame-championship-ctf/2025",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "whitehat-contest-ctf",
       "name": "WhiteHat Contest",
       "organizer": "WhiteHat.vn",
       "url": "https://wargame.whitehat.vn/Contests",
@@ -991,7 +1749,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/whitehat-contest/2015",
+          "slug": "competitions/whitehat-contest-ctf/2015",
           "status": "completed"
         },
         "2016": {
@@ -1025,7 +1783,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/whitehat-contest/2016",
+          "slug": "competitions/whitehat-contest-ctf/2016",
           "status": "completed"
         },
         "2017": {
@@ -1048,13 +1806,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/whitehat-contest/2017",
+          "slug": "competitions/whitehat-contest-ctf/2017",
           "status": "completed"
         }
       }
     },
     {
-      "id": "whitehat-grand-prix",
+      "id": "whitehat-grand-prix-ctf",
       "name": "WhiteHat Grand Prix",
       "organizer": "WhiteHat.vn",
       "url": "https://grandprix.whitehatvn.com/",
@@ -1090,7 +1848,7 @@
               "type": "final"
             }
           ],
-          "slug": "competitions/whitehat-grand-prix/2015",
+          "slug": "competitions/whitehat-grand-prix-ctf/2015",
           "status": "completed"
         },
         "2016": {
@@ -1113,7 +1871,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/whitehat-grand-prix/2016",
+          "slug": "competitions/whitehat-grand-prix-ctf/2016",
           "status": "completed"
         },
         "2017": {
@@ -1136,14 +1894,19 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/whitehat-grand-prix/2017",
+          "slug": "competitions/whitehat-grand-prix-ctf/2017",
           "status": "completed"
         },
         "2018": {
-          "archived": false,
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 3
+          },
+          "challenge_count": 3,
           "date_end": "2018-11-01",
           "date_start": "2018-08-18",
           "name": "WhiteHat Grand Prix 2018",
+          "participant_count": 100,
           "refs": [
             {
               "title": "WhiteHat Grand Prix 2018 – Quals — CTFtime",
@@ -1154,13 +1917,19 @@
               "title": "WhiteHat Grand Prix 2018 – Final Round — CTFtime",
               "type": "third_party_archive",
               "url": "https://ctftime.org/event/697"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/WhiteHat/2018/Quals"
             }
           ],
           "rounds": [
             {
+              "challenge_count": 3,
               "delivery": "online",
               "id": "qualification",
-              "name": "Qualification Round",
+              "name": "Qualifiers",
               "type": "qualification"
             },
             {
@@ -1170,14 +1939,19 @@
               "type": "final"
             }
           ],
-          "slug": "competitions/whitehat-grand-prix/2018",
+          "slug": "competitions/whitehat-grand-prix-ctf/2018",
           "status": "completed"
         },
         "2020": {
-          "archived": false,
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 2
+          },
+          "challenge_count": 2,
           "date_end": "2020-12-27",
           "date_start": "2020-01-04",
           "name": "WhiteHat Grand Prix 06",
+          "participant_count": 108,
           "refs": [
             {
               "title": "WhiteHat Grand Prix 06 – Final Round — CTFtime",
@@ -1188,13 +1962,19 @@
               "title": "WhiteHat Grand Prix 06 – Quals — CTFtime",
               "type": "third_party_archive",
               "url": "https://ctftime.org/event/942"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/WhiteHat/2020/Quals"
             }
           ],
           "rounds": [
             {
+              "challenge_count": 2,
               "delivery": "online",
               "id": "qualification",
-              "name": "Qualification Round",
+              "name": "Qualifiers",
               "type": "qualification"
             },
             {
@@ -1204,7 +1984,7 @@
               "type": "final"
             }
           ],
-          "slug": "competitions/whitehat-grand-prix/2020",
+          "slug": "competitions/whitehat-grand-prix-ctf/2020",
           "status": "completed"
         }
       }
