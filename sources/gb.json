@@ -2,7 +2,7 @@
   "country": "GB",
   "events": [
     {
-      "id": "cyberapocalypse",
+      "id": "cyber-apocalypse-ctf",
       "name": "CyberApocalypse",
       "organizer": "Hack The Box",
       "url": "https://ctf.hackthebox.com/event/details/cyber-apocalypse-ctf-2025-tales-from-eldoria-2107",
@@ -46,7 +46,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/cyberapocalypse/2025",
+          "slug": "competitions/cyber-apocalypse-ctf/2025",
           "status": "completed"
         }
       }
@@ -130,7 +130,7 @@
       }
     },
     {
-      "id": "ramunchers",
+      "id": "ramunchers-ctf",
       "name": "RAMunchers",
       "organizer": "R0073R5",
       "url": "https://ctf.ramunchers.com/",
@@ -171,7 +171,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/ramunchers/2026",
+          "slug": "competitions/ramunchers-ctf/2026",
           "status": "completed"
         }
       }
@@ -222,7 +222,7 @@
       }
     },
     {
-      "id": "stacksmash",
+      "id": "stacksmash-ctf",
       "name": "StackSmash",
       "organizer": "Hack The Box",
       "url": "http://ctf.hackthebox.com/",
@@ -258,13 +258,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/stacksmash/2025",
+          "slug": "competitions/stacksmash-ctf/2025",
           "status": "completed"
         }
       }
     },
     {
-      "id": "talldwarfhostinghostingtakeover",
+      "id": "talldwarf-hosting-hosting-takeover-ctf",
       "name": "TallDwarfHostingHostingTakeover",
       "organizer": "TallDwarf Hosting",
       "url": "https://ctf.talldwarfhosting.com/",
@@ -302,13 +302,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/talldwarfhostinghostingtakeover/2026",
+          "slug": "competitions/talldwarf-hosting-hosting-takeover-ctf/2026",
           "status": "completed"
         }
       }
     },
     {
-      "id": "union",
+      "id": "union-ctf",
       "name": "Union",
       "organizer": "the cr0wn",
       "url": "https://ctf.cr0wn.uk/",
@@ -347,7 +347,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/union/2021",
+          "slug": "competitions/union-ctf/2021",
           "status": "completed"
         }
       }
