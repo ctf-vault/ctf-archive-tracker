@@ -2,7 +2,7 @@
   "country": "ES",
   "events": [
     {
-      "id": "47con",
+      "id": "47con-ctf",
       "name": "47CON",
       "organizer": "SUGUS",
       "url": "https://sugusuva.es/ctfd/",
@@ -43,13 +43,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/47con/2026",
+          "slug": "competitions/47con-ctf/2026",
           "status": "completed"
         }
       }
     },
     {
-      "id": "the-hacker-conclave",
+      "id": "the-hacker-conclave-ctf",
       "name": "TheHackerConclave",
       "organizer": "C0nclav3",
       "url": "https://ctf.thehackerconclave.es/",
@@ -87,7 +87,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/the-hacker-conclave/2024",
+          "slug": "competitions/the-hacker-conclave-ctf/2024",
           "status": "completed"
         }
       }
