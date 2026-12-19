@@ -2,7 +2,7 @@
   "country": "AU",
   "events": [
     {
-      "id": "bsidescanberra",
+      "id": "bsides-canberra-ctf",
       "name": "BSides Canberra",
       "organizer": "cybears_au",
       "url": "https://ctf.cybears.io/",
@@ -40,13 +40,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/bsidescanberra/2021",
+          "slug": "competitions/bsides-canberra-ctf/2021",
           "status": "completed"
         }
       }
     },
     {
-      "id": "bushbash",
+      "id": "bushbash-ctf",
       "name": "BushBash",
       "organizer": "CSSA",
       "url": "http://bushbash.cssa.club/",
@@ -86,13 +86,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/bushbash/2026",
+          "slug": "competitions/bushbash-ctf/2026",
           "status": "completed"
         }
       }
     },
     {
-      "id": "css",
+      "id": "css-ctf",
       "name": "CSS",
       "organizer": "suɐǝpodᴉʇuɐ",
       "url": "https://ctf.cybersecurity.sydney/",
@@ -136,13 +136,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/css/2026",
+          "slug": "competitions/css-ctf/2026",
           "status": "completed"
         }
       }
     },
     {
-      "id": "downunderctf",
+      "id": "downunder-ctf",
       "name": "DownUnderCTF",
       "organizer": "DownUnderCTF",
       "url": "https://2025.duc.tf/",
@@ -178,7 +178,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/downunderctf/2020",
+          "slug": "competitions/downunder-ctf/2020",
           "status": "completed"
         },
         "2021": {
@@ -216,7 +216,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/downunderctf/2021",
+          "slug": "competitions/downunder-ctf/2021",
           "status": "completed"
         },
         "2022": {
@@ -254,7 +254,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/downunderctf/2022",
+          "slug": "competitions/downunder-ctf/2022",
           "status": "completed"
         },
         "2023": {
@@ -293,7 +293,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/downunderctf/2023",
+          "slug": "competitions/downunder-ctf/2023",
           "status": "completed"
         },
         "2024": {
@@ -334,7 +334,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/downunderctf/2024",
+          "slug": "competitions/downunder-ctf/2024",
           "status": "completed"
         },
         "2025": {
@@ -375,13 +375,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/downunderctf/2025",
+          "slug": "competitions/downunder-ctf/2025",
           "status": "completed"
         }
       }
     },
     {
-      "id": "k17",
+      "id": "k17-ctf",
       "name": "K17",
       "organizer": "K17",
       "url": "https://scoreboard.k17ctf.secso.cc/",
@@ -422,7 +422,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/k17/2025",
+          "slug": "competitions/k17-ctf/2025",
           "status": "completed"
         },
         "2026": {
@@ -462,13 +462,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/k17/2026",
+          "slug": "competitions/k17-ctf/2026",
           "status": "completed"
         }
       }
     },
     {
-      "id": "outbackoverflow",
+      "id": "outbackoverflow-ctf",
       "name": "OutbackOverflow",
       "organizer": "HSCC",
       "url": "http://ctf.hscyber.org/",
@@ -509,7 +509,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/outbackoverflow/2026",
+          "slug": "competitions/outbackoverflow-ctf/2026",
           "status": "completed"
         }
       }
