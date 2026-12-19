@@ -177,7 +177,7 @@
       }
     },
     {
-      "id": "hack-for-a-change",
+      "id": "hack-for-a-change-ctf",
       "name": "HackForAChange",
       "organizer": "Hack for a Change",
       "url": "https://www.hackforachange.org/",
@@ -213,7 +213,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/hack-for-a-change/2026",
+          "slug": "competitions/hack-for-a-change-ctf/2026",
           "status": "completed"
         }
       }
@@ -302,7 +302,7 @@
       }
     },
     {
-      "id": "unsdg",
+      "id": "unsdg-ctf",
       "name": "UNSDG",
       "organizer": "Hack for a Change",
       "url": "https://www.hackforachange.org/",
@@ -338,7 +338,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/unsdg/2026",
+          "slug": "competitions/unsdg-ctf/2026",
           "status": "completed"
         }
       }
