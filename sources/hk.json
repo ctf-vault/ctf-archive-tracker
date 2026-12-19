@@ -2,7 +2,7 @@
   "country": "HK",
   "events": [
     {
-      "id": "bauhinia",
+      "id": "bauhinia-ctf",
       "name": "Bauhinia",
       "organizer": "Black Bauhinia",
       "url": "https://ctf.b6a.black/",
@@ -42,7 +42,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/bauhinia/2023",
+          "slug": "competitions/bauhinia-ctf/2023",
           "status": "completed"
         }
       }
@@ -95,7 +95,7 @@
       }
     },
     {
-      "id": "hkcert",
+      "id": "hkcert-ctf",
       "name": "HKCERT",
       "organizer": "Black Bauhinia",
       "url": "https://platform.ctf.hkcert.org/",
@@ -136,13 +136,13 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/hkcert/2024",
+          "slug": "competitions/hkcert-ctf/2024",
           "status": "completed"
         }
       }
     },
     {
-      "id": "hkustfirebird",
+      "id": "hkust-firebird-ctf",
       "name": "HKUSTFirebird",
       "organizer": "HKUSTFirebird",
       "url": "http://ctf.firebird.sh/",
@@ -182,7 +182,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/hkustfirebird/2024",
+          "slug": "competitions/hkust-firebird-ctf/2024",
           "status": "completed"
         }
       }
