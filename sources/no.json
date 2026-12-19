@@ -91,7 +91,7 @@
       }
     },
     {
-      "id": "tghack",
+      "id": "tghack-ctf",
       "name": "TG:HACK",
       "organizer": "TG:Hack",
       "url": "https://tghack.no/",
@@ -127,7 +127,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/tghack/2020",
+          "slug": "competitions/tghack-ctf/2020",
           "status": "completed"
         }
       }
