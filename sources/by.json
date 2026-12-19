@@ -2,7 +2,7 @@
   "country": "BY",
   "events": [
     {
-      "id": "junior-crypt",
+      "id": "junior-crypt-ctf",
       "name": "Junior.Crypt",
       "organizer": "Beavers0",
       "url": "http://ctf-spcs.mf.grsu.by/",
@@ -44,7 +44,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/junior-crypt/2024",
+          "slug": "competitions/junior-crypt-ctf/2024",
           "status": "completed"
         },
         "2025": {
@@ -85,7 +85,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/junior-crypt/2025",
+          "slug": "competitions/junior-crypt-ctf/2025",
           "status": "completed"
         }
       }
