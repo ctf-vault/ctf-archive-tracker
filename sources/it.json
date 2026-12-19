@@ -2,7 +2,7 @@
   "country": "IT",
   "events": [
     {
-      "id": "bhackari",
+      "id": "bhackari-ctf",
       "name": "Bhackari",
       "organizer": "bhackari",
       "url": "https://ctf.bhackari.it/",
@@ -43,13 +43,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/bhackari/2026",
+          "slug": "competitions/bhackari-ctf/2026",
           "status": "completed"
         }
       }
     },
     {
-      "id": "codevinci",
+      "id": "codevinci-ctf",
       "name": "CodeVinci",
       "organizer": "code-vinci",
       "url": "https://challs.codevinci.it/",
@@ -88,7 +88,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/codevinci/2026",
+          "slug": "competitions/codevinci-ctf/2026",
           "status": "completed"
         }
       }
@@ -185,7 +185,7 @@
       }
     },
     {
-      "id": "fromdusktilldawn",
+      "id": "from-dusk-till-dawn-ctf",
       "name": "FromDuskTillDawn",
       "organizer": "fibonhack",
       "url": "https://till-dawn.fibonhack.it/",
@@ -225,13 +225,13 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/fromdusktilldawn/2026",
+          "slug": "competitions/from-dusk-till-dawn-ctf/2026",
           "status": "completed"
         }
       }
     },
     {
-      "id": "hackappatoi",
+      "id": "hackappatoi-ctf",
       "name": "Hackappatoi",
       "organizer": "Hackappatoi",
       "url": "https://hctf.hackappatoi.com/",
@@ -269,7 +269,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/hackappatoi/2022",
+          "slug": "competitions/hackappatoi-ctf/2022",
           "status": "completed"
         },
         "2023": {
@@ -307,7 +307,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/hackappatoi/2023",
+          "slug": "competitions/hackappatoi-ctf/2023",
           "status": "completed"
         }
       }
@@ -357,7 +357,7 @@
       }
     },
     {
-      "id": "internetfestival",
+      "id": "internet-festival-ctf",
       "name": "InternetFestival",
       "organizer": "fibonhack",
       "url": "https://ifctf.fibonhack.it/",
@@ -396,13 +396,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/internetfestival/2023",
+          "slug": "competitions/internet-festival-ctf/2023",
           "status": "completed"
         }
       }
     },
     {
-      "id": "kind4sus",
+      "id": "kind4sus-ctf",
       "name": "Kind4SUS",
       "organizer": "K!nd4SUS",
       "url": "https://ctf.k1nd4sus.it/",
@@ -441,7 +441,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/kind4sus/2025",
+          "slug": "competitions/kind4sus-ctf/2025",
           "status": "completed"
         },
         "2026": {
@@ -479,13 +479,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/kind4sus/2026",
+          "slug": "competitions/kind4sus-ctf/2026",
           "status": "completed"
         }
       }
     },
     {
-      "id": "m0lecon",
+      "id": "m0lecon-ctf",
       "name": "m0leCon",
       "organizer": "pwnthem0le",
       "url": "https://beginner.m0lecon.it/",
@@ -538,7 +538,7 @@
               "type": "final"
             }
           ],
-          "slug": "competitions/m0lecon/2020",
+          "slug": "competitions/m0lecon-ctf/2020",
           "status": "completed"
         },
         "2021": {
@@ -575,7 +575,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/m0lecon/2021",
+          "slug": "competitions/m0lecon-ctf/2021",
           "status": "completed"
         },
         "2022": {
@@ -629,7 +629,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/m0lecon/2022",
+          "slug": "competitions/m0lecon-ctf/2022",
           "status": "completed"
         },
         "2023": {
@@ -666,7 +666,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/m0lecon/2023",
+          "slug": "competitions/m0lecon-ctf/2023",
           "status": "completed"
         },
         "2024": {
@@ -703,7 +703,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/m0lecon/2024",
+          "slug": "competitions/m0lecon-ctf/2024",
           "status": "completed"
         },
         "2025": {
@@ -758,7 +758,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/m0lecon/2025",
+          "slug": "competitions/m0lecon-ctf/2025",
           "status": "completed"
         },
         "2026": {
@@ -797,7 +797,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/m0lecon/2026",
+          "slug": "competitions/m0lecon-ctf/2026",
           "status": "completed"
         }
       }
@@ -851,7 +851,7 @@
       }
     },
     {
-      "id": "openecsc",
+      "id": "openecsc-ctf",
       "name": "openECSC",
       "organizer": "ECSC2024",
       "url": "https://openec.sc/",
@@ -928,7 +928,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/openecsc/2025",
+          "slug": "competitions/openecsc-ctf/2025",
           "status": "completed"
         }
       }
@@ -1105,7 +1105,7 @@
       }
     },
     {
-      "id": "srdnlen",
+      "id": "srdnlen-ctf",
       "name": "Srdnlen",
       "organizer": "Srdnlen",
       "url": "https://ctf.srdnlen.it/",
@@ -1144,7 +1144,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/srdnlen/2022",
+          "slug": "competitions/srdnlen-ctf/2022",
           "status": "completed"
         },
         "2023": {
@@ -1182,7 +1182,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/srdnlen/2023",
+          "slug": "competitions/srdnlen-ctf/2023",
           "status": "completed"
         },
         "2025": {
@@ -1220,7 +1220,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/srdnlen/2025",
+          "slug": "competitions/srdnlen-ctf/2025",
           "status": "completed"
         },
         "2026": {
@@ -1257,13 +1257,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/srdnlen/2026",
+          "slug": "competitions/srdnlen-ctf/2026",
           "status": "completed"
         }
       }
     },
     {
-      "id": "teamitaly",
+      "id": "teamitaly-ctf",
       "name": "TeamItaly",
       "organizer": "TeamItaly",
       "url": "https://ctf.teamitaly.eu/",
@@ -1303,13 +1303,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/teamitaly/2023",
+          "slug": "competitions/teamitaly-ctf/2023",
           "status": "completed"
         }
       }
     },
     {
-      "id": "toh",
+      "id": "toh-ctf",
       "name": "ToH",
       "organizer": "Tower of Hanoi",
       "url": "https://ctf.towerofhanoi.it/",
@@ -1349,13 +1349,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/toh/2025",
+          "slug": "competitions/toh-ctf/2025",
           "status": "completed"
         }
       }
     },
     {
-      "id": "trx",
+      "id": "trx-ctf",
       "name": "TRX",
       "organizer": "TheRomanXpl0it",
       "url": "https://ctf.theromanxpl0.it/",
@@ -1395,7 +1395,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/trx/2025",
+          "slug": "competitions/trx-ctf/2025",
           "status": "completed"
         },
         "2026": {
@@ -1433,13 +1433,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/trx/2026",
+          "slug": "competitions/trx-ctf/2026",
           "status": "completed"
         }
       }
     },
     {
-      "id": "ulisse",
+      "id": "ulisse-ctf",
       "name": "Ulisse",
       "organizer": "UlisseLabBO",
       "url": "https://2025.ulis.se/",
@@ -1480,7 +1480,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/ulisse/2025",
+          "slug": "competitions/ulisse-ctf/2025",
           "status": "completed"
         }
       }
