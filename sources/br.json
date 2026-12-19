@@ -2,7 +2,7 @@
   "country": "BR",
   "events": [
     {
-      "id": "fireshell",
+      "id": "fireshell-ctf",
       "name": "FireShell",
       "organizer": "FireShell",
       "url": "https://ctf.fireshellsecurity.team/",
@@ -38,7 +38,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/fireshell/2019",
+          "slug": "competitions/fireshell-ctf/2019",
           "status": "completed"
         },
         "2020": {
@@ -72,13 +72,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/fireshell/2020",
+          "slug": "competitions/fireshell-ctf/2020",
           "status": "completed"
         }
       }
     },
     {
-      "id": "pwn2win",
+      "id": "pwn2win-ctf",
       "name": "Pwn2Win",
       "organizer": "Epic Leet Team",
       "url": "https://pwn2win.party/",
@@ -114,7 +114,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/pwn2win/2018",
+          "slug": "competitions/pwn2win-ctf/2018",
           "status": "completed"
         },
         "2019": {
@@ -148,7 +148,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/pwn2win/2019",
+          "slug": "competitions/pwn2win-ctf/2019",
           "status": "completed"
         },
         "2020": {
@@ -182,7 +182,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/pwn2win/2020",
+          "slug": "competitions/pwn2win-ctf/2020",
           "status": "completed"
         },
         "2021": {
@@ -220,7 +220,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/pwn2win/2021",
+          "slug": "competitions/pwn2win-ctf/2021",
           "status": "completed"
         }
       }
