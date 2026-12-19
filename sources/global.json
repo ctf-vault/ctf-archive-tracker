@@ -2,7 +2,7 @@
   "country": "GLOBAL",
   "events": [
     {
-      "id": "0x41414141",
+      "id": "0x41414141-ctf",
       "name": "0x41414141",
       "organizer": "xor and the half adder",
       "url": "https://ctf.offshift.io/",
@@ -40,13 +40,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/0x41414141/2021",
+          "slug": "competitions/0x41414141-ctf/2021",
           "status": "completed"
         }
       }
     },
     {
-      "id": "africabattlectf",
+      "id": "africa-battlectf",
       "name": "AfricabattleCTF",
       "organizer": "BUG PWN",
       "url": "https://qualifier.bugpwn.com/",
@@ -85,7 +85,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/africabattlectf/2023",
+          "slug": "competitions/africa-battlectf/2023",
           "status": "completed"
         },
         "2024": {
@@ -120,8 +120,60 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/africabattlectf/2024",
+          "slug": "competitions/africa-battlectf/2024",
           "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "asean-starquest-ctf",
+      "name": "ASEAN StarQuest CTF",
+      "organizer": "ASEAN-Japan Cybersecurity Capacity Building Centre (AJCCBC) and the Federal Department of Foreign Affairs (FDFA) of Switzerland",
+      "url": "https://ajccbc-ctf.armstrongtechs.com/",
+      "years": {
+        "2026": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 3,
+            "forensics": 2,
+            "mobile": 3,
+            "rev": 3,
+            "steganography": 3,
+            "web": 2
+          },
+          "challenge_count": 16,
+          "date_end": "2026-12-19",
+          "date_start": "2026-12-19",
+          "name": "ASEAN StarQuest CTF 2026",
+          "refs": [
+            {
+              "title": "Official Rules — ASEAN StarQuest CTF 2026",
+              "type": "official_website",
+              "url": "https://ajccbc-ctf.armstrongtechs.com/files/b5fbeb2c34fba35ccb6d52a7c3918475/Official_Rules_ASEAN_StarQuest_2026.pdf"
+            },
+            {
+              "title": "Registration Open Now: ASEAN StarQuest CTF",
+              "type": "organizer_announcement",
+              "url": "https://ajccbc.ncsa.or.th/announcement-asean-starquest-ctf/"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 16,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/asean-starquest-ctf/2026",
+          "status": "completed",
+          "writeups": [
+            {
+              "title": "ASEAN StarQuest CTF 2026 write-ups by zham",
+              "url": "https://github.com/zhameersheraz/ASEAN-StarQuest-2026-Writeups"
+            }
+          ]
         }
       }
     },
@@ -202,7 +254,43 @@
       }
     },
     {
-      "id": "cr3",
+      "id": "country-to-country-ctf",
+      "name": "Country-to-Country CTF",
+      "organizer": "International Cyber Security Center of Excellence (INCS-CoE)",
+      "url": "https://www.c2c-ctf.org/",
+      "years": {
+        "2026": {
+          "archived": false,
+          "date_end": "2026-08-14",
+          "date_start": "2026-08-10",
+          "name": "Country-to-Country CTF 2026",
+          "refs": [
+            {
+              "title": "C2C CTF 2026 official site",
+              "type": "official_website",
+              "url": "https://c2c-ctf2026.ui.ac.id/"
+            },
+            {
+              "title": "Indonesia 2026 Country-to-Country CTF announcement",
+              "type": "organizer_announcement",
+              "url": "https://incs-coe.org/indonesia-2026-country-2-country-c2c-capture-the-flag-ctf/"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "onsite",
+              "id": "final",
+              "name": "C2C CTF 2026 Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/country-to-country-ctf/2026",
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "cr3-ctf",
       "name": "cr3",
       "organizer": "cr3.mov",
       "url": "https://2024.cr3c.tf/",
@@ -243,13 +331,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/cr3/2024",
+          "slug": "competitions/cr3-ctf/2024",
           "status": "completed"
         }
       }
     },
     {
-      "id": "crackmes-onereverseengineering",
+      "id": "crackmesone-reverseengineering-ctf",
       "name": "Crackmes.oneReverseEngineering",
       "organizer": "crackmes.one",
       "url": "https://ctf.crackmes.one/",
@@ -284,7 +372,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/crackmes-onereverseengineering/2026",
+          "slug": "competitions/crackmesone-reverseengineering-ctf/2026",
           "status": "completed"
         }
       }
@@ -466,56 +554,43 @@
       }
     },
     {
-      "id": "cyberleague",
-      "name": "CyberLeague",
-      "organizer": "DIV0-N0H4TS",
-      "url": "https://ctfd.cyberleague.co/",
+      "id": "european-cybersecurity-challenge",
+      "name": "European Cyber Security Challenge",
+      "organizer": "European Union Agency for Cybersecurity (ENISA)",
+      "url": "https://ecsc.eu/",
       "years": {
-        "2025": {
-          "archived": true,
-          "category_counts": {
-            "cloud": 2,
-            "crypto": 3,
-            "forensics": 4,
-            "misc": 3,
-            "osint": 1,
-            "pwn": 4,
-            "rev": 1,
-            "web": 2
-          },
-          "challenge_count": 20,
-          "date_end": "2025-01-12",
-          "date_start": "2025-01-11",
-          "name": "CyberLeague 2025",
-          "participant_count": 62,
+        "2026": {
+          "archived": false,
+          "date_end": "2026-10-16",
+          "date_start": "2026-10-12",
+          "name": "European Cyber Security Challenge 2026",
           "refs": [
             {
-              "title": "CTFtime event 2530",
-              "type": "third_party_archive",
-              "url": "https://ctftime.org/event/2530/"
+              "title": "ECSC 2026 official listing",
+              "type": "official_website",
+              "url": "https://ecsc.eu/"
             },
             {
-              "title": "Archive directory",
-              "type": "third_party_archive",
-              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/CyberLeague/2025"
+              "title": "ECSC 2026 official event site",
+              "type": "official_website",
+              "url": "https://ecsc2026.de/"
             }
           ],
           "rounds": [
             {
-              "challenge_count": 20,
-              "delivery": "online",
-              "id": "main",
-              "name": "Main",
-              "type": "other"
+              "delivery": "onsite",
+              "id": "final",
+              "name": "ECSC 2026 Final",
+              "type": "final"
             }
           ],
-          "slug": "competitions/cyberleague/2025",
-          "status": "completed"
+          "slug": "competitions/european-cybersecurity-challenge/2026",
+          "status": "unknown"
         }
       }
     },
     {
-      "id": "human-vs-machine",
+      "id": "human-vs-machine-ctf",
       "name": "Human vs Machine",
       "organizer": "Little Hot Peppers",
       "url": "https://ctf.openpandora.tech/",
@@ -556,7 +631,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/human-vs-machine/2026",
+          "slug": "competitions/human-vs-machine-ctf/2026",
           "status": "completed"
         }
       }
@@ -721,7 +796,7 @@
       }
     },
     {
-      "id": "infobahn",
+      "id": "infobahn-ctf",
       "name": "Infobahn",
       "organizer": "Infobahn",
       "url": "https://2025.infobahnc.tf/",
@@ -762,13 +837,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/infobahn/2025",
+          "slug": "competitions/infobahn-ctf/2025",
           "status": "completed"
         }
       }
     },
     {
-      "id": "intent",
+      "id": "intent-ctf",
       "name": "Intent",
       "organizer": "Security Research Summit (SRS)",
       "url": "https://ctf.intentsummit.org/",
@@ -807,8 +882,44 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/intent/2021",
+          "slug": "competitions/intent-ctf/2021",
           "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "international-cybersecurity-challenge",
+      "name": "International Cybersecurity Challenge",
+      "organizer": "European Union Agency for Cybersecurity (ENISA), together with regional and international organisations",
+      "url": "https://icc.ecsc.eu/",
+      "years": {
+        "2026": {
+          "archived": false,
+          "date_end": "2026-05-21",
+          "date_start": "2026-05-18",
+          "name": "International Cybersecurity Challenge 2026",
+          "refs": [
+            {
+              "title": "ICC 2026 official listing",
+              "type": "official_website",
+              "url": "https://icc.ecsc.eu/"
+            },
+            {
+              "title": "ICC 2026 official event site",
+              "type": "official_website",
+              "url": "https://icc2026.au/"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "onsite",
+              "id": "final",
+              "name": "ICC 2026 Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/international-cybersecurity-challenge/2026",
+          "status": "unknown"
         }
       }
     },
@@ -1059,7 +1170,7 @@
       }
     },
     {
-      "id": "osuigaming",
+      "id": "osuigaming-ctf",
       "name": "osu!gaming",
       "organizer": "osu!gaming",
       "url": "https://osugaming.sekai.team/",
@@ -1103,7 +1214,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/osuigaming/2024",
+          "slug": "competitions/osuigaming-ctf/2024",
           "status": "completed"
         },
         "2025": {
@@ -1142,13 +1253,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/osuigaming/2025",
+          "slug": "competitions/osuigaming-ctf/2025",
           "status": "completed"
         }
       }
     },
     {
-      "id": "overthewireadventbonanza",
+      "id": "overthewireadventbonanza-ctf",
       "name": "OverTheWire Advent Bonanza",
       "organizer": "OverTheWire",
       "url": "https://advent2021.overthewire.org/",
@@ -1183,7 +1294,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/overthewireadventbonanza/2018",
+          "slug": "competitions/overthewireadventbonanza-ctf/2018",
           "status": "completed"
         },
         "2021": {
@@ -1219,13 +1330,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/overthewireadventbonanza/2021",
+          "slug": "competitions/overthewireadventbonanza-ctf/2021",
           "status": "completed"
         }
       }
     },
     {
-      "id": "remedy",
+      "id": "remedy-ctf",
       "name": "Remedy",
       "organizer": "Hexens",
       "url": "https://ctf.r.xyz/",
@@ -1261,13 +1372,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/remedy/2025",
+          "slug": "competitions/remedy-ctf/2025",
           "status": "completed"
         }
       }
     },
     {
-      "id": "rtl",
+      "id": "rtl-ctf",
       "name": "RTL",
       "organizer": "RedTeamLounge",
       "url": "https://rtl-ctf.hackarmour.tech/",
@@ -1306,7 +1417,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/rtl/2021",
+          "slug": "competitions/rtl-ctf/2021",
           "status": "completed"
         }
       }
@@ -1516,7 +1627,7 @@
       }
     },
     {
-      "id": "worldwide",
+      "id": "worldwide-ctf",
       "name": "WorldWide",
       "organizer": "World Wide Flags",
       "url": "https://wwctf.com/",
@@ -1558,7 +1669,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/worldwide/2024",
+          "slug": "competitions/worldwide-ctf/2024",
           "status": "completed"
         },
         "2025": {
@@ -1600,7 +1711,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/worldwide/2025",
+          "slug": "competitions/worldwide-ctf/2025",
           "status": "completed"
         }
       }
