@@ -2,7 +2,7 @@
   "country": "TW",
   "events": [
     {
-      "id": "ais3-eof",
+      "id": "ais3-eof-ctf",
       "name": "AIS3 EOF CTF",
       "organizer": "教育部資訊安全人才培育計畫推動辦公室 (Ministry of Education Information Security Talent Cultivation Program Office)",
       "url": "https://ais3.org/eof/",
@@ -33,7 +33,7 @@
               "type": "final"
             }
           ],
-          "slug": "competitions/ais3-eof/2023",
+          "slug": "competitions/ais3-eof-ctf/2023",
           "status": "completed"
         },
         "2026": {
@@ -62,7 +62,7 @@
               "type": "final"
             }
           ],
-          "slug": "competitions/ais3-eof/2026",
+          "slug": "competitions/ais3-eof-ctf/2026",
           "status": "completed"
         }
       }
@@ -460,7 +460,7 @@
       }
     },
     {
-      "id": "golden-shield",
+      "id": "golden-shield-ctf",
       "name": "資安技能金盾獎",
       "organizer": "數位發展部資通安全署 (Administration for Cyber Security, moda)",
       "url": "https://csc.nics.nat.gov.tw/",
@@ -512,13 +512,13 @@
               "type": "final"
             }
           ],
-          "slug": "competitions/golden-shield/2026",
+          "slug": "competitions/golden-shield-ctf/2026",
           "status": "completed"
         }
       }
     },
     {
-      "id": "hitcon",
+      "id": "hitcon-ctf",
       "name": "HITCON CTF",
       "organizer": "社團法人台灣駭客協會 (Association of Hackers in Taiwan, HIT)",
       "url": "https://ctf.hitcon.org/",
@@ -549,7 +549,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/hitcon/2017",
+          "slug": "competitions/hitcon-ctf/2017",
           "status": "completed"
         },
         "2018": {
@@ -578,7 +578,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/hitcon/2018",
+          "slug": "competitions/hitcon-ctf/2018",
           "status": "completed"
         },
         "2019": {
@@ -607,7 +607,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/hitcon/2019",
+          "slug": "competitions/hitcon-ctf/2019",
           "status": "completed"
         },
         "2020": {
@@ -636,7 +636,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/hitcon/2020",
+          "slug": "competitions/hitcon-ctf/2020",
           "status": "completed"
         },
         "2021": {
@@ -667,7 +667,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/hitcon/2021",
+          "slug": "competitions/hitcon-ctf/2021",
           "status": "completed"
         },
         "2022": {
@@ -703,7 +703,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/hitcon/2022",
+          "slug": "competitions/hitcon-ctf/2022",
           "status": "completed"
         },
         "2023": {
@@ -740,7 +740,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/hitcon/2023",
+          "slug": "competitions/hitcon-ctf/2023",
           "status": "completed"
         },
         "2024": {
@@ -778,7 +778,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/hitcon/2024",
+          "slug": "competitions/hitcon-ctf/2024",
           "status": "completed"
         },
         "2025": {
@@ -820,7 +820,7 @@
               "name": "main"
             }
           ],
-          "slug": "competitions/hitcon/2025",
+          "slug": "competitions/hitcon-ctf/2025",
           "status": "completed"
         },
         "2026": {
@@ -857,7 +857,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/hitcon/2026",
+          "slug": "competitions/hitcon-ctf/2026",
           "status": "completed"
         }
       }
@@ -1046,7 +1046,7 @@
       }
     },
     {
-      "id": "thjcc-summer",
+      "id": "thjcc-summer-ctf",
       "name": "THJCC Summer",
       "organizer": "SCINT 北臺灣學生資訊社群, SCIST 南臺灣學生資訊社群, SCAICT 中部高中電資社團聯合會議",
       "url": "https://thjcc.org/",
@@ -1086,7 +1086,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/thjcc-summer/2026",
+          "slug": "competitions/thjcc-summer-ctf/2026",
           "status": "completed"
         }
       }
