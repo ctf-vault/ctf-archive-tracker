@@ -2,7 +2,7 @@
   "country": "EG",
   "events": [
     {
-      "id": "0xl4ugh",
+      "id": "0xl4ugh-ctf",
       "name": "0xL4ugh",
       "organizer": "0xL4ugh",
       "url": "https://0xl4ugh.ctf.ae/",
@@ -37,7 +37,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/0xl4ugh/2021",
+          "slug": "competitions/0xl4ugh-ctf/2021",
           "status": "completed"
         },
         "2024": {
@@ -79,13 +79,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/0xl4ugh/2024",
+          "slug": "competitions/0xl4ugh-ctf/2024",
           "status": "completed"
         }
       }
     },
     {
-      "id": "arabsecurity-cyber-wargames",
+      "id": "arabsecurity-cyber-wargames-ctf",
       "name": "ArabSecurityCyberWargames",
       "organizer": "Arab Security Cyber Wargames",
       "url": "https://www.ascyberwargames.com/ascwgs2023/",
@@ -123,7 +123,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/arabsecurity-cyber-wargames/2023",
+          "slug": "competitions/arabsecurity-cyber-wargames-ctf/2023",
           "status": "completed"
         }
       }
