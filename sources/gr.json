@@ -2,7 +2,7 @@
   "country": "GR",
   "events": [
     {
-      "id": "ntua-h4ck",
+      "id": "ntua-h4ck-ctf",
       "name": "NTUA_H4CK",
       "organizer": "Thread in the Needle",
       "url": "https://ctfnhack.ctflib.eu/",
@@ -43,7 +43,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/ntua-h4ck/2024",
+          "slug": "competitions/ntua-h4ck-ctf/2024",
           "status": "completed"
         }
       }
