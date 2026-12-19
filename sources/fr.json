@@ -2,7 +2,7 @@
   "country": "FR",
   "events": [
     {
-      "id": "4ts",
+      "id": "4ts-ctf",
       "name": "4TS",
       "organizer": "4T$",
       "url": "https://ctf.4ts.fr/",
@@ -44,13 +44,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/4ts/2024",
+          "slug": "competitions/4ts-ctf/2024",
           "status": "completed"
         }
       }
     },
     {
-      "id": "auvergn-hack",
+      "id": "auvergn-hack-ctf",
       "name": "Auvergnhack",
       "organizer": "ZiTF",
       "url": "https://ctf.zitf.fr/",
@@ -92,13 +92,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/auvergn-hack/2025",
+          "slug": "competitions/auvergn-hack-ctf/2025",
           "status": "completed"
         }
       }
     },
     {
-      "id": "cat-the-quest",
+      "id": "cat-the-quest-ctf",
       "name": "CatTheQuest",
       "organizer": "CatTheFlag",
       "url": "https://catthequest.com/",
@@ -134,13 +134,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/cat-the-quest/2024",
+          "slug": "competitions/cat-the-quest-ctf/2024",
           "status": "completed"
         }
       }
     },
     {
-      "id": "cyberzerk",
+      "id": "cyberzerk-ctf",
       "name": "CyberZerk",
       "organizer": "CyberZerk",
       "url": "https://ctf.cyberzerk.fr/",
@@ -178,7 +178,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/cyberzerk/2026",
+          "slug": "competitions/cyberzerk-ctf/2026",
           "status": "completed"
         }
       }
@@ -438,7 +438,7 @@
       }
     },
     {
-      "id": "hardware",
+      "id": "hardware-ctf",
       "name": "Hardware",
       "organizer": "Hardware CTF by Quarkslab",
       "url": "https://hwc.tf/",
@@ -474,7 +474,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/hardware/2026",
+          "slug": "competitions/hardware-ctf/2026",
           "status": "completed"
         }
       }
@@ -685,7 +685,7 @@
       }
     },
     {
-      "id": "inshack",
+      "id": "inshack-ctf",
       "name": "INS'hAck",
       "organizer": "InSecurity",
       "url": "https://scoreboard.ctf.insecurity-insa.fr/",
@@ -721,7 +721,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/inshack/2019",
+          "slug": "competitions/inshack-ctf/2019",
           "status": "completed"
         }
       }
@@ -804,7 +804,7 @@
       }
     },
     {
-      "id": "midnightflag",
+      "id": "midnightflag-ctf",
       "name": "Midnight Flag",
       "organizer": "Midnight Flag - INFEKTION",
       "url": "https://midnightflag.fr/",
@@ -843,7 +843,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/midnightflag/2023",
+          "slug": "competitions/midnightflag-ctf/2023",
           "status": "completed"
         },
         "2024": {
@@ -884,7 +884,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/midnightflag/2024",
+          "slug": "competitions/midnightflag-ctf/2024",
           "status": "completed"
         },
         "2026": {
@@ -925,7 +925,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/midnightflag/2026",
+          "slug": "competitions/midnightflag-ctf/2026",
           "status": "completed"
         }
       }
@@ -1062,7 +1062,7 @@
       }
     },
     {
-      "id": "nuitduhack",
+      "id": "nuitduhack-ctf",
       "name": "Nuit du Hack",
       "organizer": "nuitduhack",
       "url": "https://quals.nuitduhack.com/",
@@ -1098,13 +1098,13 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/nuitduhack/2018",
+          "slug": "competitions/nuitduhack-ctf/2018",
           "status": "completed"
         }
       }
     },
     {
-      "id": "pwnme",
+      "id": "pwnme-ctf",
       "name": "PwnMe",
       "organizer": "2600",
       "url": "https://pwnme.phreaks.fr/",
@@ -1141,7 +1141,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/pwnme/2022",
+          "slug": "competitions/pwnme-ctf/2022",
           "status": "completed"
         },
         "2025": {
@@ -1179,7 +1179,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/pwnme/2025",
+          "slug": "competitions/pwnme-ctf/2025",
           "status": "completed"
         }
       }
