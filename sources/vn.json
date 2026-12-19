@@ -127,7 +127,7 @@
       }
     },
     {
-      "id": "cscv-ctf",
+      "id": "cscv",
       "name": "Cuộc thi Sinh viên An ninh mạng",
       "organizer": "National Cyber Security Association (NCA)",
       "url": "https://cscv.vn/",
@@ -181,7 +181,7 @@
               "type": "final"
             }
           ],
-          "slug": "competitions/cscv-ctf/2025",
+          "slug": "competitions/cscv/2025",
           "status": "completed"
         },
         "2026": {
@@ -233,7 +233,7 @@
               "type": "final"
             }
           ],
-          "slug": "competitions/cscv-ctf/2026",
+          "slug": "competitions/cscv/2026",
           "status": "completed"
         }
       }
@@ -1226,7 +1226,7 @@
       }
     },
     {
-      "id": "svattt-ctf",
+      "id": "svattt",
       "name": "Sinh viên với An toàn thông tin",
       "organizer": "Vietnam Information Security Association (VNISA)",
       "url": "https://ascis.vnisa.org.vn/",
@@ -1267,7 +1267,7 @@
               "type": "final"
             }
           ],
-          "slug": "competitions/svattt-ctf/2023",
+          "slug": "competitions/svattt/2023",
           "status": "completed"
         },
         "2024": {
@@ -1314,7 +1314,7 @@
               "type": "final"
             }
           ],
-          "slug": "competitions/svattt-ctf/2024",
+          "slug": "competitions/svattt/2024",
           "status": "completed"
         }
       }
@@ -1637,7 +1637,7 @@
       }
     },
     {
-      "id": "wannagame-championship-ctf",
+      "id": "wannagame-championship",
       "name": "WannaGameChampionship",
       "organizer": "Wanna.One",
       "url": "https://ctf.cnsc.com.vn/",
@@ -1678,7 +1678,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/wannagame-championship-ctf/2023",
+          "slug": "competitions/wannagame-championship/2023",
           "status": "completed"
         },
         "2025": {
@@ -1718,13 +1718,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/wannagame-championship-ctf/2025",
+          "slug": "competitions/wannagame-championship/2025",
           "status": "completed"
         }
       }
     },
     {
-      "id": "whitehat-contest-ctf",
+      "id": "whitehat-contest",
       "name": "WhiteHat Contest",
       "organizer": "WhiteHat.vn",
       "url": "https://wargame.whitehat.vn/Contests",
@@ -1749,7 +1749,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/whitehat-contest-ctf/2015",
+          "slug": "competitions/whitehat-contest/2015",
           "status": "completed"
         },
         "2016": {
@@ -1783,7 +1783,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/whitehat-contest-ctf/2016",
+          "slug": "competitions/whitehat-contest/2016",
           "status": "completed"
         },
         "2017": {
@@ -1806,13 +1806,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/whitehat-contest-ctf/2017",
+          "slug": "competitions/whitehat-contest/2017",
           "status": "completed"
         }
       }
     },
     {
-      "id": "whitehat-grand-prix-ctf",
+      "id": "whitehat-grand-prix",
       "name": "WhiteHat Grand Prix",
       "organizer": "WhiteHat.vn",
       "url": "https://grandprix.whitehatvn.com/",
@@ -1848,7 +1848,7 @@
               "type": "final"
             }
           ],
-          "slug": "competitions/whitehat-grand-prix-ctf/2015",
+          "slug": "competitions/whitehat-grand-prix/2015",
           "status": "completed"
         },
         "2016": {
@@ -1871,7 +1871,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/whitehat-grand-prix-ctf/2016",
+          "slug": "competitions/whitehat-grand-prix/2016",
           "status": "completed"
         },
         "2017": {
@@ -1894,7 +1894,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/whitehat-grand-prix-ctf/2017",
+          "slug": "competitions/whitehat-grand-prix/2017",
           "status": "completed"
         },
         "2018": {
@@ -1939,7 +1939,7 @@
               "type": "final"
             }
           ],
-          "slug": "competitions/whitehat-grand-prix-ctf/2018",
+          "slug": "competitions/whitehat-grand-prix/2018",
           "status": "completed"
         },
         "2020": {
@@ -1984,7 +1984,7 @@
               "type": "final"
             }
           ],
-          "slug": "competitions/whitehat-grand-prix-ctf/2020",
+          "slug": "competitions/whitehat-grand-prix/2020",
           "status": "completed"
         }
       }
