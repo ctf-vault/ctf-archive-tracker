@@ -2,7 +2,7 @@
   "country": "DZ",
   "events": [
     {
-      "id": "bsides-algiers",
+      "id": "bsides-algiers-ctf",
       "name": "BSidesAlgiers",
       "organizer": "Sudo_root",
       "url": "https://bsides-algiers-2k25.shellmates.club/",
@@ -38,7 +38,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/bsides-algiers/2020",
+          "slug": "competitions/bsides-algiers-ctf/2020",
           "status": "completed"
         },
         "2023": {
@@ -75,7 +75,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/bsides-algiers/2023",
+          "slug": "competitions/bsides-algiers-ctf/2023",
           "status": "completed"
         },
         "2025": {
@@ -115,7 +115,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/bsides-algiers/2025",
+          "slug": "competitions/bsides-algiers-ctf/2025",
           "status": "completed"
         }
       }
