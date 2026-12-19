@@ -2,7 +2,7 @@
   "country": "BE",
   "events": [
     {
-      "id": "1337up",
+      "id": "1337up-ctf",
       "name": "1337UP",
       "organizer": "Intigriti",
       "url": "https://ctf.intigriti.io/",
@@ -42,7 +42,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/1337up/2022",
+          "slug": "competitions/1337up-ctf/2022",
           "status": "completed"
         },
         "2023": {
@@ -82,7 +82,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/1337up/2023",
+          "slug": "competitions/1337up-ctf/2023",
           "status": "completed"
         },
         "2024": {
@@ -124,7 +124,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/1337up/2024",
+          "slug": "competitions/1337up-ctf/2024",
           "status": "completed"
         }
       }
