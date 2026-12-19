@@ -2,7 +2,7 @@
   "country": "SK",
   "events": [
     {
-      "id": "cybergame",
+      "id": "cybergame-ctf",
       "name": "CyberGame",
       "organizer": "SK-CERT",
       "url": "https://cybergame.sk/",
@@ -41,7 +41,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/cybergame/2026",
+          "slug": "competitions/cybergame-ctf/2026",
           "status": "completed"
         }
       }
