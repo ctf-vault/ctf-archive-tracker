@@ -49,7 +49,7 @@
       }
     },
     {
-      "id": "accessdenied",
+      "id": "accessdenied-ctf",
       "name": "AccessDenied",
       "organizer": "d4rks0c1ety!",
       "url": "https://access-denied.codeiiest.org/",
@@ -87,7 +87,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/accessdenied/2022",
+          "slug": "competitions/accessdenied-ctf/2022",
           "status": "completed"
         }
       }
@@ -690,7 +690,7 @@
       }
     },
     {
-      "id": "bluearena",
+      "id": "bluearena-ctf",
       "name": "BlueArena",
       "organizer": "Super_Hacker",
       "url": "https://csem.sturtles.in/events/2/",
@@ -731,13 +731,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/bluearena/2025",
+          "slug": "competitions/bluearena-ctf/2025",
           "status": "completed"
         }
       }
     },
     {
-      "id": "boot2root",
+      "id": "boot2root-ctf",
       "name": "b00t2root",
       "organizer": "NULLKrypt3rs",
       "url": "https://boot2root2020.tech/",
@@ -773,7 +773,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/boot2root/2020",
+          "slug": "competitions/boot2root-ctf/2020",
           "status": "completed"
         }
       }
@@ -1188,7 +1188,7 @@
       }
     },
     {
-      "id": "bytebandits",
+      "id": "bytebandits-ctf",
       "name": "Byte Bandits",
       "organizer": "ByteBandits",
       "url": "http://bbctf.fluxus.co.in/",
@@ -1224,7 +1224,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/bytebandits/2020",
+          "slug": "competitions/bytebandits-ctf/2020",
           "status": "completed"
         },
         "2023": {
@@ -1261,7 +1261,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/bytebandits/2023",
+          "slug": "competitions/bytebandits-ctf/2023",
           "status": "completed"
         }
       }
@@ -1310,7 +1310,7 @@
       }
     },
     {
-      "id": "codefest",
+      "id": "codefest-ctf",
       "name": "Codefest",
       "organizer": "Codefest",
       "url": "https://codefest-ctf.iitbhu.tech/",
@@ -1351,13 +1351,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/codefest/2025",
+          "slug": "competitions/codefest-ctf/2025",
           "status": "completed"
         }
       }
     },
     {
-      "id": "crest",
+      "id": "crest-ctf",
       "name": "CREST",
       "organizer": "CREST",
       "url": "https://crest.ctf7.com/",
@@ -1396,13 +1396,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/crest/2026",
+          "slug": "competitions/crest-ctf/2026",
           "status": "completed"
         }
       }
     },
     {
-      "id": "cruxipher",
+      "id": "cruxipher-ctf",
       "name": "cruXipher",
       "organizer": "CRUx BPHC",
       "url": "https://cruxipher.crux-bphc.com/",
@@ -1443,7 +1443,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/cruxipher/2024",
+          "slug": "competitions/cruxipher-ctf/2024",
           "status": "completed"
         },
         "2026": {
@@ -1482,13 +1482,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/cruxipher/2026",
+          "slug": "competitions/cruxipher-ctf/2026",
           "status": "completed"
         }
       }
     },
     {
-      "id": "cryovault",
+      "id": "cryovault-ctf",
       "name": "Cryovault",
       "organizer": "x6e.x65.x78.x75.x73",
       "url": "https://isfcrpesu.ctfd.io/",
@@ -1533,13 +1533,13 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/cryovault/2026",
+          "slug": "competitions/cryovault-ctf/2026",
           "status": "completed"
         }
       }
     },
     {
-      "id": "cryptonite",
+      "id": "cryptonite-ctf",
       "name": "CryptoNite",
       "organizer": "bl4ckc4ts",
       "url": "https://tachyon.iittp.ac.in/ctf/",
@@ -1579,7 +1579,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/cryptonite/2026",
+          "slug": "competitions/cryptonite-ctf/2026",
           "status": "completed"
         }
       }
@@ -1627,7 +1627,7 @@
       }
     },
     {
-      "id": "cybergrabs",
+      "id": "cybergrabs-ctf",
       "name": "CyberGrabs",
       "organizer": "The Cyber Grabs",
       "url": "https://ctf.thecybergrabs.org/",
@@ -1665,7 +1665,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/cybergrabs/2021",
+          "slug": "competitions/cybergrabs-ctf/2021",
           "status": "completed"
         },
         "2022": {
@@ -1700,13 +1700,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/cybergrabs/2022",
+          "slug": "competitions/cybergrabs-ctf/2022",
           "status": "completed"
         }
       }
     },
     {
-      "id": "cygenix",
+      "id": "cygenix-ctf",
       "name": "Cygenix",
       "organizer": "YCF",
       "url": "https://cygenixctf.ycfteam.in/",
@@ -1747,13 +1747,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/cygenix/2024",
+          "slug": "competitions/cygenix-ctf/2024",
           "status": "completed"
         }
       }
     },
     {
-      "id": "damncon",
+      "id": "damncon-ctf",
       "name": "Damncon",
       "organizer": "DSPH",
       "url": "https://damncon.dsph.org/damncon2022",
@@ -1792,7 +1792,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/damncon/2021",
+          "slug": "competitions/damncon-ctf/2021",
           "status": "completed"
         },
         "2022": {
@@ -1828,13 +1828,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/damncon/2022",
+          "slug": "competitions/damncon-ctf/2022",
           "status": "completed"
         }
       }
     },
     {
-      "id": "darkcon",
+      "id": "darkcon-ctf",
       "name": "darkCON",
       "organizer": "DarkArmy",
       "url": "https://ctf.darkarmy.xyz/",
@@ -1872,7 +1872,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/darkcon/2021",
+          "slug": "competitions/darkcon-ctf/2021",
           "status": "completed"
         }
       }
@@ -1920,7 +1920,7 @@
       }
     },
     {
-      "id": "deconstruct-f",
+      "id": "deconstruct-f-ctf",
       "name": "DeconstruCT.F",
       "organizer": "GDSCVIT",
       "url": "https://ctf.dscvit.com/",
@@ -1958,7 +1958,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/deconstruct-f/2021",
+          "slug": "competitions/deconstruct-f-ctf/2021",
           "status": "completed"
         },
         "2023": {
@@ -1996,13 +1996,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/deconstruct-f/2023",
+          "slug": "competitions/deconstruct-f-ctf/2023",
           "status": "completed"
         }
       }
     },
     {
-      "id": "ehacon",
+      "id": "ehacon-ctf",
       "name": "eHaCON",
       "organizer": "H4rsh1t",
       "url": "https://www.ctf-ehcon.ml/register",
@@ -2039,13 +2039,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/ehacon/2021",
+          "slug": "competitions/ehacon-ctf/2021",
           "status": "completed"
         }
       }
     },
     {
-      "id": "ehax",
+      "id": "ehax-ctf",
       "name": "EHAX",
       "organizer": "EHAX",
       "url": "https://ctf.ehax.in/",
@@ -2087,7 +2087,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/ehax/2025",
+          "slug": "competitions/ehax-ctf/2025",
           "status": "completed"
         },
         "2026": {
@@ -2127,13 +2127,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/ehax/2026",
+          "slug": "competitions/ehax-ctf/2026",
           "status": "completed"
         }
       }
     },
     {
-      "id": "engineer",
+      "id": "engineer-ctf",
       "name": "Engineer",
       "organizer": "Engineer NITK",
       "url": "https://ectf.nitk.ac.in/",
@@ -2170,13 +2170,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/engineer/2022",
+          "slug": "competitions/engineer-ctf/2022",
           "status": "completed"
         }
       }
     },
     {
-      "id": "enigmaxplore",
+      "id": "enigmaxplore-ctf",
       "name": "EnigmaXplore",
       "organizer": "Crispr_iiitn",
       "url": "https://enigmaxplore.ctfd.io/",
@@ -2215,7 +2215,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/enigmaxplore/2024",
+          "slug": "competitions/enigmaxplore-ctf/2024",
           "status": "completed"
         },
         "2025": {
@@ -2252,7 +2252,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/enigmaxplore/2025",
+          "slug": "competitions/enigmaxplore-ctf/2025",
           "status": "completed"
         }
       }
@@ -2462,7 +2462,7 @@
       }
     },
     {
-      "id": "h4ckc0n",
+      "id": "h4ckc0n-ctf",
       "name": "H4ckc0n",
       "organizer": "d4rkc0de",
       "url": "http://h4ckc0n.centralindia.cloudapp.azure.com/",
@@ -2502,7 +2502,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/h4ckc0n/2025",
+          "slug": "competitions/h4ckc0n-ctf/2025",
           "status": "completed"
         },
         "2026": {
@@ -2542,7 +2542,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/h4ckc0n/2026",
+          "slug": "competitions/h4ckc0n-ctf/2026",
           "status": "completed"
         }
       }
@@ -2636,7 +2636,7 @@
       }
     },
     {
-      "id": "hackcon",
+      "id": "hackcon-ctf",
       "name": "HackCon",
       "organizer": "d4rkc0de",
       "url": "http://www.hackcon.in/",
@@ -2672,13 +2672,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/hackcon/2018",
+          "slug": "competitions/hackcon-ctf/2018",
           "status": "completed"
         }
       }
     },
     {
-      "id": "hackhavoc",
+      "id": "hackhavoc-ctf",
       "name": "HackHavoc",
       "organizer": "Hack Havoc",
       "url": "https://ctf.cybermaterial.com/",
@@ -2718,13 +2718,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/hackhavoc/2024",
+          "slug": "competitions/hackhavoc-ctf/2024",
           "status": "completed"
         }
       }
     },
     {
-      "id": "hackorn",
+      "id": "hackorn-ctf",
       "name": "Hackorn",
       "organizer": "Hackorn",
       "url": "https://ctf.secpen.org/",
@@ -2763,7 +2763,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/hackorn/2025",
+          "slug": "competitions/hackorn-ctf/2025",
           "status": "completed"
         }
       }
@@ -2893,7 +2893,7 @@
       }
     },
     {
-      "id": "incognito",
+      "id": "incognito-ctf",
       "name": "INCOGNITO",
       "organizer": "Byt3Scr4pp3rs",
       "url": "https://incognito.axiosiiitl.dev/",
@@ -2929,7 +2929,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/incognito/2022",
+          "slug": "competitions/incognito-ctf/2022",
           "status": "completed"
         },
         "2024": {
@@ -2965,7 +2965,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/incognito/2024",
+          "slug": "competitions/incognito-ctf/2024",
           "status": "completed"
         },
         "2026": {
@@ -3003,7 +3003,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/incognito/2026",
+          "slug": "competitions/incognito-ctf/2026",
           "status": "completed"
         }
       }
@@ -3422,7 +3422,7 @@
       }
     },
     {
-      "id": "kbxac",
+      "id": "kbxac-ctf",
       "name": "KBxAc",
       "organizer": "kBxAc",
       "url": "https://ctf.kbxac.xyz/",
@@ -3462,13 +3462,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/kbxac/2026",
+          "slug": "competitions/kbxac-ctf/2026",
           "status": "completed"
         }
       }
     },
     {
-      "id": "l3m0n",
+      "id": "l3m0n-ctf",
       "name": "L3m0n",
       "organizer": "L3m0n CTF",
       "url": "https://l3m0nctf.xyz/",
@@ -3510,13 +3510,13 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/l3m0n/2026",
+          "slug": "competitions/l3m0n-ctf/2026",
           "status": "completed"
         }
       }
     },
     {
-      "id": "mimic",
+      "id": "mimic-ctf",
       "name": "Mimic",
       "organizer": "Rare Byte Hub",
       "url": "https://ctf.rarebytehub.com/events/mimic",
@@ -3556,13 +3556,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/mimic/2026",
+          "slug": "competitions/mimic-ctf/2026",
           "status": "completed"
         }
       }
     },
     {
-      "id": "nexus",
+      "id": "nexus-ctf",
       "name": "Nexus",
       "organizer": "YCF",
       "url": "https://nexusctf.ycfteam.in/",
@@ -3603,7 +3603,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/nexus/2024",
+          "slug": "competitions/nexus-ctf/2024",
           "status": "completed"
         }
       }
@@ -3811,7 +3811,7 @@
       }
     },
     {
-      "id": "noescape",
+      "id": "noescape-ctf",
       "name": "NOESCAPE",
       "organizer": "F7 CONQUERORS",
       "url": "https://noescape.live/",
@@ -3849,13 +3849,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/noescape/2022",
+          "slug": "competitions/noescape-ctf/2022",
           "status": "completed"
         }
       }
     },
     {
-      "id": "nullcon-hackim",
+      "id": "nullcon-hackim-ctf",
       "name": "nullconHackIM",
       "organizer": "ENOFLAG",
       "url": "https://ctf.nullcon.net/",
@@ -3891,7 +3891,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/nullcon-hackim/2018",
+          "slug": "competitions/nullcon-hackim-ctf/2018",
           "status": "completed"
         },
         "2019": {
@@ -3925,7 +3925,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/nullcon-hackim/2019",
+          "slug": "competitions/nullcon-hackim-ctf/2019",
           "status": "completed"
         },
         "2022": {
@@ -3960,7 +3960,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/nullcon-hackim/2022",
+          "slug": "competitions/nullcon-hackim-ctf/2022",
           "status": "completed"
         },
         "2023": {
@@ -4035,7 +4035,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/nullcon-hackim/2025",
+          "slug": "competitions/nullcon-hackim-ctf/2025",
           "status": "completed"
         },
         "2026": {
@@ -4073,7 +4073,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/nullcon-hackim/2026",
+          "slug": "competitions/nullcon-hackim-ctf/2026",
           "status": "completed"
         }
       }
@@ -4126,7 +4126,7 @@
       }
     },
     {
-      "id": "pearl",
+      "id": "pearl-ctf",
       "name": "Pearl",
       "organizer": "BIT CRIMINALS",
       "url": "https://play.pearlctf.in/",
@@ -4170,13 +4170,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/pearl/2024",
+          "slug": "competitions/pearl-ctf/2024",
           "status": "completed"
         }
       }
     },
     {
-      "id": "pragyan",
+      "id": "pragyan-ctf",
       "name": "Pragyan",
       "organizer": "Pragyan",
       "url": "https://ctf.prgy.in/",
@@ -4212,7 +4212,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/pragyan/2019",
+          "slug": "competitions/pragyan-ctf/2019",
           "status": "completed"
         },
         "2021": {
@@ -4248,7 +4248,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/pragyan/2021",
+          "slug": "competitions/pragyan-ctf/2021",
           "status": "completed"
         },
         "2023": {
@@ -4284,7 +4284,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/pragyan/2023",
+          "slug": "competitions/pragyan-ctf/2023",
           "status": "completed"
         },
         "2025": {
@@ -4322,7 +4322,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/pragyan/2025",
+          "slug": "competitions/pragyan-ctf/2025",
           "status": "completed"
         },
         "2026": {
@@ -4360,7 +4360,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/pragyan/2026",
+          "slug": "competitions/pragyan-ctf/2026",
           "status": "completed"
         }
       }
@@ -4413,7 +4413,7 @@
       }
     },
     {
-      "id": "questcon",
+      "id": "questcon-ctf",
       "name": "QUESTCON",
       "organizer": "OWASP_PCCOE-CORE",
       "url": "https://questcon.ctfd.io/",
@@ -4452,7 +4452,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/questcon/2023",
+          "slug": "competitions/questcon-ctf/2023",
           "status": "completed"
         },
         "2024": {
@@ -4490,13 +4490,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/questcon/2024",
+          "slug": "competitions/questcon-ctf/2024",
           "status": "completed"
         }
       }
     },
     {
-      "id": "rooters",
+      "id": "rooters-ctf",
       "name": "Rooters",
       "organizer": "Abs0lut3Pwn4g3",
       "url": "https://rootersctf.in/",
@@ -4532,13 +4532,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/rooters/2019",
+          "slug": "competitions/rooters-ctf/2019",
           "status": "completed"
         }
       }
     },
     {
-      "id": "rvcexiitbxycf",
+      "id": "rvcexiitbxycf-ctf",
       "name": "RVCExIITBxYCF",
       "organizer": "YCF",
       "url": "https://rvctf.tech/",
@@ -4579,13 +4579,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/rvcexiitbxycf/2024",
+          "slug": "competitions/rvcexiitbxycf-ctf/2024",
           "status": "completed"
         }
       }
     },
     {
-      "id": "secleaf",
+      "id": "secleaf-ctf",
       "name": "SecLeaf",
       "organizer": "SecLeaf",
       "url": "http://secleaf.xyz/",
@@ -4626,13 +4626,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/secleaf/2026",
+          "slug": "competitions/secleaf-ctf/2026",
           "status": "completed"
         }
       }
     },
     {
-      "id": "shaastra",
+      "id": "shaastra-ctf",
       "name": "Shaastra",
       "organizer": "ShaastraCTF2024",
       "url": "https://ctf.shaastractf2024.online/",
@@ -4670,13 +4670,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/shaastra/2024",
+          "slug": "competitions/shaastra-ctf/2024",
           "status": "completed"
         }
       }
     },
     {
-      "id": "shakti",
+      "id": "shakti-ctf",
       "name": "Shakti",
       "organizer": "TeamShakti",
       "url": "https://ctf.teamshakti.in/",
@@ -4712,7 +4712,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/shakti/2020",
+          "slug": "competitions/shakti-ctf/2020",
           "status": "completed"
         },
         "2021": {
@@ -4749,7 +4749,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/shakti/2021",
+          "slug": "competitions/shakti-ctf/2021",
           "status": "completed"
         },
         "2025": {
@@ -4789,13 +4789,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/shakti/2025",
+          "slug": "competitions/shakti-ctf/2025",
           "status": "completed"
         }
       }
     },
     {
-      "id": "shell",
+      "id": "shell-ctf",
       "name": "SHELL",
       "organizer": "shellpwn",
       "url": "https://shellctf2022.games/",
@@ -4832,7 +4832,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/shell/2021",
+          "slug": "competitions/shell-ctf/2021",
           "status": "completed"
         },
         "2022": {
@@ -4867,7 +4867,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/shell/2022",
+          "slug": "competitions/shell-ctf/2022",
           "status": "completed"
         }
       }
@@ -5009,7 +5009,7 @@
       }
     },
     {
-      "id": "trace-athena-osint",
+      "id": "trace-athena-osint-ctf",
       "name": "TraceAthenaOSINT",
       "organizer": "Athena-CTF",
       "url": "https://trace.athena-ctf.com/",
@@ -5044,13 +5044,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/trace-athena-osint/2026",
+          "slug": "competitions/trace-athena-osint-ctf/2026",
           "status": "completed"
         }
       }
     },
     {
-      "id": "tracebash",
+      "id": "tracebash-ctf",
       "name": "TraceBash",
       "organizer": "TraceBash",
       "url": "https://ctf.tracebash.xyz/",
@@ -5092,13 +5092,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/tracebash/2026",
+          "slug": "competitions/tracebash-ctf/2026",
           "status": "completed"
         }
       }
     },
     {
-      "id": "trollcat",
+      "id": "trollcat-ctf",
       "name": "TrollCAT",
       "organizer": "cscodershub",
       "url": "https://ctf.cscodershub.tech/",
@@ -5136,7 +5136,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/trollcat/2021",
+          "slug": "competitions/trollcat-ctf/2021",
           "status": "completed"
         }
       }
@@ -5335,7 +5335,7 @@
       }
     },
     {
-      "id": "vulncon",
+      "id": "vulncon-ctf",
       "name": "VULNCON",
       "organizer": "N00B_4rMY",
       "url": "https://noobarmy.org/vulncon",
@@ -5371,7 +5371,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/vulncon/2020",
+          "slug": "competitions/vulncon-ctf/2020",
           "status": "completed"
         },
         "2021": {
@@ -5407,13 +5407,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/vulncon/2021",
+          "slug": "competitions/vulncon-ctf/2021",
           "status": "completed"
         }
       }
     },
     {
-      "id": "vulnx",
+      "id": "vulnx-ctf",
       "name": "VulnX",
       "organizer": "N00B_4rMY",
       "url": "https://vulncon.in/",
@@ -5448,13 +5448,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/vulnx/2024",
+          "slug": "competitions/vulnx-ctf/2024",
           "status": "completed"
         }
       }
     },
     {
-      "id": "webarena",
+      "id": "webarena-ctf",
       "name": "WebArena",
       "organizer": "Super_Hacker",
       "url": "https://csem.sturtles.in/events/3/",
@@ -5495,13 +5495,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/webarena/2025",
+          "slug": "competitions/webarena-ctf/2025",
           "status": "completed"
         }
       }
     },
     {
-      "id": "winja",
+      "id": "winja-ctf",
       "name": "Winja",
       "organizer": "Winja CTF",
       "url": "https://ctf.winja.org/",
@@ -5540,7 +5540,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/winja/2022",
+          "slug": "competitions/winja-ctf/2022",
           "status": "completed"
         },
         "2023": {
@@ -5581,7 +5581,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/winja/2023",
+          "slug": "competitions/winja-ctf/2023",
           "status": "completed"
         },
         "2025": {
@@ -5615,13 +5615,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/winja/2025",
+          "slug": "competitions/winja-ctf/2025",
           "status": "completed"
         }
       }
     },
     {
-      "id": "wormcon",
+      "id": "wormcon-ctf",
       "name": "WORMCON",
       "organizer": "vulnfreak",
       "url": "https://capturetheflag.vulnfreak.org/",
@@ -5660,13 +5660,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/wormcon/2021",
+          "slug": "competitions/wormcon-ctf/2021",
           "status": "completed"
         }
       }
     },
     {
-      "id": "wtf",
+      "id": "wtf-ctf",
       "name": "wtf",
       "organizer": "Pwnst4r5",
       "url": "http://wtfctf.wearemist.in/",
@@ -5704,7 +5704,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/wtf/2021",
+          "slug": "competitions/wtf-ctf/2021",
           "status": "completed"
         },
         "2022": {
@@ -5738,13 +5738,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/wtf/2022",
+          "slug": "competitions/wtf-ctf/2022",
           "status": "completed"
         }
       }
     },
     {
-      "id": "z0d1ak",
+      "id": "z0d1ak-ctf",
       "name": "Z0d1ak",
       "organizer": "z0d1ak",
       "url": "https://ctf.z0d1ak.org/",
@@ -5785,13 +5785,13 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/z0d1ak/2026",
+          "slug": "competitions/z0d1ak-ctf/2026",
           "status": "completed"
         }
       }
     },
     {
-      "id": "zh3r0",
+      "id": "zh3r0-ctf",
       "name": "Zh3r0",
       "organizer": "Zh3r0_0ffici4l",
       "url": "https://ctf.zh3r0.com/",
@@ -5830,7 +5830,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/zh3r0/2021",
+          "slug": "competitions/zh3r0-ctf/2021",
           "status": "completed"
         }
       }
