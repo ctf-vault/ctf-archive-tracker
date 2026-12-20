@@ -5,17 +5,17 @@
       "id": "braekerctf",
       "name": "BraekerCTF",
       "organizer": "Braeker",
-      "url": "https://github.com/spipm/BraekerCTF_2024_public",
+      "url": "https://ctftime.org/ctf/1026/",
       "years": {
         "2024": {
           "archived": true,
           "category_counts": {
             "crypto": 4,
-            "misc": 3,
+            "misc": 4,
             "rev": 6,
-            "web": 3
+            "web": 5
           },
-          "challenge_count": 16,
+          "challenge_count": 19,
           "date_end": "2024-02-24",
           "date_start": "2024-02-23",
           "name": "BraekerCTF 2024",
@@ -30,11 +30,16 @@
               "title": "Archive directory",
               "type": "third_party_archive",
               "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BraekerCTF/2024"
+            },
+            {
+              "title": "Official challenge repository",
+              "type": "official_repository",
+              "url": "https://github.com/spipm/BraekerCTF_2024_public/"
             }
           ],
           "rounds": [
             {
-              "challenge_count": 16,
+              "challenge_count": 19,
               "delivery": "online",
               "id": "main",
               "name": "Main",
@@ -47,7 +52,7 @@
       }
     },
     {
-      "id": "ctrl-space",
+      "id": "ctrl-space-ctf",
       "name": "Ctrl+Space",
       "organizer": "ESA",
       "url": "https://ctrl-space.gg/",
@@ -87,13 +92,13 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/ctrl-space/2025",
+          "slug": "competitions/ctrl-space-ctf/2025",
           "status": "completed"
         }
       }
     },
     {
-      "id": "digitaloverdose",
+      "id": "digitaloverdose-ctf",
       "name": "DigitalOverdose",
       "organizer": "Digital Overdose (Admins)",
       "url": "https://digitaloverdose.ractf.cloud/",
@@ -131,7 +136,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/digitaloverdose/2021",
+          "slug": "competitions/digitaloverdose-ctf/2021",
           "status": "completed"
         },
         "2022": {
@@ -166,7 +171,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/digitaloverdose/2022",
+          "slug": "competitions/digitaloverdose-ctf/2022",
           "status": "completed"
         }
       }
@@ -217,7 +222,7 @@
       }
     },
     {
-      "id": "tasteless",
+      "id": "tastelessctf",
       "name": "Tasteless",
       "organizer": "Tasteless",
       "url": "https://ctf.tasteless.eu/",
@@ -253,7 +258,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/tasteless/2020",
+          "slug": "competitions/tastelessctf/2020",
           "status": "completed"
         },
         "2021": {
@@ -290,13 +295,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/tasteless/2021",
+          "slug": "competitions/tastelessctf/2021",
           "status": "completed"
         }
       }
     },
     {
-      "id": "why",
+      "id": "why-ctf",
       "name": "WHY",
       "organizer": "Eindbazen",
       "url": "https://ctf.why2025.org/",
@@ -356,7 +361,7 @@
               "type": "final"
             }
           ],
-          "slug": "competitions/why/2025",
+          "slug": "competitions/why-ctf/2025",
           "status": "completed"
         }
       }
