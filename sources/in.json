@@ -189,6 +189,126 @@
       "organizer": "InfoSecIITR",
       "url": "https://backdoor.infoseciitr.in/",
       "years": {
+        "2013": {
+          "archived": false,
+          "name": "BackdoorCTF 2013",
+          "refs": [
+            {
+              "title": "BackdoorCTF 2013",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/72"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/backdoorctf/2013",
+          "status": "completed"
+        },
+        "2014": {
+          "archived": false,
+          "name": "BackdoorCTF 2014",
+          "refs": [
+            {
+              "title": "backdoorCTF 2014",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/141"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/backdoorctf/2014",
+          "status": "completed"
+        },
+        "2015": {
+          "archived": false,
+          "name": "BackdoorCTF 2015",
+          "refs": [
+            {
+              "title": "BackdoorCTF 2015",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/208"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/backdoorctf/2015",
+          "status": "completed"
+        },
+        "2016": {
+          "archived": false,
+          "name": "BackdoorCTF 2016",
+          "refs": [
+            {
+              "title": "BackdoorCTF 2016",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/314"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/backdoorctf/2016",
+          "status": "completed"
+        },
+        "2017": {
+          "archived": false,
+          "name": "BackdoorCTF 2017",
+          "refs": [
+            {
+              "title": "BackdoorCTF 2017",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/504"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/backdoorctf/2017",
+          "status": "completed"
+        },
+        "2018": {
+          "archived": false,
+          "name": "BackdoorCTF 2018",
+          "refs": [
+            {
+              "title": "BackdoorCTF 2018",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/585"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/backdoorctf/2018",
+          "status": "completed"
+        },
         "2019": {
           "archived": true,
           "category_counts": {
@@ -221,6 +341,26 @@
             }
           ],
           "slug": "competitions/backdoorctf/2019",
+          "status": "completed"
+        },
+        "2021": {
+          "archived": false,
+          "name": "BackdoorCTF 2021",
+          "refs": [
+            {
+              "title": "BackdoorCTF 2021",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1536"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/backdoorctf/2021",
           "status": "completed"
         },
         "2022": {
@@ -943,6 +1083,26 @@
           "slug": "competitions/bsides-delhi-ctf/2018",
           "status": "completed"
         },
+        "2019": {
+          "archived": false,
+          "name": "BSides Delhi 2019",
+          "refs": [
+            {
+              "title": "BSides Delhi CTF 2019",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/885"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/bsides-delhi-ctf/2019",
+          "status": "completed"
+        },
         "2020": {
           "archived": true,
           "category_counts": {
@@ -1193,6 +1353,46 @@
       "organizer": "ByteBandits",
       "url": "http://bbctf.fluxus.co.in/",
       "years": {
+        "2018": {
+          "archived": false,
+          "name": "Byte Bandits 2018",
+          "refs": [
+            {
+              "title": "Byte Bandits CTF 2018",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/596"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/bytebandits-ctf/2018",
+          "status": "completed"
+        },
+        "2019": {
+          "archived": false,
+          "name": "Byte Bandits 2019",
+          "refs": [
+            {
+              "title": "Byte Bandits CTF 2019",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/792"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/bytebandits-ctf/2019",
+          "status": "completed"
+        },
         "2020": {
           "archived": true,
           "category_counts": {
@@ -1407,6 +1607,26 @@
       "organizer": "CRUx BPHC",
       "url": "https://cruxipher.crux-bphc.com/",
       "years": {
+        "2023": {
+          "archived": false,
+          "name": "cruXipher 2023",
+          "refs": [
+            {
+              "title": "cruXipher 2023 - ATMoS '23, BITS Hyderabad",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2156"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/cruxipher-ctf/2023",
+          "status": "completed"
+        },
         "2024": {
           "archived": true,
           "category_counts": {
@@ -2378,6 +2598,26 @@
           "slug": "competitions/foobarctf/2022",
           "status": "completed"
         },
+        "2023": {
+          "archived": false,
+          "name": "FooBarCTF 2023",
+          "refs": [
+            {
+              "title": "FooBar CTF 2023",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1934"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/foobarctf/2023",
+          "status": "completed"
+        },
         "2025": {
           "archived": true,
           "category_counts": {
@@ -2413,6 +2653,26 @@
             }
           ],
           "slug": "competitions/foobarctf/2025",
+          "status": "completed"
+        },
+        "2026": {
+          "archived": false,
+          "name": "FooBarCTF 2026",
+          "refs": [
+            {
+              "title": "FooBar CTF 2026",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/3445"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/foobarctf/2026",
           "status": "completed"
         }
       }
@@ -2467,6 +2727,40 @@
       "organizer": "d4rkc0de",
       "url": "http://h4ckc0n.centralindia.cloudapp.azure.com/",
       "years": {
+        "2018": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 4
+          },
+          "challenge_count": 4,
+          "date_end": "2018-08-16",
+          "date_start": "2018-08-15",
+          "name": "H4ckc0n 2018",
+          "participant_count": 152,
+          "refs": [
+            {
+              "title": "CTFtime event 652",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/652/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/HackCon/2018"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 4,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/h4ckc0n-ctf/2018",
+          "status": "completed"
+        },
         "2025": {
           "archived": true,
           "category_counts": {
@@ -2631,48 +2925,6 @@
             }
           ],
           "slug": "competitions/h7ctf/2025",
-          "status": "completed"
-        }
-      }
-    },
-    {
-      "id": "hackcon-ctf",
-      "name": "HackCon",
-      "organizer": "d4rkc0de",
-      "url": "http://www.hackcon.in/",
-      "years": {
-        "2018": {
-          "archived": true,
-          "category_counts": {
-            "uncategorized": 4
-          },
-          "challenge_count": 4,
-          "date_end": "2018-08-16",
-          "date_start": "2018-08-15",
-          "name": "HackCon 2018",
-          "participant_count": 152,
-          "refs": [
-            {
-              "title": "CTFtime event 652",
-              "type": "third_party_archive",
-              "url": "https://ctftime.org/event/652/"
-            },
-            {
-              "title": "Archive directory",
-              "type": "third_party_archive",
-              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/HackCon/2018"
-            }
-          ],
-          "rounds": [
-            {
-              "challenge_count": 4,
-              "delivery": "online",
-              "id": "main",
-              "name": "Main",
-              "type": "other"
-            }
-          ],
-          "slug": "competitions/hackcon-ctf/2018",
           "status": "completed"
         }
       }
@@ -2898,6 +3150,26 @@
       "organizer": "Byt3Scr4pp3rs",
       "url": "https://incognito.axiosiiitl.dev/",
       "years": {
+        "2021": {
+          "archived": false,
+          "name": "INCOGNITO 2021",
+          "refs": [
+            {
+              "title": "Incognito 2.0",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1321"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/incognito-ctf/2021",
+          "status": "completed"
+        },
         "2022": {
           "archived": true,
           "category_counts": {
@@ -2930,6 +3202,26 @@
             }
           ],
           "slug": "competitions/incognito-ctf/2022",
+          "status": "completed"
+        },
+        "2023": {
+          "archived": false,
+          "name": "INCOGNITO 2023",
+          "refs": [
+            {
+              "title": "Incognito 4.0",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1880"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/incognito-ctf/2023",
           "status": "completed"
         },
         "2024": {
@@ -2966,6 +3258,26 @@
             }
           ],
           "slug": "competitions/incognito-ctf/2024",
+          "status": "completed"
+        },
+        "2025": {
+          "archived": false,
+          "name": "INCOGNITO 2025",
+          "refs": [
+            {
+              "title": "Incognito 6.0",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2761"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/incognito-ctf/2025",
           "status": "completed"
         },
         "2026": {
@@ -3860,6 +4172,106 @@
       "organizer": "ENOFLAG",
       "url": "https://ctf.nullcon.net/",
       "years": {
+        "2013": {
+          "archived": false,
+          "name": "nullconHackIM 2013",
+          "refs": [
+            {
+              "title": "HackIM 2013",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/61"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/nullcon-hackim-ctf/2013",
+          "status": "completed"
+        },
+        "2014": {
+          "archived": false,
+          "name": "nullconHackIM 2014",
+          "refs": [
+            {
+              "title": "HackIM 2014",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/135"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/nullcon-hackim-ctf/2014",
+          "status": "completed"
+        },
+        "2015": {
+          "archived": false,
+          "name": "nullconHackIM 2015",
+          "refs": [
+            {
+              "title": "HackIM 2015",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/186"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/nullcon-hackim-ctf/2015",
+          "status": "completed"
+        },
+        "2016": {
+          "archived": false,
+          "name": "nullconHackIM 2016",
+          "refs": [
+            {
+              "title": "HackIM 2016",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/285"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/nullcon-hackim-ctf/2016",
+          "status": "completed"
+        },
+        "2017": {
+          "archived": false,
+          "name": "nullconHackIM 2017",
+          "refs": [
+            {
+              "title": "nullcon HackIM",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/421"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/nullcon-hackim-ctf/2017",
+          "status": "completed"
+        },
         "2018": {
           "archived": true,
           "category_counts": {
@@ -3926,6 +4338,26 @@
             }
           ],
           "slug": "competitions/nullcon-hackim-ctf/2019",
+          "status": "completed"
+        },
+        "2020": {
+          "archived": false,
+          "name": "nullconHackIM 2020",
+          "refs": [
+            {
+              "title": "nullcon HackIM 2020",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/962"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/nullcon-hackim-ctf/2020",
           "status": "completed"
         },
         "2022": {
@@ -3998,6 +4430,26 @@
               "type": "other"
             }
           ],
+          "status": "completed"
+        },
+        "2024": {
+          "archived": false,
+          "name": "nullconHackIM 2024",
+          "refs": [
+            {
+              "title": "Nullcon Berlin HackIM 2024 CTF",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2264"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/nullcon-hackim-ctf/2024",
           "status": "completed"
         },
         "2025": {
@@ -4181,6 +4633,46 @@
       "organizer": "Pragyan",
       "url": "https://ctf.prgy.in/",
       "years": {
+        "2017": {
+          "archived": false,
+          "name": "Pragyan 2017",
+          "refs": [
+            {
+              "title": "Pragyan CTF 2017",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/420"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/pragyan-ctf/2017",
+          "status": "completed"
+        },
+        "2018": {
+          "archived": false,
+          "name": "Pragyan 2018",
+          "refs": [
+            {
+              "title": "Pragyan CTF 2018",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/581"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/pragyan-ctf/2018",
+          "status": "completed"
+        },
         "2019": {
           "archived": true,
           "category_counts": {
@@ -4213,6 +4705,26 @@
             }
           ],
           "slug": "competitions/pragyan-ctf/2019",
+          "status": "completed"
+        },
+        "2020": {
+          "archived": false,
+          "name": "Pragyan 2020",
+          "refs": [
+            {
+              "title": "Pragyan CTF 2020",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/991"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/pragyan-ctf/2020",
           "status": "completed"
         },
         "2021": {
@@ -4251,6 +4763,26 @@
           "slug": "competitions/pragyan-ctf/2021",
           "status": "completed"
         },
+        "2022": {
+          "archived": false,
+          "name": "Pragyan 2022",
+          "refs": [
+            {
+              "title": "Pragyan CTF 2022",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1591"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/pragyan-ctf/2022",
+          "status": "completed"
+        },
         "2023": {
           "archived": true,
           "category_counts": {
@@ -4285,6 +4817,26 @@
             }
           ],
           "slug": "competitions/pragyan-ctf/2023",
+          "status": "completed"
+        },
+        "2024": {
+          "archived": false,
+          "name": "Pragyan 2024",
+          "refs": [
+            {
+              "title": "Pragyan CTF 2024",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2266"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/pragyan-ctf/2024",
           "status": "completed"
         },
         "2025": {
@@ -4750,6 +5302,46 @@
             }
           ],
           "slug": "competitions/shakti-ctf/2021",
+          "status": "completed"
+        },
+        "2022": {
+          "archived": false,
+          "name": "Shakti 2022",
+          "refs": [
+            {
+              "title": "Shakti CTF 2022",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1812"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/shakti-ctf/2022",
+          "status": "completed"
+        },
+        "2024": {
+          "archived": false,
+          "name": "Shakti 2024",
+          "refs": [
+            {
+              "title": "Shakti CTF 2024",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2268"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/shakti-ctf/2024",
           "status": "completed"
         },
         "2025": {
@@ -5294,6 +5886,26 @@
           "slug": "competitions/vishwactf/2023",
           "status": "completed"
         },
+        "2024": {
+          "archived": false,
+          "name": "VishwaCTF 2024",
+          "refs": [
+            {
+              "title": "VishwaCTF 2024",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2272"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/vishwactf/2024",
+          "status": "completed"
+        },
         "2025": {
           "archived": true,
           "category_counts": {
@@ -5330,6 +5942,26 @@
             }
           ],
           "slug": "competitions/vishwactf/2025",
+          "status": "completed"
+        },
+        "2026": {
+          "archived": false,
+          "name": "VishwaCTF 2026",
+          "refs": [
+            {
+              "title": "VishwaCTF'2026",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/3197"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/vishwactf/2026",
           "status": "completed"
         }
       }
@@ -5506,6 +6138,31 @@
       "organizer": "Winja CTF",
       "url": "https://ctf.winja.org/",
       "years": {
+        "2021": {
+          "archived": false,
+          "name": "Winja 2021",
+          "refs": [
+            {
+              "title": "Winja CTF",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1293"
+            },
+            {
+              "title": "Winja CTF | c0c0n 2021",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1477"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/winja-ctf/2021",
+          "status": "completed"
+        },
         "2022": {
           "archived": true,
           "category_counts": {
@@ -5617,6 +6274,26 @@
           ],
           "slug": "competitions/winja-ctf/2025",
           "status": "completed"
+        },
+        "2026": {
+          "archived": false,
+          "name": "Winja 2026",
+          "refs": [
+            {
+              "title": "Winja CTF | Nullcon Goa 2026",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/3160"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/winja-ctf/2026",
+          "status": "completed"
         }
       }
     },
@@ -5666,7 +6343,7 @@
       }
     },
     {
-      "id": "wtf-ctf",
+      "id": "wtfctf",
       "name": "wtf",
       "organizer": "Pwnst4r5",
       "url": "http://wtfctf.wearemist.in/",
@@ -5704,7 +6381,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/wtf-ctf/2021",
+          "slug": "competitions/wtfctf/2021",
           "status": "completed"
         },
         "2022": {
@@ -5738,7 +6415,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/wtf-ctf/2022",
+          "slug": "competitions/wtfctf/2022",
           "status": "completed"
         }
       }
