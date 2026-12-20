@@ -128,7 +128,7 @@
     },
     {
       "id": "cscv",
-      "name": "Cuộc thi Sinh viên An ninh mạng",
+      "name": "Cuộc thi Sinh viên An ninh mạng (CSCV)",
       "organizer": "National Cyber Security Association (NCA)",
       "url": "https://cscv.vn/",
       "years": {
@@ -1227,7 +1227,7 @@
     },
     {
       "id": "svattt",
-      "name": "Sinh viên với An toàn thông tin",
+      "name": "Sinh viên với An toàn thông tin (SVVATTT)",
       "organizer": "Vietnam Information Security Association (VNISA)",
       "url": "https://ascis.vnisa.org.vn/",
       "years": {
@@ -1679,6 +1679,26 @@
             }
           ],
           "slug": "competitions/wannagame-championship/2023",
+          "status": "completed"
+        },
+        "2024": {
+          "archived": false,
+          "name": "WannaGameChampionship 2024",
+          "refs": [
+            {
+              "title": "WannaGame Championship 2024",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2515"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/wannagame-championship/2024",
           "status": "completed"
         },
         "2025": {
