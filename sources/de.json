@@ -1143,6 +1143,26 @@
       "organizer": "hxp",
       "url": "https://2025.ctf.link/",
       "years": {
+        "2017": {
+          "archived": false,
+          "name": "hxp 2017",
+          "refs": [
+            {
+              "title": "hxp CTF 2017",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/489"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/hxp-ctf/2017",
+          "status": "completed"
+        },
         "2018": {
           "archived": true,
           "category_counts": {
@@ -1175,6 +1195,26 @@
             }
           ],
           "slug": "competitions/hxp-ctf/2018",
+          "status": "completed"
+        },
+        "2019": {
+          "archived": false,
+          "name": "hxp 2019",
+          "refs": [
+            {
+              "title": "hxp 36C3 CTF",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/825"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/hxp-ctf/2019",
           "status": "completed"
         },
         "2020": {
