@@ -49,6 +49,146 @@
       "organizer": "Insomni'hack Team",
       "url": "https://teaser.insomnihack.ch/",
       "years": {
+        "2013": {
+          "archived": false,
+          "name": "insomnihack 2013",
+          "refs": [
+            {
+              "title": "Insomni'hack 2013",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/86"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/insomnihack-ctf/2013",
+          "status": "completed"
+        },
+        "2014": {
+          "archived": false,
+          "name": "insomnihack 2014",
+          "refs": [
+            {
+              "title": "Insomni'hack 2014",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/127"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/insomnihack-ctf/2014",
+          "status": "completed"
+        },
+        "2015": {
+          "archived": false,
+          "name": "insomnihack 2015",
+          "refs": [
+            {
+              "title": "Insomni'hack teaser 2015",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/173"
+            },
+            {
+              "title": "Insomni'hack 2015",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/174"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/insomnihack-ctf/2015",
+          "status": "completed"
+        },
+        "2016": {
+          "archived": false,
+          "name": "insomnihack 2016",
+          "refs": [
+            {
+              "title": "Insomni'hack teaser 2016",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/258"
+            },
+            {
+              "title": "Insomni'hack 2016",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/283"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/insomnihack-ctf/2016",
+          "status": "completed"
+        },
+        "2017": {
+          "archived": false,
+          "name": "insomnihack 2017",
+          "refs": [
+            {
+              "title": "Insomni'hack teaser 2017",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/382"
+            },
+            {
+              "title": "Insomni'hack 2017",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/383"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/insomnihack-ctf/2017",
+          "status": "completed"
+        },
+        "2018": {
+          "archived": false,
+          "name": "insomnihack 2018",
+          "refs": [
+            {
+              "title": "Insomni'hack teaser 2018",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/545"
+            },
+            {
+              "title": "Insomni'hack 2018",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/565"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/insomnihack-ctf/2018",
+          "status": "completed"
+        },
         "2019": {
           "archived": true,
           "category_counts": {
@@ -81,6 +221,31 @@
             }
           ],
           "slug": "competitions/insomnihack-ctf/2019",
+          "status": "completed"
+        },
+        "2020": {
+          "archived": false,
+          "name": "insomnihack 2020",
+          "refs": [
+            {
+              "title": "Insomni'hack teaser 2020",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/959"
+            },
+            {
+              "title": "Insomni'hack 2020",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/969"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/insomnihack-ctf/2020",
           "status": "completed"
         },
         "2022": {
@@ -196,6 +361,46 @@
             }
           ],
           "slug": "competitions/insomnihack-ctf/2024",
+          "status": "completed"
+        },
+        "2025": {
+          "archived": false,
+          "name": "insomnihack 2025",
+          "refs": [
+            {
+              "title": "Insomni'hack 2025",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2634"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/insomnihack-ctf/2025",
+          "status": "completed"
+        },
+        "2026": {
+          "archived": false,
+          "name": "insomnihack 2026",
+          "refs": [
+            {
+              "title": "Insomni'hack 2026",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/3146"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/insomnihack-ctf/2026",
           "status": "completed"
         }
       }
