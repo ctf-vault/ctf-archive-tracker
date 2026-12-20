@@ -133,6 +133,26 @@
           "slug": "competitions/newyear-ctf/2024",
           "status": "completed"
         },
+        "2025": {
+          "archived": false,
+          "name": "NewYear 2025",
+          "refs": [
+            {
+              "title": "New Year CTF 2025",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2582"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/newyear-ctf/2025",
+          "status": "completed"
+        },
         "2026": {
           "archived": true,
           "category_counts": {
