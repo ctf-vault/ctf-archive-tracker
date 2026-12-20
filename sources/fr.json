@@ -339,6 +339,26 @@
           ],
           "slug": "competitions/davincictf/2025",
           "status": "completed"
+        },
+        "2026": {
+          "archived": false,
+          "name": "DaVinciCTF 2026",
+          "refs": [
+            {
+              "title": "DaVinciCTF 2026",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/3132"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/davincictf/2026",
+          "status": "completed"
         }
       }
     },
@@ -809,6 +829,26 @@
       "organizer": "Midnight Flag - INFEKTION",
       "url": "https://midnightflag.fr/",
       "years": {
+        "2022": {
+          "archived": false,
+          "name": "Midnight Flag 2022",
+          "refs": [
+            {
+              "title": "Midnight Flag - INF3KTION",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1610"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/midnightflag-ctf/2022",
+          "status": "completed"
+        },
         "2023": {
           "archived": true,
           "category_counts": {
@@ -885,6 +925,26 @@
             }
           ],
           "slug": "competitions/midnightflag-ctf/2024",
+          "status": "completed"
+        },
+        "2025": {
+          "archived": false,
+          "name": "Midnight Flag 2025",
+          "refs": [
+            {
+              "title": "Midnight Flag CTF - INSURRECTION",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2687"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/midnightflag-ctf/2025",
           "status": "completed"
         },
         "2026": {
@@ -1144,6 +1204,31 @@
           "slug": "competitions/pwnme-ctf/2022",
           "status": "completed"
         },
+        "2023": {
+          "archived": false,
+          "name": "PwnMe 2023",
+          "refs": [
+            {
+              "title": "PwnMe Qualifications : \"8 bits\"",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1924"
+            },
+            {
+              "title": "PwnMe Finals : \"8 bits\"",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1945"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/pwnme-ctf/2023",
+          "status": "completed"
+        },
         "2025": {
           "archived": true,
           "category_counts": {
@@ -1350,6 +1435,26 @@
           "slug": "competitions/thcon-ctf/2022",
           "status": "completed"
         },
+        "2023": {
+          "archived": false,
+          "name": "THCon 2023",
+          "refs": [
+            {
+              "title": "THCon23 CTF",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1986"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/thcon-ctf/2023",
+          "status": "completed"
+        },
         "2024": {
           "archived": true,
           "category_counts": {
@@ -1429,6 +1534,26 @@
             }
           ],
           "slug": "competitions/thcon-ctf/2025",
+          "status": "completed"
+        },
+        "2026": {
+          "archived": false,
+          "name": "THCon 2026",
+          "refs": [
+            {
+              "title": "THCon 2K26 CTF",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/3186"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/thcon-ctf/2026",
           "status": "completed"
         }
       }
