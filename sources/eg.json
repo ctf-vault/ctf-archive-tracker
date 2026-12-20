@@ -40,6 +40,26 @@
           "slug": "competitions/0xl4ugh-ctf/2021",
           "status": "completed"
         },
+        "2023": {
+          "archived": false,
+          "name": "0xL4ugh 2023",
+          "refs": [
+            {
+              "title": "0xL4ughCTF 2023",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1883"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/0xl4ugh-ctf/2023",
+          "status": "completed"
+        },
         "2024": {
           "archived": true,
           "category_counts": {
@@ -80,6 +100,26 @@
             }
           ],
           "slug": "competitions/0xl4ugh-ctf/2024",
+          "status": "completed"
+        },
+        "2026": {
+          "archived": false,
+          "name": "0xL4ugh 2026",
+          "refs": [
+            {
+              "title": "0xL4ugh CTF v5",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/3024"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/0xl4ugh-ctf/2026",
           "status": "completed"
         }
       }
