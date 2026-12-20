@@ -192,6 +192,99 @@
       }
     },
     {
+      "id": "greenhat-ctf",
+      "name": "GreenHat CTF",
+      "organizer": "MicroClub USTHB",
+      "years": {
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "ai": 4,
+            "crypto": 9,
+            "forensics": 9,
+            "hardware": 5,
+            "jailbreak": 1,
+            "misc": 13,
+            "osint": 8,
+            "pwn": 8,
+            "reverse": 8,
+            "web": 14
+          },
+          "challenge_count": 79,
+          "date_end": "2025-08-02",
+          "date_start": "2025-07-31",
+          "name": "GreenHat CTF 2.0",
+          "refs": [
+            {
+              "title": "GreenHat CTF 2.0 challenges repository",
+              "type": "official_repository",
+              "url": "https://github.com/MicroClub-USTHB/GreenHat-CTF-2.0"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 79,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/greenhat-ctf/2025",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "mctf",
+      "name": "MCTF",
+      "organizer": "MicroClub USTHB",
+      "url": "https://mctf.microclub.info/",
+      "years": {
+        "2026": {
+          "archived": true,
+          "category_counts": {
+            "ai": 4,
+            "crypto": 5,
+            "forensics": 6,
+            "guessy": 1,
+            "hardware": 2,
+            "misc": 7,
+            "osint": 5,
+            "pwn": 3,
+            "reverse": 4,
+            "web": 9
+          },
+          "challenge_count": 46,
+          "date_end": "2026-05-02",
+          "date_start": "2026-04-30",
+          "name": "MCTF 5.0",
+          "refs": [
+            {
+              "title": "MCTF 5.0 CTFtime event",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/3168"
+            },
+            {
+              "title": "MCTF 5.0 challenges repository",
+              "type": "official_repository",
+              "url": "https://github.com/MicroClub-USTHB/MCTF-5.0-Challenges-Public"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 46,
+              "delivery": "hybrid",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/mctf/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
       "id": "nexhunt-ctf",
       "name": "NexHunt",
       "organizer": "Nexus Team",
