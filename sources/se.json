@@ -93,6 +93,31 @@
       "organizer": "HackingForSoju",
       "url": "https://play.midnightsunctf.com/",
       "years": {
+        "2018": {
+          "archived": false,
+          "name": "MidnightSun 2018",
+          "refs": [
+            {
+              "title": "Midnight Sun CTF 2018 Quals",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/595"
+            },
+            {
+              "title": "Midnight Sun CTF 2018 Finals",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/635"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/midnight-sun-ctf/2018",
+          "status": "completed"
+        },
         "2019": {
           "archived": true,
           "category_counts": {
@@ -235,6 +260,31 @@
           "slug": "competitions/midnight-sun-ctf/2022",
           "status": "completed"
         },
+        "2023": {
+          "archived": false,
+          "name": "MidnightSun 2023",
+          "refs": [
+            {
+              "title": "Midnight Sun CTF 2023 Quals",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1879"
+            },
+            {
+              "title": "Midnight Sun CTF 2023 Finals",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1922"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/midnight-sun-ctf/2023",
+          "status": "completed"
+        },
         "2024": {
           "archived": true,
           "category_counts": {
@@ -272,6 +322,31 @@
             }
           ],
           "slug": "competitions/midnight-sun-ctf/2024",
+          "status": "completed"
+        },
+        "2025": {
+          "archived": false,
+          "name": "MidnightSun 2025",
+          "refs": [
+            {
+              "title": "Midnight Sun CTF 2025 Quals",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2632"
+            },
+            {
+              "title": "Midnight Sun CTF 2025 Finals",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2772"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/midnight-sun-ctf/2025",
           "status": "completed"
         },
         "2026": {
@@ -406,6 +481,46 @@
       "organizer": "HackingForSoju",
       "url": "https://securityfest.ctf.rocks/",
       "years": {
+        "2016": {
+          "archived": false,
+          "name": "Security Fest 2016",
+          "refs": [
+            {
+              "title": "Security Fest 2016",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/326"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/security-fest-ctf/2016",
+          "status": "completed"
+        },
+        "2017": {
+          "archived": false,
+          "name": "Security Fest 2017",
+          "refs": [
+            {
+              "title": "Security Fest 2017",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/467"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/security-fest-ctf/2017",
+          "status": "completed"
+        },
         "2018": {
           "archived": true,
           "category_counts": {
@@ -438,6 +553,26 @@
             }
           ],
           "slug": "competitions/security-fest-ctf/2018",
+          "status": "completed"
+        },
+        "2019": {
+          "archived": false,
+          "name": "Security Fest 2019",
+          "refs": [
+            {
+              "title": "Security Fest 2019",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/814"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/security-fest-ctf/2019",
           "status": "completed"
         },
         "2022": {
@@ -476,6 +611,26 @@
           ],
           "slug": "competitions/security-fest-ctf/2022",
           "status": "completed"
+        },
+        "2023": {
+          "archived": false,
+          "name": "Security Fest 2023",
+          "refs": [
+            {
+              "title": "Security Fest 2023",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2005"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/security-fest-ctf/2023",
+          "status": "completed"
         }
       }
     },
@@ -485,6 +640,26 @@
       "organizer": "Undutmaning",
       "url": "https://undutmaning.se/",
       "years": {
+        "2023": {
+          "archived": false,
+          "name": "Undutmaning 2023",
+          "refs": [
+            {
+              "title": "Undutmaning 2023",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1886"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/undutmaning-ctf/2023",
+          "status": "completed"
+        },
         "2024": {
           "archived": true,
           "category_counts": {
@@ -521,6 +696,26 @@
             }
           ],
           "slug": "competitions/undutmaning-ctf/2024",
+          "status": "completed"
+        },
+        "2025": {
+          "archived": false,
+          "name": "Undutmaning 2025",
+          "refs": [
+            {
+              "title": "Undutmaning 2025",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2589"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/undutmaning-ctf/2025",
           "status": "completed"
         },
         "2026": {
