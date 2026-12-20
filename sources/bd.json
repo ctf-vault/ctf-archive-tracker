@@ -82,6 +82,26 @@
           "slug": "competitions/bdsec-ctf/2023",
           "status": "completed"
         },
+        "2024": {
+          "archived": false,
+          "name": "BDSec 2024",
+          "refs": [
+            {
+              "title": "BDSec CTF 2024",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2421"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/bdsec-ctf/2024",
+          "status": "completed"
+        },
         "2025": {
           "archived": true,
           "category_counts": {
@@ -254,6 +274,26 @@
             }
           ],
           "slug": "competitions/knightctf/2022",
+          "status": "completed"
+        },
+        "2023": {
+          "archived": false,
+          "name": "KnightCTF 2023",
+          "refs": [
+            {
+              "title": "KnightCTF 2023",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1792"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/knightctf/2023",
           "status": "completed"
         },
         "2024": {
