@@ -2,6 +2,104 @@
   "country": "MY",
   "events": [
     {
+      "id": "3108-ctf",
+      "name": "3108 CTF",
+      "organizer": "Bahtera Siber",
+      "url": "https://bahterasiber.my/",
+      "years": {
+        "2021": {
+          "archived": false,
+          "date_end": "2021-08-31",
+          "date_start": "2021-08-31",
+          "name": "3108 CTF 2021",
+          "refs": [
+            {
+              "title": "Bahtera Siber official site",
+              "type": "official_website",
+              "url": "https://bahterasiber.my/"
+            }
+          ],
+          "slug": "competitions/3108-ctf/2021",
+          "status": "completed"
+        },
+        "2022": {
+          "archived": false,
+          "date_end": "2022-08-28",
+          "date_start": "2022-08-26",
+          "name": "3108 CTF 2022",
+          "refs": [
+            {
+              "title": "3108 CTF 2022 site (archived)",
+              "type": "third_party_archive",
+              "url": "https://web.archive.org/web/20220820080110/https://ctf.bahterasiber.my/"
+            }
+          ],
+          "slug": "competitions/3108-ctf/2022",
+          "status": "completed"
+        },
+        "2023": {
+          "archived": false,
+          "date_end": "2023-08-28",
+          "date_start": "2023-08-26",
+          "name": "3108 CTF 2023",
+          "refs": [
+            {
+              "title": "3108 CTF 2023 writeups repository",
+              "type": "official_repository",
+              "url": "https://github.com/OP-dash/BahteraSiber2023"
+            }
+          ],
+          "slug": "competitions/3108-ctf/2023",
+          "status": "completed"
+        },
+        "2024": {
+          "archived": false,
+          "date_end": "2024-08-31",
+          "date_start": "2024-08-30",
+          "name": "3108 CTF 2024",
+          "refs": [
+            {
+              "title": "3108 CTF 2024 announcement",
+              "type": "other",
+              "url": "https://x.com/_rectifyq/status/1826623439102509266"
+            }
+          ],
+          "slug": "competitions/3108-ctf/2024",
+          "status": "completed"
+        },
+        "2025": {
+          "archived": false,
+          "date_end": "2025-08-30",
+          "date_start": "2025-08-29",
+          "name": "3108 CTF 2025",
+          "refs": [
+            {
+              "title": "3108 CTF 2025 announcement",
+              "type": "organizer_announcement",
+              "url": "https://x.com/bahterasiber/status/1962718798374674785"
+            }
+          ],
+          "slug": "competitions/3108-ctf/2025",
+          "status": "completed"
+        },
+        "2026": {
+          "archived": false,
+          "date_end": "2026-08-29",
+          "date_start": "2026-08-29",
+          "name": "3108 CTF 2026",
+          "refs": [
+            {
+              "title": "3108 CTF 2026 announcement",
+              "type": "organizer_announcement",
+              "url": "https://www.linkedin.com/posts/bahteradigitech_3108ctf-bahterasiber3108-ctf-activity-7495714309696573440-wIWe"
+            }
+          ],
+          "slug": "competitions/3108-ctf/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
       "id": "apu-battle-of-hackers",
       "name": "Battle of Hackers (BOH)",
       "organizer": "Asia Pacific University of Technology & Innovation (APU), Forensic and Cyber Security Research Centre",
@@ -123,104 +221,6 @@
       }
     },
     {
-      "id": "bahtera-siber-3108",
-      "name": "3108 CTF",
-      "organizer": "Bahtera Siber",
-      "url": "https://bahterasiber.my/",
-      "years": {
-        "2021": {
-          "archived": false,
-          "date_end": "2021-08-31",
-          "date_start": "2021-08-31",
-          "name": "3108 CTF 2021",
-          "refs": [
-            {
-              "title": "Bahtera Siber official site",
-              "type": "official_website",
-              "url": "https://bahterasiber.my/"
-            }
-          ],
-          "slug": "competitions/bahtera-siber-3108/2021",
-          "status": "completed"
-        },
-        "2022": {
-          "archived": false,
-          "date_end": "2022-08-28",
-          "date_start": "2022-08-26",
-          "name": "3108 CTF 2022",
-          "refs": [
-            {
-              "title": "3108 CTF 2022 site (archived)",
-              "type": "third_party_archive",
-              "url": "https://web.archive.org/web/20220820080110/https://ctf.bahterasiber.my/"
-            }
-          ],
-          "slug": "competitions/bahtera-siber-3108/2022",
-          "status": "completed"
-        },
-        "2023": {
-          "archived": false,
-          "date_end": "2023-08-28",
-          "date_start": "2023-08-26",
-          "name": "3108 CTF 2023",
-          "refs": [
-            {
-              "title": "3108 CTF 2023 writeups repository",
-              "type": "official_repository",
-              "url": "https://github.com/OP-dash/BahteraSiber2023"
-            }
-          ],
-          "slug": "competitions/bahtera-siber-3108/2023",
-          "status": "completed"
-        },
-        "2024": {
-          "archived": false,
-          "date_end": "2024-08-31",
-          "date_start": "2024-08-30",
-          "name": "3108 CTF 2024",
-          "refs": [
-            {
-              "title": "3108 CTF 2024 announcement",
-              "type": "other",
-              "url": "https://x.com/_rectifyq/status/1826623439102509266"
-            }
-          ],
-          "slug": "competitions/bahtera-siber-3108/2024",
-          "status": "completed"
-        },
-        "2025": {
-          "archived": false,
-          "date_end": "2025-08-30",
-          "date_start": "2025-08-29",
-          "name": "3108 CTF 2025",
-          "refs": [
-            {
-              "title": "3108 CTF 2025 announcement",
-              "type": "organizer_announcement",
-              "url": "https://x.com/bahterasiber/status/1962718798374674785"
-            }
-          ],
-          "slug": "competitions/bahtera-siber-3108/2025",
-          "status": "completed"
-        },
-        "2026": {
-          "archived": false,
-          "date_end": "2026-08-29",
-          "date_start": "2026-08-29",
-          "name": "3108 CTF 2026",
-          "refs": [
-            {
-              "title": "3108 CTF 2026 announcement",
-              "type": "organizer_announcement",
-              "url": "https://www.linkedin.com/posts/bahteradigitech_3108ctf-bahterasiber3108-ctf-activity-7495714309696573440-wIWe"
-            }
-          ],
-          "slug": "competitions/bahtera-siber-3108/2026",
-          "status": "completed"
-        }
-      }
-    },
-    {
       "id": "berambeh-ctf",
       "name": "BERAMBEH CTF",
       "organizer": "rawSEC",
@@ -325,7 +325,7 @@
     },
     {
       "id": "cyber-heroes",
-      "name": "Cyber Heroes",
+      "name": "Cyber Heroes Competition",
       "organizer": "CyberSecurity Malaysia",
       "years": {
         "2017": {
@@ -482,6 +482,118 @@
       }
     },
     {
+      "id": "game-of-hackers",
+      "name": "Game of Hackers (GOH)",
+      "organizer": "UniKL MIIT Computer System Security Club",
+      "years": {
+        "2015": {
+          "archived": false,
+          "name": "GOH 2015",
+          "refs": [
+            {
+              "title": "GOH official Facebook page",
+              "type": "organizer_announcement",
+              "url": "https://www.facebook.com/goh.uniklmiit/"
+            }
+          ],
+          "slug": "competitions/game-of-hackers/2015",
+          "status": "completed"
+        },
+        "2016": {
+          "archived": false,
+          "name": "GOH 2016",
+          "refs": [
+            {
+              "title": "GOH official Facebook page",
+              "type": "organizer_announcement",
+              "url": "https://www.facebook.com/goh.uniklmiit/"
+            }
+          ],
+          "slug": "competitions/game-of-hackers/2016",
+          "status": "completed"
+        },
+        "2017": {
+          "archived": false,
+          "name": "GOH 2017",
+          "refs": [
+            {
+              "title": "GOH official Facebook page",
+              "type": "organizer_announcement",
+              "url": "https://www.facebook.com/goh.uniklmiit/"
+            }
+          ],
+          "slug": "competitions/game-of-hackers/2017",
+          "status": "completed"
+        },
+        "2018": {
+          "archived": false,
+          "date_end": "2018-04-25",
+          "date_start": "2018-04-25",
+          "name": "GOH 2018",
+          "refs": [
+            {
+              "title": "GOH 2018 recap video",
+              "type": "other",
+              "url": "https://www.facebook.com/reel/369030152233862"
+            }
+          ],
+          "slug": "competitions/game-of-hackers/2018",
+          "status": "completed"
+        },
+        "2019": {
+          "archived": false,
+          "date_end": "2019-11-21",
+          "date_start": "2019-11-21",
+          "name": "GOH 2019",
+          "refs": [
+            {
+              "title": "GOH official Facebook page",
+              "type": "organizer_announcement",
+              "url": "https://www.facebook.com/goh.uniklmiit/"
+            }
+          ],
+          "slug": "competitions/game-of-hackers/2019",
+          "status": "completed"
+        },
+        "2023": {
+          "archived": false,
+          "date_end": "2023-11-21",
+          "date_start": "2023-11-21",
+          "name": "GOH CTF 2023",
+          "refs": [
+            {
+              "title": "GOH 2023 link list",
+              "type": "organizer_announcement",
+              "url": "https://linktr.ee/goh.miit"
+            }
+          ],
+          "slug": "competitions/game-of-hackers/2023",
+          "status": "completed",
+          "writeups": [
+            {
+              "title": "GOH CTF 2023 writeups",
+              "url": "https://github.com/warlocksmurf/localctf-writeups/tree/main/goh2023"
+            }
+          ]
+        },
+        "2025": {
+          "archived": false,
+          "date_end": "2025-12-04",
+          "date_start": "2025-12-04",
+          "name": "GOH 2025",
+          "refs": [
+            {
+              "title": "GOH 2025 announcement (UniKL MIIT CSS)",
+              "type": "organizer_announcement",
+              "url": "https://www.linkedin.com/posts/uniklmiitcssc_are-you-ready-to-prove-your-hacking-skills-activity-7393544558132961280-F5nN"
+            }
+          ],
+          "slug": "competitions/game-of-hackers/2025",
+          "status": "completed"
+        }
+      }
+    },
+    {
       "id": "girls-in-ctf",
       "name": "Girls in CTF",
       "organizer": "RE:HACK",
@@ -589,161 +701,7 @@
       }
     },
     {
-      "id": "goh",
-      "name": "Game of Hackers (GOH)",
-      "organizer": "UniKL MIIT Computer System Security Club",
-      "years": {
-        "2015": {
-          "archived": false,
-          "name": "GOH 2015",
-          "refs": [
-            {
-              "title": "GOH official Facebook page",
-              "type": "organizer_announcement",
-              "url": "https://www.facebook.com/goh.uniklmiit/"
-            }
-          ],
-          "slug": "competitions/goh/2015",
-          "status": "completed"
-        },
-        "2016": {
-          "archived": false,
-          "name": "GOH 2016",
-          "refs": [
-            {
-              "title": "GOH official Facebook page",
-              "type": "organizer_announcement",
-              "url": "https://www.facebook.com/goh.uniklmiit/"
-            }
-          ],
-          "slug": "competitions/goh/2016",
-          "status": "completed"
-        },
-        "2017": {
-          "archived": false,
-          "name": "GOH 2017",
-          "refs": [
-            {
-              "title": "GOH official Facebook page",
-              "type": "organizer_announcement",
-              "url": "https://www.facebook.com/goh.uniklmiit/"
-            }
-          ],
-          "slug": "competitions/goh/2017",
-          "status": "completed"
-        },
-        "2018": {
-          "archived": false,
-          "date_end": "2018-04-25",
-          "date_start": "2018-04-25",
-          "name": "GOH 2018",
-          "refs": [
-            {
-              "title": "GOH 2018 recap video",
-              "type": "other",
-              "url": "https://www.facebook.com/reel/369030152233862"
-            }
-          ],
-          "slug": "competitions/goh/2018",
-          "status": "completed"
-        },
-        "2019": {
-          "archived": false,
-          "date_end": "2019-11-21",
-          "date_start": "2019-11-21",
-          "name": "GOH 2019",
-          "refs": [
-            {
-              "title": "GOH official Facebook page",
-              "type": "organizer_announcement",
-              "url": "https://www.facebook.com/goh.uniklmiit/"
-            }
-          ],
-          "slug": "competitions/goh/2019",
-          "status": "completed"
-        },
-        "2023": {
-          "archived": false,
-          "date_end": "2023-11-21",
-          "date_start": "2023-11-21",
-          "name": "GOH CTF 2023",
-          "refs": [
-            {
-              "title": "GOH 2023 link list",
-              "type": "organizer_announcement",
-              "url": "https://linktr.ee/goh.miit"
-            }
-          ],
-          "slug": "competitions/goh/2023",
-          "status": "completed",
-          "writeups": [
-            {
-              "title": "GOH CTF 2023 writeups",
-              "url": "https://github.com/warlocksmurf/localctf-writeups/tree/main/goh2023"
-            }
-          ]
-        },
-        "2025": {
-          "archived": false,
-          "date_end": "2025-12-04",
-          "date_start": "2025-12-04",
-          "name": "GOH 2025",
-          "refs": [
-            {
-              "title": "GOH 2025 announcement (UniKL MIIT CSS)",
-              "type": "organizer_announcement",
-              "url": "https://www.linkedin.com/posts/uniklmiitcssc_are-you-ready-to-prove-your-hacking-skills-activity-7393544558132961280-F5nN"
-            }
-          ],
-          "slug": "competitions/goh/2025",
-          "status": "completed"
-        }
-      }
-    },
-    {
-      "id": "greenhat",
-      "name": "KL GreenHAT Challenge",
-      "organizer": "UniKL MIIT Computer System Security Club",
-      "years": {
-        "2010": {
-          "archived": false,
-          "date_end": "2010-11-28",
-          "date_start": "2010-11-27",
-          "name": "GreenHAT 2010",
-          "refs": [
-            {
-              "title": "GreenHAT 2010 page",
-              "type": "other",
-              "url": "https://www.facebook.com/profile.php?id=100079291847225"
-            }
-          ],
-          "slug": "competitions/greenhat/2010",
-          "status": "completed"
-        },
-        "2011": {
-          "archived": false,
-          "date_end": "2011-02-10",
-          "date_start": "2011-02-09",
-          "name": "KL GreenHAT Challenge 2011",
-          "refs": [
-            {
-              "title": "KL GreenHAT 2011 page",
-              "type": "other",
-              "url": "https://www.facebook.com/p/KL-GreenHAT-2011-100071994294840/"
-            },
-            {
-              "title": "UniKL announcement of KL GreenHAT 2011",
-              "type": "organizer_announcement",
-              "url": "https://www.facebook.com/unikl.org/posts/kl-greenhat-challenge-2011-is-back-dont-miss-it-/146689135384957/"
-            }
-          ],
-          "slug": "competitions/greenhat/2011",
-          "status": "completed"
-        }
-      }
-    },
-    {
-      "id": "hack10",
+      "id": "hack10-ctf",
       "name": "Hack@10",
       "organizer": "Universiti Tenaga Nasional (UNITEN), College of Computing and Informatics",
       "years": {
@@ -757,7 +715,7 @@
               "url": "https://irepository.uniten.edu.my/entities/publication/ac436832-72c0-44a9-8e26-672d118f419e"
             }
           ],
-          "slug": "competitions/hack10/2011",
+          "slug": "competitions/hack10-ctf/2011",
           "status": "completed"
         },
         "2012": {
@@ -772,7 +730,7 @@
               "url": "https://web.archive.org/web/20120414201304/http://webs.cs.utm.my/newsevent/309"
             }
           ],
-          "slug": "competitions/hack10/2012",
+          "slug": "competitions/hack10-ctf/2012",
           "status": "completed"
         },
         "2018": {
@@ -787,7 +745,7 @@
               "url": "https://www.facebook.com/events/college-of-computing-and-informatics-cci-uniten/hack10-2018/159970797990443/"
             }
           ],
-          "slug": "competitions/hack10/2018",
+          "slug": "competitions/hack10-ctf/2018",
           "status": "completed"
         },
         "2026": {
@@ -802,13 +760,13 @@
               "url": "https://www.instagram.com/hack10.uniten/"
             }
           ],
-          "slug": "competitions/hack10/2026",
+          "slug": "competitions/hack10-ctf/2026",
           "status": "completed"
         }
       }
     },
     {
-      "id": "hacknyx",
+      "id": "hacknyx-ctf",
       "name": "HackNyx CTF",
       "organizer": "GMI CYSEC Club, German-Malaysian Institute (GMI)",
       "years": {
@@ -824,13 +782,13 @@
               "url": "https://www.linkedin.com/posts/activity-7463488734890536962-1azp"
             }
           ],
-          "slug": "competitions/hacknyx/2026",
+          "slug": "competitions/hacknyx-ctf/2026",
           "status": "completed"
         }
       }
     },
     {
-      "id": "hitb",
+      "id": "hitb-ctf",
       "name": "HITB CTF",
       "organizer": "Hack In The Box (HITB)",
       "url": "https://conference.hitb.org/",
@@ -847,7 +805,7 @@
               "url": "https://web.archive.org/web/20040403173407/http://conference.hackinthebox.org/index.php"
             }
           ],
-          "slug": "competitions/hitb/2003",
+          "slug": "competitions/hitb-ctf/2003",
           "status": "completed"
         },
         "2004": {
@@ -862,7 +820,7 @@
               "url": "https://web.archive.org/web/20041025081443/http://conference.hackinthebox.org/index.php"
             }
           ],
-          "slug": "competitions/hitb/2004",
+          "slug": "competitions/hitb-ctf/2004",
           "status": "completed"
         },
         "2005": {
@@ -877,7 +835,7 @@
               "url": "https://web.archive.org/web/20051208084946/http://conference.hackinthebox.org/hitbsecconf2005kl/index.php?cat=5"
             }
           ],
-          "slug": "competitions/hitb/2005",
+          "slug": "competitions/hitb-ctf/2005",
           "status": "completed"
         },
         "2006": {
@@ -892,7 +850,7 @@
               "url": "https://web.archive.org/web/20061213193010/http://conference.hackinthebox.org/hitbsecconf2006kl/"
             }
           ],
-          "slug": "competitions/hitb/2006",
+          "slug": "competitions/hitb-ctf/2006",
           "status": "completed"
         },
         "2007": {
@@ -907,7 +865,7 @@
               "url": "https://web.archive.org/web/20071009012332/http://conference.hitb.org/hitbsecconf2007kl/?page_id=61"
             }
           ],
-          "slug": "competitions/hitb/2007",
+          "slug": "competitions/hitb-ctf/2007",
           "status": "completed"
         },
         "2008": {
@@ -922,7 +880,7 @@
               "url": "https://web.archive.org/web/20240523055528/https://archive.conference.hitb.org/hitbsecconf2008kl/index.html_page_id=61.html"
             }
           ],
-          "slug": "competitions/hitb/2008",
+          "slug": "competitions/hitb-ctf/2008",
           "status": "completed"
         },
         "2009": {
@@ -937,7 +895,7 @@
               "url": "https://web.archive.org/web/20231012090725/https://archive.conference.hitb.org/hitbsecconf2009kl/index.html_page_id=41.html"
             }
           ],
-          "slug": "competitions/hitb/2009",
+          "slug": "competitions/hitb-ctf/2009",
           "status": "completed"
         },
         "2010": {
@@ -952,7 +910,7 @@
               "url": "https://archive.conference.hitb.org/hitbsecconf2010mal/index.html_page_id=41.html"
             }
           ],
-          "slug": "competitions/hitb/2010",
+          "slug": "competitions/hitb-ctf/2010",
           "status": "completed"
         },
         "2011": {
@@ -965,13 +923,14 @@
               "url": "https://archive.conference.hitb.org/hitbsecconf2011kul/index.html_page_id=41.html"
             }
           ],
-          "slug": "competitions/hitb/2011",
+          "slug": "competitions/hitb-ctf/2011",
           "status": "completed"
         },
         "2012": {
           "archived": true,
           "category_counts": {
-            "uncategorized": 3
+            "pwn": 2,
+            "uncategorized": 1
           },
           "challenge_count": 3,
           "date_end": "2012-10-11",
@@ -998,13 +957,15 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/hitb/2012",
+          "slug": "competitions/hitb-ctf/2012",
           "status": "completed"
         },
         "2013": {
           "archived": true,
           "category_counts": {
-            "uncategorized": 7
+            "forensics": 2,
+            "pwn": 3,
+            "rev": 2
           },
           "challenge_count": 7,
           "date_end": "2013-10-15",
@@ -1031,13 +992,16 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/hitb/2013",
+          "slug": "competitions/hitb-ctf/2013",
           "status": "completed"
         },
         "2014": {
           "archived": true,
           "category_counts": {
-            "uncategorized": 11
+            "crypto": 1,
+            "forensics": 3,
+            "rev": 3,
+            "uncategorized": 4
           },
           "challenge_count": 11,
           "date_end": "2014-10-16",
@@ -1064,7 +1028,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/hitb/2014",
+          "slug": "competitions/hitb-ctf/2014",
           "status": "completed"
         }
       }
@@ -1195,6 +1159,26 @@
           "slug": "competitions/i-hack/2018",
           "status": "completed"
         },
+        "2020": {
+          "archived": false,
+          "name": "iHack 2020",
+          "refs": [
+            {
+              "title": "iHack 2020",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1074"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/i-hack/2020",
+          "status": "completed"
+        },
         "2022": {
           "archived": true,
           "category_counts": {
@@ -1261,6 +1245,48 @@
             }
           ],
           "slug": "competitions/i-hack/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "kl-greenhat-challenge",
+      "name": "KL GreenHAT Challenge",
+      "organizer": "UniKL MIIT Computer System Security Club",
+      "years": {
+        "2010": {
+          "archived": false,
+          "date_end": "2010-11-28",
+          "date_start": "2010-11-27",
+          "name": "GreenHAT 2010",
+          "refs": [
+            {
+              "title": "GreenHAT 2010 page",
+              "type": "other",
+              "url": "https://www.facebook.com/profile.php?id=100079291847225"
+            }
+          ],
+          "slug": "competitions/kl-greenhat-challenge/2010",
+          "status": "completed"
+        },
+        "2011": {
+          "archived": false,
+          "date_end": "2011-02-10",
+          "date_start": "2011-02-09",
+          "name": "KL GreenHAT Challenge 2011",
+          "refs": [
+            {
+              "title": "KL GreenHAT 2011 page",
+              "type": "other",
+              "url": "https://www.facebook.com/p/KL-GreenHAT-2011-100071994294840/"
+            },
+            {
+              "title": "UniKL announcement of KL GreenHAT 2011",
+              "type": "organizer_announcement",
+              "url": "https://www.facebook.com/unikl.org/posts/kl-greenhat-challenge-2011-is-back-dont-miss-it-/146689135384957/"
+            }
+          ],
+          "slug": "competitions/kl-greenhat-challenge/2011",
           "status": "completed"
         }
       }
@@ -1401,7 +1427,7 @@
       }
     },
     {
-      "id": "mncc-infosec",
+      "id": "mncc-infosec-ctf",
       "name": "INFOSEC",
       "organizer": "Malaysian National Computer Confederation (MNCC)",
       "years": {
@@ -1422,7 +1448,7 @@
               "url": "https://x.com/zeifan/status/2082123179254808791"
             }
           ],
-          "slug": "competitions/mncc-infosec/2002",
+          "slug": "competitions/mncc-infosec-ctf/2002",
           "status": "completed"
         }
       }
@@ -1481,7 +1507,7 @@
       }
     },
     {
-      "id": "netsa",
+      "id": "netsa-skill-challenge-ctf",
       "name": "NETSA Skill Challenge",
       "organizer": "Universiti Teknikal Malaysia Melaka (UTeM)",
       "years": {
@@ -1497,13 +1523,13 @@
               "url": "https://www.mmu.edu.my/2025/06/n3wbees-places-in-top-5-at-utem-netsa-ctf-2025/"
             }
           ],
-          "slug": "competitions/netsa/2025",
+          "slug": "competitions/netsa-skill-challenge-ctf/2025",
           "status": "completed"
         }
       }
     },
     {
-      "id": "nexsec",
+      "id": "nexsec-ctf",
       "name": "NEXSEC",
       "organizer": "Malaysian Communications and Multimedia Commission (MCMC)",
       "url": "https://www.mcmc.gov.my/en/nexsec2026",
@@ -1525,7 +1551,7 @@
               "url": "https://www.linkedin.com/posts/syazwannmarzuki_nexsec2025-ugcPost-7430903105069944832-My-q/"
             }
           ],
-          "slug": "competitions/nexsec/2025",
+          "slug": "competitions/nexsec-ctf/2025",
           "status": "completed"
         },
         "2026": {
@@ -1538,7 +1564,7 @@
               "url": "https://www.mcmc.gov.my/en/nexsec2026"
             }
           ],
-          "slug": "competitions/nexsec/2026",
+          "slug": "competitions/nexsec-ctf/2026",
           "status": "completed"
         }
       }
@@ -1783,7 +1809,7 @@
       }
     },
     {
-      "id": "siber-siaga",
+      "id": "siber-siaga-ctf",
       "name": "Siber Siaga CTF (Code Combat)",
       "organizer": "Bahagian Siber dan Elektromagnetik Pertahanan (BSEP), Ministry of Defence Malaysia; co-organised with APU",
       "url": "https://mindmatics.my/siber-siaga-capture-the-flag-code-combat/",
@@ -1800,7 +1826,7 @@
               "url": "https://caas.apu.edu.my/page10.html"
             }
           ],
-          "slug": "competitions/siber-siaga/2023",
+          "slug": "competitions/siber-siaga-ctf/2023",
           "status": "completed"
         },
         "2024": {
@@ -1815,7 +1841,7 @@
               "url": "https://www.tiktok.com/@ihackuitm2024"
             }
           ],
-          "slug": "competitions/siber-siaga/2024",
+          "slug": "competitions/siber-siaga-ctf/2024",
           "status": "completed"
         },
         "2025": {
@@ -1830,7 +1856,7 @@
               "url": "https://mindmatics.my/siber-siaga-capture-the-flag-code-combat/"
             }
           ],
-          "slug": "competitions/siber-siaga/2025",
+          "slug": "competitions/siber-siaga-ctf/2025",
           "status": "completed"
         }
       }
