@@ -41,6 +41,31 @@
           "slug": "competitions/bsides-algiers-ctf/2020",
           "status": "completed"
         },
+        "2021": {
+          "archived": false,
+          "name": "BSidesAlgiers 2021",
+          "refs": [
+            {
+              "title": "BSides Algiers 2021 Quals",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1220"
+            },
+            {
+              "title": "BSides Algiers 2021 Finals",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1529"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/bsides-algiers-ctf/2021",
+          "status": "completed"
+        },
         "2023": {
           "archived": true,
           "category_counts": {
