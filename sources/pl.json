@@ -50,7 +50,7 @@
       }
     },
     {
-      "id": "breakthesyntax",
+      "id": "break-the-syntax-ctf",
       "name": "BreakTheSyntax",
       "organizer": "PWr Synt@x Err0r",
       "url": "https://bts2026.wh.edu.pl/",
@@ -87,7 +87,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/breakthesyntax/2021",
+          "slug": "competitions/break-the-syntax-ctf/2021",
           "status": "completed"
         },
         "2022": {
@@ -123,7 +123,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/breakthesyntax/2022",
+          "slug": "competitions/break-the-syntax-ctf/2022",
           "status": "completed"
         },
         "2023": {
@@ -160,7 +160,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/breakthesyntax/2023",
+          "slug": "competitions/break-the-syntax-ctf/2023",
           "status": "completed"
         },
         "2024": {
@@ -200,7 +200,27 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/breakthesyntax/2024",
+          "slug": "competitions/break-the-syntax-ctf/2024",
+          "status": "completed"
+        },
+        "2025": {
+          "archived": false,
+          "name": "BreakTheSyntax 2025",
+          "refs": [
+            {
+              "title": "Break the Syntax CTF 2025",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2749"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/break-the-syntax-ctf/2025",
           "status": "completed"
         },
         "2026": {
@@ -237,13 +257,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/breakthesyntax/2026",
+          "slug": "competitions/break-the-syntax-ctf/2026",
           "status": "completed"
         }
       }
     },
     {
-      "id": "chujowy",
+      "id": "chujowy-ctf",
       "name": "Chujowy",
       "organizer": "Made In MIM",
       "url": "https://ctftime.org/ctf/484/",
@@ -279,13 +299,13 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/chujowy/2020",
+          "slug": "competitions/chujowy-ctf/2020",
           "status": "completed"
         }
       }
     },
     {
-      "id": "confidence",
+      "id": "confidence-ctf",
       "name": "CONFidence",
       "organizer": "p4",
       "url": "https://confidence2020-finals.p4.team/",
@@ -338,13 +358,13 @@
               "type": "final"
             }
           ],
-          "slug": "competitions/confidence/2020",
+          "slug": "competitions/confidence-ctf/2020",
           "status": "completed"
         }
       }
     },
     {
-      "id": "dragon",
+      "id": "dragon-ctf",
       "name": "Dragon",
       "organizer": "Dragon Sector",
       "url": "https://ctf.dragonsector.pl/",
@@ -380,7 +400,32 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/dragon/2018",
+          "slug": "competitions/dragon-ctf/2018",
+          "status": "completed"
+        },
+        "2019": {
+          "archived": false,
+          "name": "Dragon 2019",
+          "refs": [
+            {
+              "title": "Teaser Dragon CTF 2019",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/851"
+            },
+            {
+              "title": "Dragon CTF 2019",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/887"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/dragon-ctf/2019",
           "status": "completed"
         },
         "2020": {
@@ -417,7 +462,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/dragon/2020",
+          "slug": "competitions/dragon-ctf/2020",
           "status": "completed"
         },
         "2021": {
@@ -453,7 +498,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/dragon/2021",
+          "slug": "competitions/dragon-ctf/2021",
           "status": "completed"
         }
       }
@@ -496,6 +541,26 @@
             }
           ],
           "slug": "competitions/justctf/2019",
+          "status": "completed"
+        },
+        "2020": {
+          "archived": false,
+          "name": "justCTF 2020",
+          "refs": [
+            {
+              "title": "justCTF [*] 2020",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1050"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/justctf/2020",
           "status": "completed"
         },
         "2021": {
@@ -692,7 +757,7 @@
       }
     },
     {
-      "id": "omh",
+      "id": "omh-ctf",
       "name": "OMH",
       "organizer": "p4",
       "url": "https://omh2021.p4.team/",
@@ -732,7 +797,7 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/omh/2021",
+          "slug": "competitions/omh-ctf/2021",
           "status": "completed"
         }
       }
