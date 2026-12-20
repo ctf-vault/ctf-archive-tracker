@@ -7,6 +7,171 @@
       "organizer": "CODEGATE",
       "url": "http://ctf.codegate.org/",
       "years": {
+        "2011": {
+          "archived": false,
+          "name": "Codegate 2011",
+          "refs": [
+            {
+              "title": "Codegate CTF Finals 2011",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/20"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/codegate-ctf/2011",
+          "status": "completed"
+        },
+        "2012": {
+          "archived": false,
+          "name": "Codegate 2012",
+          "refs": [
+            {
+              "title": "Codegate CTF Finals 2012",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/18"
+            },
+            {
+              "title": "Codegate CTF Preliminary 2012",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/9"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/codegate-ctf/2012",
+          "status": "completed"
+        },
+        "2013": {
+          "archived": false,
+          "name": "Codegate 2013",
+          "refs": [
+            {
+              "title": "Codegate CTF Preliminary 2013",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/62"
+            },
+            {
+              "title": "Codegate CTF Finals 2013",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/63"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/codegate-ctf/2013",
+          "status": "completed"
+        },
+        "2014": {
+          "archived": false,
+          "name": "Codegate 2014",
+          "refs": [
+            {
+              "title": "Codegate CTF Preliminary 2014",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/132"
+            },
+            {
+              "title": "Codegate CTF Finals 2014",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/133"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/codegate-ctf/2014",
+          "status": "completed"
+        },
+        "2015": {
+          "archived": false,
+          "name": "Codegate 2015",
+          "refs": [
+            {
+              "title": "Codegate CTF Preliminary 2015",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/201"
+            },
+            {
+              "title": "Codegate CTF Finals 2015",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/214"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/codegate-ctf/2015",
+          "status": "completed"
+        },
+        "2016": {
+          "archived": false,
+          "name": "Codegate 2016",
+          "refs": [
+            {
+              "title": "Codegate CTF 2016 Quals",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/299"
+            },
+            {
+              "title": "Codegate CTF Finals 2016",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/317"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/codegate-ctf/2016",
+          "status": "completed"
+        },
+        "2017": {
+          "archived": false,
+          "name": "Codegate 2017",
+          "refs": [
+            {
+              "title": "Codegate CTF Finals 2017",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/460"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/codegate-ctf/2017",
+          "status": "completed"
+        },
         "2018": {
           "archived": true,
           "category_counts": {
@@ -107,6 +272,31 @@
             }
           ],
           "slug": "competitions/codegate-ctf/2019",
+          "status": "completed"
+        },
+        "2020": {
+          "archived": false,
+          "name": "Codegate 2020",
+          "refs": [
+            {
+              "title": "Codegate CTF 2020 Preliminary",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/938"
+            },
+            {
+              "title": "Codegate CTF 2020 Finals",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/996"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/codegate-ctf/2020",
           "status": "completed"
         },
         "2022": {
@@ -700,6 +890,26 @@
           "slug": "competitions/hackers-playground-ctf/2021",
           "status": "completed"
         },
+        "2022": {
+          "archived": false,
+          "name": "Hacker's Playground 2022",
+          "refs": [
+            {
+              "title": "Hacker's Playground 2022",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1715"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/hackers-playground-ctf/2022",
+          "status": "completed"
+        },
         "2023": {
           "archived": true,
           "category_counts": {
@@ -904,7 +1114,7 @@
       }
     },
     {
-      "id": "wacon",
+      "id": "wacon-ctf",
       "name": "WACON",
       "organizer": "Super Guesser",
       "url": "https://global.wacon.world/",
@@ -944,7 +1154,7 @@
               "type": "qualification"
             }
           ],
-          "slug": "competitions/wacon/2023",
+          "slug": "competitions/wacon-ctf/2023",
           "status": "completed"
         }
       }
