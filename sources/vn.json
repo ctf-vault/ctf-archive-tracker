@@ -428,7 +428,12 @@
       "url": "https://ctf.blackpinker.com/",
       "years": {
         "2020": {
-          "archived": false,
+          "archived": true,
+          "category_counts": {
+            "programming": 1,
+            "web": 3
+          },
+          "challenge_count": 4,
           "date_end": "2020-09-27",
           "date_start": "2020-06-05",
           "name": "HCMUS-CTF 2020",
@@ -456,6 +461,7 @@
           ],
           "rounds": [
             {
+              "challenge_count": 4,
               "id": "warmup",
               "name": "Warm-up",
               "type": "warmup"
@@ -476,7 +482,11 @@
           "status": "completed"
         },
         "2021": {
-          "archived": false,
+          "archived": true,
+          "category_counts": {
+            "web": 1
+          },
+          "challenge_count": 1,
           "date_end": "2021-06-06",
           "date_start": "2021-05-21",
           "name": "HCMUS-CTF 2021",
@@ -489,6 +499,7 @@
           ],
           "rounds": [
             {
+              "challenge_count": 1,
               "delivery": "online",
               "id": "qualification",
               "name": "Qualification",
@@ -510,7 +521,12 @@
           ]
         },
         "2022": {
-          "archived": false,
+          "archived": true,
+          "category_counts": {
+            "misc": 1,
+            "web": 1
+          },
+          "challenge_count": 2,
           "date_end": "2022-06-05",
           "date_start": "2022-05-14",
           "name": "HCMUS-CTF 2022",
@@ -528,6 +544,7 @@
           ],
           "rounds": [
             {
+              "challenge_count": 2,
               "delivery": "online",
               "id": "qualification",
               "name": "Qualification",
@@ -707,9 +724,12 @@
         "2018": {
           "archived": true,
           "category_counts": {
-            "uncategorized": 5
+            "pwn": 1,
+            "rev": 1,
+            "uncategorized": 5,
+            "web": 6
           },
-          "challenge_count": 5,
+          "challenge_count": 13,
           "date_end": "2018-09-09",
           "date_start": "2018-07-28",
           "name": "ISITDTU CTF 2018",
@@ -726,6 +746,11 @@
               "url": "https://ctftime.org/event/658"
             },
             {
+              "title": "My CTF Challenge (challenge author repository)",
+              "type": "official_repository",
+              "url": "https://github.com/dinhbaouit/My-CTF-Challenge"
+            },
+            {
               "title": "Archive directory",
               "type": "third_party_archive",
               "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/ISITDTU/2018/Quals"
@@ -733,13 +758,14 @@
           ],
           "rounds": [
             {
-              "challenge_count": 5,
+              "challenge_count": 9,
               "delivery": "online",
               "id": "qualification",
               "name": "Qualifiers",
               "type": "qualification"
             },
             {
+              "challenge_count": 4,
               "delivery": "onsite",
               "id": "final",
               "name": "Final",
@@ -752,9 +778,11 @@
         "2019": {
           "archived": true,
           "category_counts": {
-            "uncategorized": 5
+            "misc": 1,
+            "uncategorized": 5,
+            "web": 1
           },
-          "challenge_count": 5,
+          "challenge_count": 7,
           "date_end": "2019-08-11",
           "date_start": "2019-06-29",
           "name": "ISITDTU CTF 2019",
@@ -771,6 +799,11 @@
               "url": "https://ctftime.org/event/804"
             },
             {
+              "title": "My CTF Challenge (challenge author repository)",
+              "type": "official_repository",
+              "url": "https://github.com/dinhbaouit/My-CTF-Challenge"
+            },
+            {
               "title": "Archive directory",
               "type": "third_party_archive",
               "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/ISITDTU/2019/Quals"
@@ -778,13 +811,14 @@
           ],
           "rounds": [
             {
-              "challenge_count": 5,
+              "challenge_count": 6,
               "delivery": "online",
               "id": "qualification",
               "name": "Qualifiers",
               "type": "qualification"
             },
             {
+              "challenge_count": 1,
               "delivery": "onsite",
               "id": "final",
               "name": "Final",
@@ -795,7 +829,11 @@
           "status": "completed"
         },
         "2020": {
-          "archived": false,
+          "archived": true,
+          "category_counts": {
+            "web": 1
+          },
+          "challenge_count": 1,
           "date_end": "2020-12-13",
           "date_start": "2020-10-10",
           "name": "ISITDTU CTF 2020",
@@ -813,6 +851,7 @@
           ],
           "rounds": [
             {
+              "challenge_count": 1,
               "delivery": "online",
               "id": "qualification",
               "name": "Qualification",
@@ -1081,9 +1120,10 @@
         "2018": {
           "archived": true,
           "category_counts": {
-            "uncategorized": 5
+            "uncategorized": 5,
+            "web": 2
           },
-          "challenge_count": 5,
+          "challenge_count": 7,
           "date_end": "2018-07-15",
           "date_start": "2018-07-13",
           "name": "MeePwn 2018",
@@ -1095,6 +1135,11 @@
               "url": "https://ctftime.org/event/625/"
             },
             {
+              "title": "My CTF Challenge (challenge author repository)",
+              "type": "official_repository",
+              "url": "https://github.com/dinhbaouit/My-CTF-Challenge"
+            },
+            {
               "title": "Archive directory",
               "type": "third_party_archive",
               "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/MeePwn/2018/Quals"
@@ -1102,11 +1147,17 @@
           ],
           "rounds": [
             {
-              "challenge_count": 5,
+              "challenge_count": 6,
               "delivery": "online",
               "id": "qualification",
               "name": "Qualifiers",
               "type": "qualification"
+            },
+            {
+              "challenge_count": 1,
+              "id": "final",
+              "name": "Final",
+              "type": "final"
             }
           ],
           "slug": "competitions/meepwn-ctf/2018",
@@ -1595,6 +1646,44 @@
       }
     },
     {
+      "id": "vhc-ctf",
+      "name": "VHC CTF",
+      "organizer": "VinUni Hacking Club",
+      "years": {
+        "2023": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 3,
+            "forensics": 2,
+            "misc": 1,
+            "programming": 2,
+            "pwn": 3,
+            "rev": 2,
+            "web": 3
+          },
+          "challenge_count": 16,
+          "name": "VHC CTF 2023",
+          "refs": [
+            {
+              "title": "VHC_CTF_2023 repository README",
+              "type": "official_repository",
+              "url": "https://github.com/V1nUn1H4ck1ngClub/VHC_CTF_2023"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 16,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/vhc-ctf/2023",
+          "status": "completed"
+        }
+      }
+    },
+    {
       "id": "viettel-mates-ctf",
       "name": "Viettel Mates",
       "organizer": "PiggyBird",
@@ -1682,17 +1771,27 @@
           "status": "completed"
         },
         "2024": {
-          "archived": false,
+          "archived": true,
+          "category_counts": {
+            "crypto": 2
+          },
+          "challenge_count": 2,
           "name": "WannaGameChampionship 2024",
           "refs": [
             {
               "title": "WannaGame Championship 2024",
               "type": "third_party_archive",
               "url": "https://ctftime.org/event/2515"
+            },
+            {
+              "title": "My CTF challenges (Giapppp)",
+              "type": "official_repository",
+              "url": "https://github.com/Giapppp/my-ctf-challenges"
             }
           ],
           "rounds": [
             {
+              "challenge_count": 2,
               "id": "main",
               "name": "Main",
               "type": "other"
@@ -1895,7 +1994,11 @@
           "status": "completed"
         },
         "2017": {
-          "archived": false,
+          "archived": true,
+          "category_counts": {
+            "web": 1
+          },
+          "challenge_count": 1,
           "date_end": "2017-12-17",
           "date_start": "2017-12-16",
           "name": "WhiteHat Grand Prix 2017",
@@ -1908,6 +2011,7 @@
           ],
           "rounds": [
             {
+              "challenge_count": 1,
               "delivery": "online",
               "id": "main",
               "name": "WhiteHat Grand Prix 2017",
